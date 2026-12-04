@@ -1,0 +1,7 @@
+{
+  "suite": "results/phase3/live-full/suite-v2.json",
+  "T8_H2_detected_count": 30,
+  "T8_H2_median_latency_s": 6.041252970695496,
+  "quiet_record_count_all_instances": 0,
+  "jitter_H2_false_alarm_runs": 30
+}

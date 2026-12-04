@@ -1,0 +1,8 @@
+{
+  "minimized_sha256": "bed94127591c17b6fe4c00eb6137fd4a9baca8722a20f48f5d372cedd3b98e2a",
+  "custodian_public_pem_sha256": "86c7ef9b48bd7a4b3bea0dca4171441646f502be92e72d10b0de23088c16113c",
+  "python312_passed": 394,
+  "python312_warnings": 1,
+  "python312_duration_s": 20.27,
+  "native_windows_execution": "not measured"
+}

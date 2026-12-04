@@ -1,0 +1,50 @@
+{
+  "checkpoint": {
+    "accepted_at": 1794716541.220909,
+    "progress_at": 1794716541.220909,
+    "size": 22
+  },
+  "coverage": [
+    {
+      "hash": "feb066549455cae4a1d508aca24b279d8138e27be9e0bb756d2566cf564b6832",
+      "hb_counter": 11,
+      "seq": 3,
+      "src": "live-source"
+    },
+    {
+      "hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hb_counter": 7,
+      "seq": 0,
+      "src": "never-started"
+    }
+  ],
+  "record_count": 7,
+  "sources": [
+    {
+      "counter": 11,
+      "gap_start": null,
+      "initial_deadline_s": 6.0,
+      "last_hash": "feb066549455cae4a1d508aca24b279d8138e27be9e0bb756d2566cf564b6832",
+      "last_seq": 3,
+      "open_gap": 0,
+      "pending_since": null,
+      "public_hash": "5575e743921de6daca8ba879aa9916869233caf09616c8376de1e228fba61a1b",
+      "registered_at": 1794716520.538809,
+      "rx_time": 1794716540.702464,
+      "src": "live-source"
+    },
+    {
+      "counter": 9,
+      "gap_start": null,
+      "initial_deadline_s": 6.0,
+      "last_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "last_seq": 0,
+      "open_gap": 0,
+      "pending_since": null,
+      "public_hash": "ebe9864d34f2ba8e4bf0e545b38da5ded289322c6fd608ebf99852c2f55e44a9",
+      "registered_at": 1794716520.5390432,
+      "rx_time": 1794716544.182913,
+      "src": "never-started"
+    }
+  ]
+}

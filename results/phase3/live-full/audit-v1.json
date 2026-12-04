@@ -1,0 +1,5806 @@
+{
+  "auditor_sha256": "7e9b74a8bd77dad860181c8b687f8ee3b6397b81cf3d71195e3ec9d4327333f0",
+  "counts": {
+    "checkpoint_deliveries": 20907,
+    "covered_events": 52072,
+    "heartbeats": 6745,
+    "runs": 180,
+    "signed_records": 571,
+    "verifier_snapshots": 120957
+  },
+  "input_suite": "suite-v2.json",
+  "input_suite_sha256": "3152af2136ec847d8d65b8887983e4c9527a90d4cd368d062d1a0c9490563cc9",
+  "runs": [
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r00-a00-20210000",
+      "seed": 20210000
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r01-a00-20210001",
+      "seed": 20210001
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r02-a00-20210002",
+      "seed": 20210002
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r03-a00-20210003",
+      "seed": 20210003
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r04-a00-20210004",
+      "seed": 20210004
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r05-a00-20210005",
+      "seed": 20210005
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r06-a00-20210006",
+      "seed": 20210006
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r07-a00-20210007",
+      "seed": 20210007
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r08-a00-20210008",
+      "seed": 20210008
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r09-a00-20210009",
+      "seed": 20210009
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r10-a00-20210010",
+      "seed": 20210010
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r11-a00-20210011",
+      "seed": 20210011
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r12-a00-20210012",
+      "seed": 20210012
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r13-a00-20210013",
+      "seed": 20210013
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r14-a00-20210014",
+      "seed": 20210014
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r15-a00-20210015",
+      "seed": 20210015
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r16-a00-20210016",
+      "seed": 20210016
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r17-a00-20210017",
+      "seed": 20210017
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r18-a00-20210018",
+      "seed": 20210018
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r19-a00-20210019",
+      "seed": 20210019
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r20-a00-20210020",
+      "seed": 20210020
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r21-a00-20210021",
+      "seed": 20210021
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r22-a00-20210022",
+      "seed": 20210022
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r23-a00-20210023",
+      "seed": 20210023
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r24-a00-20210024",
+      "seed": 20210024
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r25-a00-20210025",
+      "seed": 20210025
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r26-a00-20210026",
+      "seed": 20210026
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r27-a00-20210027",
+      "seed": 20210027
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r28-a00-20210028",
+      "seed": 20210028
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T10",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T10-r29-a00-20210029",
+      "seed": 20210029
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r00-a00-20208000",
+      "seed": 20208000
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r01-a00-20208001",
+      "seed": 20208001
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r02-a00-20208002",
+      "seed": 20208002
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r03-a00-20208003",
+      "seed": 20208003
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r04-a00-20208004",
+      "seed": 20208004
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r05-a00-20208005",
+      "seed": 20208005
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r06-a00-20208006",
+      "seed": 20208006
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r07-a00-20208007",
+      "seed": 20208007
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r08-a00-20208008",
+      "seed": 20208008
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r09-a00-20208009",
+      "seed": 20208009
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r10-a00-20208010",
+      "seed": 20208010
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r11-a00-20208011",
+      "seed": 20208011
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r12-a00-20208012",
+      "seed": 20208012
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r13-a00-20208013",
+      "seed": 20208013
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r14-a00-20208014",
+      "seed": 20208014
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r15-a00-20208015",
+      "seed": 20208015
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r16-a00-20208016",
+      "seed": 20208016
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r17-a00-20208017",
+      "seed": 20208017
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r18-a00-20208018",
+      "seed": 20208018
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r19-a00-20208019",
+      "seed": 20208019
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r20-a01-100000180",
+      "seed": 100000180
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r21-a00-20208021",
+      "seed": 20208021
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r22-a00-20208022",
+      "seed": 20208022
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r23-a00-20208023",
+      "seed": 20208023
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r24-a00-20208024",
+      "seed": 20208024
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r25-a00-20208025",
+      "seed": 20208025
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r26-a00-20208026",
+      "seed": 20208026
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r27-a00-20208027",
+      "seed": 20208027
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r28-a00-20208028",
+      "seed": 20208028
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "T8",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "T8-r29-a00-20208029",
+      "seed": 20208029
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828005.510734,
+            "design": "N1a",
+            "dropped_wall_s": 1794828006.505267,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828006.494801
+          },
+          {
+            "all_filters_effective_wall_s": 1794828005.510734,
+            "design": "N1b",
+            "dropped_wall_s": 1794828006.505156,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828006.494801
+          },
+          {
+            "all_filters_effective_wall_s": 1794828005.510734,
+            "design": "N2",
+            "dropped_wall_s": 1794828006.50503,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828006.494801
+          },
+          {
+            "all_filters_effective_wall_s": 1794828005.510734,
+            "design": "H",
+            "dropped_wall_s": 1794828006.505076,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828006.494801
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828011.229113
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828011.27458,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828006.505953,
+              "retries": [],
+              "sent_wall_s": 1794828006.501578,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828009.3122072,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828006.4961128
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828011.229113
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828011.275012,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828006.505953,
+              "retries": [],
+              "sent_wall_s": 1794828006.501578,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828009.312324,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828006.4961128
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828011.229113
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828011.273765,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828006.505953,
+              "retries": [],
+              "sent_wall_s": 1794828006.501578,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828009.31236,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828006.4961128
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r00-a00-20209000",
+      "seed": 20209000
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828030.473579,
+            "design": "N1a",
+            "dropped_wall_s": 1794828031.4639192,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828031.457966
+          },
+          {
+            "all_filters_effective_wall_s": 1794828030.473579,
+            "design": "N1b",
+            "dropped_wall_s": 1794828031.463763,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828031.457966
+          },
+          {
+            "all_filters_effective_wall_s": 1794828030.473579,
+            "design": "N2",
+            "dropped_wall_s": 1794828031.463923,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828031.457966
+          },
+          {
+            "all_filters_effective_wall_s": 1794828030.473579,
+            "design": "H",
+            "dropped_wall_s": 1794828031.463746,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828031.457966
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828036.098798
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828036.12032,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828031.464517,
+              "retries": [],
+              "sent_wall_s": 1794828031.462836,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828034.248322,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828031.458813
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828036.098798
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828036.120849,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828031.464517,
+              "retries": [],
+              "sent_wall_s": 1794828031.462836,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828034.2484019,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828031.458813
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828036.098798
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828036.121539,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828031.464517,
+              "retries": [],
+              "sent_wall_s": 1794828031.462836,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828034.2485209,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828031.458813
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r01-a00-20209001",
+      "seed": 20209001
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828055.158784,
+            "design": "N1a",
+            "dropped_wall_s": 1794828056.156578,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828056.142948
+          },
+          {
+            "all_filters_effective_wall_s": 1794828055.158784,
+            "design": "N1b",
+            "dropped_wall_s": 1794828056.1564531,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828056.142948
+          },
+          {
+            "all_filters_effective_wall_s": 1794828055.158784,
+            "design": "N2",
+            "dropped_wall_s": 1794828056.157553,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828056.142948
+          },
+          {
+            "all_filters_effective_wall_s": 1794828055.158784,
+            "design": "H",
+            "dropped_wall_s": 1794828056.157514,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828056.142948
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828061.781555
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 80,
+          "detected_at": 1794828061.8032799,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828056.15781,
+              "retries": [],
+              "sent_wall_s": 1794828056.1570501,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828059.872215,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828056.1446168
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828061.781555
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 80,
+          "detected_at": 1794828061.80455,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828056.15781,
+              "retries": [],
+              "sent_wall_s": 1794828056.1570501,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828059.8722801,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828056.1446168
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828061.781555
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 80,
+          "detected_at": 1794828061.803534,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828056.15781,
+              "retries": [],
+              "sent_wall_s": 1794828056.1570501,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828059.869843,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828056.1446168
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r02-a00-20209002",
+      "seed": 20209002
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828080.913392,
+            "design": "N1a",
+            "dropped_wall_s": 1794828081.90281,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828081.890281
+          },
+          {
+            "all_filters_effective_wall_s": 1794828080.913392,
+            "design": "N1b",
+            "dropped_wall_s": 1794828081.902731,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828081.890281
+          },
+          {
+            "all_filters_effective_wall_s": 1794828080.913392,
+            "design": "N2",
+            "dropped_wall_s": 1794828081.9037771,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828081.890281
+          },
+          {
+            "all_filters_effective_wall_s": 1794828080.913392,
+            "design": "H",
+            "dropped_wall_s": 1794828081.903849,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828081.890281
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828087.516139
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 81,
+          "detected_at": 1794828087.539155,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828081.904232,
+              "retries": [],
+              "sent_wall_s": 1794828081.903466,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828085.659698,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828081.891893
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828087.516139
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 81,
+          "detected_at": 1794828087.537366,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828081.904232,
+              "retries": [],
+              "sent_wall_s": 1794828081.903466,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828085.659816,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828081.891893
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828087.516139
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 81,
+          "detected_at": 1794828087.5393438,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828081.904232,
+              "retries": [],
+              "sent_wall_s": 1794828081.903466,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828085.659814,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828081.891893
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r03-a00-20209003",
+      "seed": 20209003
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828106.734949,
+            "design": "N1a",
+            "dropped_wall_s": 1794828107.732577,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828107.719304
+          },
+          {
+            "all_filters_effective_wall_s": 1794828106.734949,
+            "design": "N1b",
+            "dropped_wall_s": 1794828107.732429,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828107.719304
+          },
+          {
+            "all_filters_effective_wall_s": 1794828106.734949,
+            "design": "N2",
+            "dropped_wall_s": 1794828107.7334669,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828107.719304
+          },
+          {
+            "all_filters_effective_wall_s": 1794828106.734949,
+            "design": "H",
+            "dropped_wall_s": 1794828107.7333992,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828107.719304
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828112.303363
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 79,
+          "detected_at": 1794828112.3168042,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828107.733769,
+              "retries": [],
+              "sent_wall_s": 1794828107.732845,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828111.178345,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828107.7209642
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828112.303363
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 79,
+          "detected_at": 1794828112.3169222,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828107.733769,
+              "retries": [],
+              "sent_wall_s": 1794828107.732845,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828111.178487,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828107.7209642
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828112.303363
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 79,
+          "detected_at": 1794828112.317018,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828107.733769,
+              "retries": [],
+              "sent_wall_s": 1794828107.732845,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828111.178567,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828107.7209642
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r04-a00-20209004",
+      "seed": 20209004
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828131.4246058,
+            "design": "N1a",
+            "dropped_wall_s": 1794828132.420796,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828132.410352
+          },
+          {
+            "all_filters_effective_wall_s": 1794828131.4246058,
+            "design": "N1b",
+            "dropped_wall_s": 1794828132.4207628,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828132.410352
+          },
+          {
+            "all_filters_effective_wall_s": 1794828131.4246058,
+            "design": "N2",
+            "dropped_wall_s": 1794828132.420939,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828132.410352
+          },
+          {
+            "all_filters_effective_wall_s": 1794828131.4246058,
+            "design": "H",
+            "dropped_wall_s": 1794828132.421004,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828132.410352
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828137.020749
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828137.045353,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828132.4220319,
+              "retries": [],
+              "sent_wall_s": 1794828132.4196138,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828135.833302,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828132.41208
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828137.020749
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828137.045992,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828132.4220319,
+              "retries": [],
+              "sent_wall_s": 1794828132.4196138,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828135.833441,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828132.41208
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828137.020749
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828137.046411,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828132.4220319,
+              "retries": [],
+              "sent_wall_s": 1794828132.4196138,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828135.833429,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828132.41208
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r05-a00-20209005",
+      "seed": 20209005
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828180.007902,
+            "design": "N1a",
+            "dropped_wall_s": 1794828181.0077178,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828180.993661
+          },
+          {
+            "all_filters_effective_wall_s": 1794828180.007902,
+            "design": "N1b",
+            "dropped_wall_s": 1794828181.007787,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828180.993661
+          },
+          {
+            "all_filters_effective_wall_s": 1794828180.007902,
+            "design": "N2",
+            "dropped_wall_s": 1794828181.008866,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828180.993661
+          },
+          {
+            "all_filters_effective_wall_s": 1794828180.007902,
+            "design": "H",
+            "dropped_wall_s": 1794828181.008786,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828180.993661
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828185.586102
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828185.6021178,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828181.0091252,
+              "retries": [],
+              "sent_wall_s": 1794828181.0082262,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828183.783541,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828180.995486
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828185.586102
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828185.603565,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828181.0091252,
+              "retries": [],
+              "sent_wall_s": 1794828181.0082262,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828183.7830641,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828180.995486
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828185.586102
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828185.603368,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828181.0091252,
+              "retries": [],
+              "sent_wall_s": 1794828181.0082262,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828183.782689,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828180.995486
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r07-a00-20209007",
+      "seed": 20209007
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828204.6971252,
+            "design": "N1a",
+            "dropped_wall_s": 1794828205.685257,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828205.679636
+          },
+          {
+            "all_filters_effective_wall_s": 1794828204.6971252,
+            "design": "N1b",
+            "dropped_wall_s": 1794828205.685344,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828205.679636
+          },
+          {
+            "all_filters_effective_wall_s": 1794828204.6971252,
+            "design": "N2",
+            "dropped_wall_s": 1794828205.685172,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828205.679636
+          },
+          {
+            "all_filters_effective_wall_s": 1794828204.6971252,
+            "design": "H",
+            "dropped_wall_s": 1794828205.685386,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828205.679636
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828209.2492118
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828209.2813299,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828205.685954,
+              "retries": [],
+              "sent_wall_s": 1794828205.68475,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828208.029053,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828205.68045
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828209.2492118
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828209.282934,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828205.685954,
+              "retries": [],
+              "sent_wall_s": 1794828205.68475,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828208.0287821,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828205.68045
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828209.2492118
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828209.2826939,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828205.685954,
+              "retries": [],
+              "sent_wall_s": 1794828205.68475,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828208.028718,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828205.68045
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r08-a00-20209008",
+      "seed": 20209008
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828228.418417,
+            "design": "N1a",
+            "dropped_wall_s": 1794828229.411304,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828229.404184
+          },
+          {
+            "all_filters_effective_wall_s": 1794828228.418417,
+            "design": "N1b",
+            "dropped_wall_s": 1794828229.411148,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828229.404184
+          },
+          {
+            "all_filters_effective_wall_s": 1794828228.418417,
+            "design": "N2",
+            "dropped_wall_s": 1794828229.4111161,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828229.404184
+          },
+          {
+            "all_filters_effective_wall_s": 1794828228.418417,
+            "design": "H",
+            "dropped_wall_s": 1794828229.411113,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828229.404184
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828234.016216
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 79,
+          "detected_at": 1794828234.041574,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828229.4120278,
+              "retries": [],
+              "sent_wall_s": 1794828229.41013,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828232.742653,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828229.40529
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828234.016216
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 79,
+          "detected_at": 1794828234.040224,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828229.4120278,
+              "retries": [],
+              "sent_wall_s": 1794828229.41013,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828232.742454,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828229.40529
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828234.016216
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 79,
+          "detected_at": 1794828234.040961,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828229.4120278,
+              "retries": [],
+              "sent_wall_s": 1794828229.41013,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828232.7425668,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828229.40529
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r09-a00-20209009",
+      "seed": 20209009
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828276.7477918,
+            "design": "N1a",
+            "dropped_wall_s": 1794828277.742461,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828277.728896
+          },
+          {
+            "all_filters_effective_wall_s": 1794828276.7477918,
+            "design": "N1b",
+            "dropped_wall_s": 1794828277.7428238,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828277.728896
+          },
+          {
+            "all_filters_effective_wall_s": 1794828276.7477918,
+            "design": "N2",
+            "dropped_wall_s": 1794828277.7449012,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828277.728896
+          },
+          {
+            "all_filters_effective_wall_s": 1794828276.7477918,
+            "design": "H",
+            "dropped_wall_s": 1794828277.7440908,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828277.728896
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828281.3711958
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828281.393898,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828277.74452,
+              "retries": [],
+              "sent_wall_s": 1794828277.7437131,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828280.30146,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828277.731134
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828281.3711958
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828281.3938382,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828277.74452,
+              "retries": [],
+              "sent_wall_s": 1794828277.7437131,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828280.3013918,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828277.731134
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828281.3711958
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828281.393158,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828277.74452,
+              "retries": [],
+              "sent_wall_s": 1794828277.7437131,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828280.3015108,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828277.731134
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r11-a00-20209011",
+      "seed": 20209011
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828300.4270551,
+            "design": "N1a",
+            "dropped_wall_s": 1794828301.446271,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828301.423314
+          },
+          {
+            "all_filters_effective_wall_s": 1794828300.4270551,
+            "design": "N1b",
+            "dropped_wall_s": 1794828301.444098,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828301.423314
+          },
+          {
+            "all_filters_effective_wall_s": 1794828300.4270551,
+            "design": "N2",
+            "dropped_wall_s": 1794828301.4514828,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828301.423314
+          },
+          {
+            "all_filters_effective_wall_s": 1794828300.4270551,
+            "design": "H",
+            "dropped_wall_s": 1794828301.4516969,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828301.423314
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828305.116732
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828305.138178,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828301.452172,
+              "retries": [],
+              "sent_wall_s": 1794828301.449919,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828304.0359948,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828301.426673
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828305.116732
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828305.137333,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828301.452172,
+              "retries": [],
+              "sent_wall_s": 1794828301.449919,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828304.03408,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828301.426673
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828305.116732
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828305.1384268,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828301.452172,
+              "retries": [],
+              "sent_wall_s": 1794828301.449919,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828304.035852,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828301.426673
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r12-a00-20209012",
+      "seed": 20209012
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828324.361538,
+            "design": "N1a",
+            "dropped_wall_s": 1794828325.3517828,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828325.34242
+          },
+          {
+            "all_filters_effective_wall_s": 1794828324.361538,
+            "design": "N1b",
+            "dropped_wall_s": 1794828325.351626,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828325.34242
+          },
+          {
+            "all_filters_effective_wall_s": 1794828324.361538,
+            "design": "N2",
+            "dropped_wall_s": 1794828325.3519611,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828325.34242
+          },
+          {
+            "all_filters_effective_wall_s": 1794828324.361538,
+            "design": "H",
+            "dropped_wall_s": 1794828325.352017,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828325.34242
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828330.0460968
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828330.070425,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828325.353088,
+              "retries": [],
+              "sent_wall_s": 1794828325.350912,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828328.317205,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828325.344091
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828330.0460968
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828330.0696058,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828325.353088,
+              "retries": [],
+              "sent_wall_s": 1794828325.350912,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828328.317135,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828325.344091
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828330.0460968
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828330.071326,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828325.353088,
+              "retries": [],
+              "sent_wall_s": 1794828325.350912,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828328.3172412,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828325.344091
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r13-a00-20209013",
+      "seed": 20209013
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828349.310039,
+            "design": "N1a",
+            "dropped_wall_s": 1794828350.307712,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828350.300689
+          },
+          {
+            "all_filters_effective_wall_s": 1794828349.310039,
+            "design": "N1b",
+            "dropped_wall_s": 1794828350.30782,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828350.300689
+          },
+          {
+            "all_filters_effective_wall_s": 1794828349.310039,
+            "design": "N2",
+            "dropped_wall_s": 1794828350.3111649,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828350.300689
+          },
+          {
+            "all_filters_effective_wall_s": 1794828349.310039,
+            "design": "H",
+            "dropped_wall_s": 1794828350.310942,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828350.300689
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828354.919536
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 79,
+          "detected_at": 1794828354.946065,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828350.315635,
+              "retries": [],
+              "sent_wall_s": 1794828350.306865,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828353.813369,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828350.301973
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828354.919536
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 79,
+          "detected_at": 1794828354.9469419,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828350.315635,
+              "retries": [],
+              "sent_wall_s": 1794828350.306865,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828353.815114,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828350.301973
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828354.919536
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 79,
+          "detected_at": 1794828354.9451678,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828350.315635,
+              "retries": [],
+              "sent_wall_s": 1794828350.306865,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828353.8152902,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828350.301973
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r14-a00-20209014",
+      "seed": 20209014
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828374.162564,
+            "design": "N1a",
+            "dropped_wall_s": 1794828375.154052,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828375.143596
+          },
+          {
+            "all_filters_effective_wall_s": 1794828374.162564,
+            "design": "N1b",
+            "dropped_wall_s": 1794828375.1539981,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828375.143596
+          },
+          {
+            "all_filters_effective_wall_s": 1794828374.162564,
+            "design": "N2",
+            "dropped_wall_s": 1794828375.154001,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828375.143596
+          },
+          {
+            "all_filters_effective_wall_s": 1794828374.162564,
+            "design": "H",
+            "dropped_wall_s": 1794828375.154151,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828375.143596
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828378.824461
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 77,
+          "detected_at": 1794828378.842087,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828375.1551092,
+              "retries": [],
+              "sent_wall_s": 1794828375.1532469,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828377.217184,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828375.145443
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828378.824461
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 77,
+          "detected_at": 1794828378.8429341,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828375.1551092,
+              "retries": [],
+              "sent_wall_s": 1794828375.1532469,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828377.216417,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828375.145443
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828378.824461
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 77,
+          "detected_at": 1794828378.841324,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828375.1551092,
+              "retries": [],
+              "sent_wall_s": 1794828375.1532469,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828377.219318,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828375.145443
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r15-a00-20209015",
+      "seed": 20209015
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828420.601629,
+            "design": "N1a",
+            "dropped_wall_s": 1794828421.5782661,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828421.572911
+          },
+          {
+            "all_filters_effective_wall_s": 1794828420.601629,
+            "design": "N1b",
+            "dropped_wall_s": 1794828421.578391,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828421.572911
+          },
+          {
+            "all_filters_effective_wall_s": 1794828420.601629,
+            "design": "N2",
+            "dropped_wall_s": 1794828421.578476,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828421.572911
+          },
+          {
+            "all_filters_effective_wall_s": 1794828420.601629,
+            "design": "H",
+            "dropped_wall_s": 1794828421.5784051,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828421.572911
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828427.263168
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 81,
+          "detected_at": 1794828427.277886,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828421.579059,
+              "retries": [],
+              "sent_wall_s": 1794828421.5776489,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828425.514731,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828421.57375
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828427.263168
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 81,
+          "detected_at": 1794828427.276083,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828421.579059,
+              "retries": [],
+              "sent_wall_s": 1794828421.5776489,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828425.514529,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828421.57375
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828427.263168
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 81,
+          "detected_at": 1794828427.277744,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828421.579059,
+              "retries": [],
+              "sent_wall_s": 1794828421.5776489,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828425.514335,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828421.57375
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r17-a00-20209017",
+      "seed": 20209017
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828446.33746,
+            "design": "N1a",
+            "dropped_wall_s": 1794828447.3015292,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828447.283653
+          },
+          {
+            "all_filters_effective_wall_s": 1794828446.33746,
+            "design": "N1b",
+            "dropped_wall_s": 1794828447.301378,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828447.283653
+          },
+          {
+            "all_filters_effective_wall_s": 1794828446.33746,
+            "design": "N2",
+            "dropped_wall_s": 1794828447.302391,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828447.283653
+          },
+          {
+            "all_filters_effective_wall_s": 1794828446.33746,
+            "design": "H",
+            "dropped_wall_s": 1794828447.302486,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828447.283653
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828450.953099
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 77,
+          "detected_at": 1794828450.9785862,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828447.30279,
+              "retries": [],
+              "sent_wall_s": 1794828447.301907,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828449.2986188,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828447.285981
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828450.953099
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 77,
+          "detected_at": 1794828450.979233,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828447.30279,
+              "retries": [],
+              "sent_wall_s": 1794828447.301907,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828449.299115,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828447.285981
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828450.953099
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 77,
+          "detected_at": 1794828450.979303,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828447.30279,
+              "retries": [],
+              "sent_wall_s": 1794828447.301907,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828449.2988422,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828447.285981
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r18-a00-20209018",
+      "seed": 20209018
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828469.95855,
+            "design": "N1a",
+            "dropped_wall_s": 1794828470.968956,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828470.949003
+          },
+          {
+            "all_filters_effective_wall_s": 1794828469.95855,
+            "design": "N1b",
+            "dropped_wall_s": 1794828470.970485,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828470.949003
+          },
+          {
+            "all_filters_effective_wall_s": 1794828469.95855,
+            "design": "N2",
+            "dropped_wall_s": 1794828470.969804,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828470.949003
+          },
+          {
+            "all_filters_effective_wall_s": 1794828469.95855,
+            "design": "H",
+            "dropped_wall_s": 1794828470.9700139,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828470.949003
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828475.6838999
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828475.7073028,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828470.970397,
+              "retries": [],
+              "sent_wall_s": 1794828470.9687512,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828474.604681,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828470.951164
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828475.6838999
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828475.706364,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828470.970397,
+              "retries": [],
+              "sent_wall_s": 1794828470.9687512,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828474.60479,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828470.951164
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828475.6838999
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828475.706558,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828470.970397,
+              "retries": [],
+              "sent_wall_s": 1794828470.9687512,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828474.604405,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828470.951164
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r19-a00-20209019",
+      "seed": 20209019
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828494.8635478,
+            "design": "N1a",
+            "dropped_wall_s": 1794828495.893195,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828495.854103
+          },
+          {
+            "all_filters_effective_wall_s": 1794828494.8635478,
+            "design": "N1b",
+            "dropped_wall_s": 1794828495.891711,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828495.854103
+          },
+          {
+            "all_filters_effective_wall_s": 1794828494.8635478,
+            "design": "N2",
+            "dropped_wall_s": 1794828495.893406,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828495.854103
+          },
+          {
+            "all_filters_effective_wall_s": 1794828494.8635478,
+            "design": "H",
+            "dropped_wall_s": 1794828495.893555,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828495.854103
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828501.512728
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 81,
+          "detected_at": 1794828501.5260391,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828495.89407,
+              "retries": [],
+              "sent_wall_s": 1794828495.8921611,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828499.697669,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828495.85787
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828501.512728
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 81,
+          "detected_at": 1794828501.526209,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828495.89407,
+              "retries": [],
+              "sent_wall_s": 1794828495.8921611,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828499.697906,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828495.85787
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828501.512728
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 81,
+          "detected_at": 1794828501.524787,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828495.89407,
+              "retries": [],
+              "sent_wall_s": 1794828495.8921611,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828499.6975749,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828495.85787
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r20-a00-20209020",
+      "seed": 20209020
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828520.6297019,
+            "design": "N1a",
+            "dropped_wall_s": 1794828521.612194,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828521.605324
+          },
+          {
+            "all_filters_effective_wall_s": 1794828520.6297019,
+            "design": "N1b",
+            "dropped_wall_s": 1794828521.6119528,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828521.605324
+          },
+          {
+            "all_filters_effective_wall_s": 1794828520.6297019,
+            "design": "N2",
+            "dropped_wall_s": 1794828521.6131608,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828521.605324
+          },
+          {
+            "all_filters_effective_wall_s": 1794828520.6297019,
+            "design": "H",
+            "dropped_wall_s": 1794828521.612056,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828521.605324
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828525.29474
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828525.319296,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828521.612573,
+              "retries": [],
+              "sent_wall_s": 1794828521.611456,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828523.6761112,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828521.6066508
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828525.29474
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828525.3182862,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828521.612573,
+              "retries": [],
+              "sent_wall_s": 1794828521.611456,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828523.679117,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828521.6066508
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828525.29474
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828525.3173912,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828521.612573,
+              "retries": [],
+              "sent_wall_s": 1794828521.611456,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828523.67622,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828521.6066508
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r21-a00-20209021",
+      "seed": 20209021
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828544.5409129,
+            "design": "N1a",
+            "dropped_wall_s": 1794828545.538662,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828545.529374
+          },
+          {
+            "all_filters_effective_wall_s": 1794828544.5409129,
+            "design": "N1b",
+            "dropped_wall_s": 1794828545.538534,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828545.529374
+          },
+          {
+            "all_filters_effective_wall_s": 1794828544.5409129,
+            "design": "N2",
+            "dropped_wall_s": 1794828545.541273,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828545.529374
+          },
+          {
+            "all_filters_effective_wall_s": 1794828544.5409129,
+            "design": "H",
+            "dropped_wall_s": 1794828545.541387,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828545.529374
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828549.167246
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828549.200299,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828545.541704,
+              "retries": [],
+              "sent_wall_s": 1794828545.5409641,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828547.5881028,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828545.530624
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828549.167246
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828549.2000299,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828545.541704,
+              "retries": [],
+              "sent_wall_s": 1794828545.5409641,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828547.5875359,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828545.530624
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828549.167246
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828549.197037,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828545.541704,
+              "retries": [],
+              "sent_wall_s": 1794828545.5409641,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828547.587646,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828545.530624
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r22-a00-20209022",
+      "seed": 20209022
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828568.6284952,
+            "design": "N1a",
+            "dropped_wall_s": 1794828569.601899,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828569.59189
+          },
+          {
+            "all_filters_effective_wall_s": 1794828568.6284952,
+            "design": "N1b",
+            "dropped_wall_s": 1794828569.601658,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828569.59189
+          },
+          {
+            "all_filters_effective_wall_s": 1794828568.6284952,
+            "design": "N2",
+            "dropped_wall_s": 1794828569.601676,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828569.59189
+          },
+          {
+            "all_filters_effective_wall_s": 1794828568.6284952,
+            "design": "H",
+            "dropped_wall_s": 1794828569.601557,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828569.59189
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828574.236956
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828574.260747,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828569.602512,
+              "retries": [],
+              "sent_wall_s": 1794828569.600446,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828572.460095,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828569.5935638
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828574.236956
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828574.260522,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828569.602512,
+              "retries": [],
+              "sent_wall_s": 1794828569.600446,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828572.459983,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828569.5935638
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828574.236956
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794828574.2605,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828569.602512,
+              "retries": [],
+              "sent_wall_s": 1794828569.600446,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828572.46177,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828569.5935638
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r23-a00-20209023",
+      "seed": 20209023
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828593.417121,
+            "design": "N1a",
+            "dropped_wall_s": 1794828594.4111629,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828594.394633
+          },
+          {
+            "all_filters_effective_wall_s": 1794828593.417121,
+            "design": "N1b",
+            "dropped_wall_s": 1794828594.411079,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828594.394633
+          },
+          {
+            "all_filters_effective_wall_s": 1794828593.417121,
+            "design": "N2",
+            "dropped_wall_s": 1794828594.411103,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828594.394633
+          },
+          {
+            "all_filters_effective_wall_s": 1794828593.417121,
+            "design": "H",
+            "dropped_wall_s": 1794828594.4120479,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828594.394633
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828599.067966
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 79,
+          "detected_at": 1794828599.100503,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828594.4125319,
+              "retries": [],
+              "sent_wall_s": 1794828594.4059021,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828597.7534652,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828594.396091
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828599.067966
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 79,
+          "detected_at": 1794828599.100369,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828594.4125319,
+              "retries": [],
+              "sent_wall_s": 1794828594.4059021,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828597.753621,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828594.396091
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828599.067966
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 79,
+          "detected_at": 1794828599.098967,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828594.4125319,
+              "retries": [],
+              "sent_wall_s": 1794828594.4059021,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828597.7534652,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828594.396091
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r24-a00-20209024",
+      "seed": 20209024
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828642.2725918,
+            "design": "N1a",
+            "dropped_wall_s": 1794828643.270911,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828643.257842
+          },
+          {
+            "all_filters_effective_wall_s": 1794828642.2725918,
+            "design": "N1b",
+            "dropped_wall_s": 1794828643.270732,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828643.257842
+          },
+          {
+            "all_filters_effective_wall_s": 1794828642.2725918,
+            "design": "N2",
+            "dropped_wall_s": 1794828643.271252,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828643.257842
+          },
+          {
+            "all_filters_effective_wall_s": 1794828642.2725918,
+            "design": "H",
+            "dropped_wall_s": 1794828643.270707,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828643.257842
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828646.893991
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 77,
+          "detected_at": 1794828646.916119,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828643.2726882,
+              "retries": [],
+              "sent_wall_s": 1794828643.269239,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828645.656777,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828643.260608
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828646.893991
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 77,
+          "detected_at": 1794828646.918784,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828643.2726882,
+              "retries": [],
+              "sent_wall_s": 1794828643.269239,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828645.6567838,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828643.260608
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828646.893991
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 77,
+          "detected_at": 1794828646.9180028,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828643.2726882,
+              "retries": [],
+              "sent_wall_s": 1794828643.269239,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828645.65535,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828643.260608
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r26-a00-20209026",
+      "seed": 20209026
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828688.6466959,
+            "design": "N1a",
+            "dropped_wall_s": 1794828689.639033,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828689.624952
+          },
+          {
+            "all_filters_effective_wall_s": 1794828688.6466959,
+            "design": "N1b",
+            "dropped_wall_s": 1794828689.63867,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828689.624952
+          },
+          {
+            "all_filters_effective_wall_s": 1794828688.6466959,
+            "design": "N2",
+            "dropped_wall_s": 1794828689.640779,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828689.624952
+          },
+          {
+            "all_filters_effective_wall_s": 1794828688.6466959,
+            "design": "H",
+            "dropped_wall_s": 1794828689.6398458,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828689.624952
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828693.274453
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828693.308606,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828689.6401532,
+              "retries": [],
+              "sent_wall_s": 1794828689.639135,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828691.6514292,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828689.627288
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828693.274453
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828693.308311,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828689.6401532,
+              "retries": [],
+              "sent_wall_s": 1794828689.639135,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828691.6515682,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828689.627288
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828693.274453
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828693.309068,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828689.6401532,
+              "retries": [],
+              "sent_wall_s": 1794828689.639135,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828691.651489,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828689.627288
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r28-a00-20209028",
+      "seed": 20209028
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794828712.50623,
+            "design": "N1a",
+            "dropped_wall_s": 1794828713.5011158,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828713.489549
+          },
+          {
+            "all_filters_effective_wall_s": 1794828712.50623,
+            "design": "N1b",
+            "dropped_wall_s": 1794828713.500992,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828713.489549
+          },
+          {
+            "all_filters_effective_wall_s": 1794828712.50623,
+            "design": "N2",
+            "dropped_wall_s": 1794828713.501837,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828713.489549
+          },
+          {
+            "all_filters_effective_wall_s": 1794828712.50623,
+            "design": "H",
+            "dropped_wall_s": 1794828713.501853,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794828713.489549
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794828717.193932
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828717.241737,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828713.502191,
+              "retries": [],
+              "sent_wall_s": 1794828713.501347,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828715.5354629,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828713.491018
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828717.193932
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828717.241416,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828713.502191,
+              "retries": [],
+              "sent_wall_s": 1794828713.501347,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828715.535514,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828713.491018
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794828717.193932
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794828717.240725,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794828713.502191,
+              "retries": [],
+              "sent_wall_s": 1794828713.501347,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794828715.535658,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794828713.491018
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r29-a00-20209029",
+      "seed": 20209029
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r00-a00-20301000",
+      "seed": 20301000
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r01-a00-20301001",
+      "seed": 20301001
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r02-a00-20301002",
+      "seed": 20301002
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r03-a00-20301003",
+      "seed": 20301003
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r04-a00-20301004",
+      "seed": 20301004
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r05-a01-100000205",
+      "seed": 100000205
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r06-a00-20301006",
+      "seed": 20301006
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r07-a00-20301007",
+      "seed": 20301007
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r08-a00-20301008",
+      "seed": 20301008
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r09-a00-20301009",
+      "seed": 20301009
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r10-a00-20301010",
+      "seed": 20301010
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r11-a00-20301011",
+      "seed": 20301011
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r12-a00-20301012",
+      "seed": 20301012
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r13-a00-20301013",
+      "seed": 20301013
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r14-a00-20301014",
+      "seed": 20301014
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r15-a00-20301015",
+      "seed": 20301015
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r16-a00-20301016",
+      "seed": 20301016
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r17-a00-20301017",
+      "seed": 20301017
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r18-a00-20301018",
+      "seed": 20301018
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r19-a00-20301019",
+      "seed": 20301019
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r20-a00-20301020",
+      "seed": 20301020
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r21-a00-20301021",
+      "seed": 20301021
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r22-a00-20301022",
+      "seed": 20301022
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r23-a00-20301023",
+      "seed": 20301023
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r24-a00-20301024",
+      "seed": 20301024
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r25-a00-20301025",
+      "seed": 20301025
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r26-a00-20301026",
+      "seed": 20301026
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r27-a00-20301027",
+      "seed": 20301027
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r28-a00-20301028",
+      "seed": 20301028
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "bursty",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "bursty-r29-a00-20301029",
+      "seed": 20301029
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r00-a00-20303000",
+      "seed": 20303000
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r01-a00-20303001",
+      "seed": 20303001
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r02-a00-20303002",
+      "seed": 20303002
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r03-a00-20303003",
+      "seed": 20303003
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r04-a00-20303004",
+      "seed": 20303004
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r05-a00-20303005",
+      "seed": 20303005
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r06-a00-20303006",
+      "seed": 20303006
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r07-a00-20303007",
+      "seed": 20303007
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r08-a00-20303008",
+      "seed": 20303008
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r09-a00-20303009",
+      "seed": 20303009
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r10-a00-20303010",
+      "seed": 20303010
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r11-a00-20303011",
+      "seed": 20303011
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r12-a00-20303012",
+      "seed": 20303012
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r13-a00-20303013",
+      "seed": 20303013
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r14-a00-20303014",
+      "seed": 20303014
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r15-a00-20303015",
+      "seed": 20303015
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r16-a00-20303016",
+      "seed": 20303016
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r17-a00-20303017",
+      "seed": 20303017
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r18-a00-20303018",
+      "seed": 20303018
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r19-a00-20303019",
+      "seed": 20303019
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r20-a00-20303020",
+      "seed": 20303020
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r21-a00-20303021",
+      "seed": 20303021
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r22-a00-20303022",
+      "seed": 20303022
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r23-a00-20303023",
+      "seed": 20303023
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r24-a00-20303024",
+      "seed": 20303024
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r25-a00-20303025",
+      "seed": 20303025
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r26-a00-20303026",
+      "seed": 20303026
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r27-a00-20303027",
+      "seed": 20303027
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r28-a00-20303028",
+      "seed": 20303028
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "jitter",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "jitter-r29-a00-20303029",
+      "seed": 20303029
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r00-a00-20302000",
+      "seed": 20302000
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r01-a00-20302001",
+      "seed": 20302001
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r02-a00-20302002",
+      "seed": 20302002
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r03-a00-20302003",
+      "seed": 20302003
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r04-a00-20302004",
+      "seed": 20302004
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r05-a00-20302005",
+      "seed": 20302005
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r06-a00-20302006",
+      "seed": 20302006
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r07-a00-20302007",
+      "seed": 20302007
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r08-a00-20302008",
+      "seed": 20302008
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r09-a00-20302009",
+      "seed": 20302009
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r10-a00-20302010",
+      "seed": 20302010
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r11-a00-20302011",
+      "seed": 20302011
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r12-a00-20302012",
+      "seed": 20302012
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r13-a00-20302013",
+      "seed": 20302013
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r14-a00-20302014",
+      "seed": 20302014
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r15-a00-20302015",
+      "seed": 20302015
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r16-a00-20302016",
+      "seed": 20302016
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r17-a00-20302017",
+      "seed": 20302017
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r18-a00-20302018",
+      "seed": 20302018
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r19-a00-20302019",
+      "seed": 20302019
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r20-a00-20302020",
+      "seed": 20302020
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r21-a00-20302021",
+      "seed": 20302021
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r22-a00-20302022",
+      "seed": 20302022
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r23-a00-20302023",
+      "seed": 20302023
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r24-a00-20302024",
+      "seed": 20302024
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r25-a00-20302025",
+      "seed": 20302025
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r26-a00-20302026",
+      "seed": 20302026
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r27-a00-20302027",
+      "seed": 20302027
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r28-a00-20302028",
+      "seed": 20302028
+    },
+    {
+      "absence_timing_evidence": [],
+      "case": "quiet",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical"
+      ],
+      "run_id": "quiet-r29-a00-20302029",
+      "seed": 20302029
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794854906.61111,
+            "design": "N1a",
+            "dropped_wall_s": 1794854907.6058428,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854907.592118
+          },
+          {
+            "all_filters_effective_wall_s": 1794854906.61111,
+            "design": "N1b",
+            "dropped_wall_s": 1794854907.6057222,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854907.592118
+          },
+          {
+            "all_filters_effective_wall_s": 1794854906.61111,
+            "design": "N2",
+            "dropped_wall_s": 1794854907.606654,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854907.592118
+          },
+          {
+            "all_filters_effective_wall_s": 1794854906.61111,
+            "design": "H",
+            "dropped_wall_s": 1794854907.6066828,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854907.592118
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794854912.213046
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 79,
+          "detected_at": 1794854912.225255,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794854907.6070468,
+              "retries": [],
+              "sent_wall_s": 1794854907.6061199,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794854910.78124,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794854907.59389
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794854912.213046
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 79,
+          "detected_at": 1794854912.2237408,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794854907.6070468,
+              "retries": [],
+              "sent_wall_s": 1794854907.6061199,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794854910.7771788,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794854907.59389
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794854912.213046
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 79,
+          "detected_at": 1794854912.224959,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794854907.6070468,
+              "retries": [],
+              "sent_wall_s": 1794854907.6061199,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794854910.7811992,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794854907.59389
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r06-a01-100000046",
+      "seed": 100000046
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794854931.334063,
+            "design": "N1a",
+            "dropped_wall_s": 1794854932.334303,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854932.319441
+          },
+          {
+            "all_filters_effective_wall_s": 1794854931.334063,
+            "design": "N1b",
+            "dropped_wall_s": 1794854932.334055,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854932.319441
+          },
+          {
+            "all_filters_effective_wall_s": 1794854931.334063,
+            "design": "N2",
+            "dropped_wall_s": 1794854932.335356,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854932.319441
+          },
+          {
+            "all_filters_effective_wall_s": 1794854931.334063,
+            "design": "H",
+            "dropped_wall_s": 1794854932.335265,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854932.319441
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794854936.965652
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794854936.9866738,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794854932.335707,
+              "retries": [],
+              "sent_wall_s": 1794854932.334646,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794854935.740331,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794854932.321603
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794854936.965652
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794854936.989302,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794854932.335707,
+              "retries": [],
+              "sent_wall_s": 1794854932.334646,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794854935.7404191,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794854932.321603
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794854936.965652
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794854936.989428,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794854932.335707,
+              "retries": [],
+              "sent_wall_s": 1794854932.334646,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794854935.740633,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794854932.321603
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r10-a01-100000050",
+      "seed": 100000050
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794854956.134285,
+            "design": "N1a",
+            "dropped_wall_s": 1794854957.1256971,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854957.115196
+          },
+          {
+            "all_filters_effective_wall_s": 1794854956.134285,
+            "design": "N1b",
+            "dropped_wall_s": 1794854957.125814,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854957.115196
+          },
+          {
+            "all_filters_effective_wall_s": 1794854956.134285,
+            "design": "N2",
+            "dropped_wall_s": 1794854957.1267881,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854957.115196
+          },
+          {
+            "all_filters_effective_wall_s": 1794854956.134285,
+            "design": "H",
+            "dropped_wall_s": 1794854957.1267788,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854957.115196
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794854960.788532
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 77,
+          "detected_at": 1794854960.810561,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794854957.1271548,
+              "retries": [],
+              "sent_wall_s": 1794854957.126267,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794854959.62349,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794854957.11671
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794854960.788532
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 77,
+          "detected_at": 1794854960.809511,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794854957.1271548,
+              "retries": [],
+              "sent_wall_s": 1794854957.126267,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794854959.6237178,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794854957.11671
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794854960.788532
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 77,
+          "detected_at": 1794854960.810364,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794854957.1271548,
+              "retries": [],
+              "sent_wall_s": 1794854957.126267,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794854959.623598,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794854957.11671
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r16-a01-100000056",
+      "seed": 100000056
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794854979.8986838,
+            "design": "N1a",
+            "dropped_wall_s": 1794854980.8915079,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854980.885084
+          },
+          {
+            "all_filters_effective_wall_s": 1794854979.8986838,
+            "design": "N1b",
+            "dropped_wall_s": 1794854980.890352,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854980.885084
+          },
+          {
+            "all_filters_effective_wall_s": 1794854979.8986838,
+            "design": "N2",
+            "dropped_wall_s": 1794854980.891098,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854980.885084
+          },
+          {
+            "all_filters_effective_wall_s": 1794854979.8986838,
+            "design": "H",
+            "dropped_wall_s": 1794854980.890523,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794854980.885084
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794854984.528049
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794854984.553708,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794854980.891037,
+              "retries": [],
+              "sent_wall_s": 1794854980.889656,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794854983.126483,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794854980.886066
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794854984.528049
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794854984.554135,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794854980.891037,
+              "retries": [],
+              "sent_wall_s": 1794854980.889656,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794854983.1263518,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794854980.886066
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794854984.528049
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 76,
+          "detected_at": 1794854984.553331,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794854980.891037,
+              "retries": [],
+              "sent_wall_s": 1794854980.889656,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794854983.1262631,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794854980.886066
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r25-a01-100000065",
+      "seed": 100000065
+    },
+    {
+      "T9_procedure": {
+        "checks": [
+          {
+            "all_filters_effective_wall_s": 1794855003.646802,
+            "design": "N1a",
+            "dropped_wall_s": 1794855004.630611,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794855004.617956
+          },
+          {
+            "all_filters_effective_wall_s": 1794855003.646802,
+            "design": "N1b",
+            "dropped_wall_s": 1794855004.634038,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794855004.617956
+          },
+          {
+            "all_filters_effective_wall_s": 1794855003.646802,
+            "design": "N2",
+            "dropped_wall_s": 1794855004.633693,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794855004.617956
+          },
+          {
+            "all_filters_effective_wall_s": 1794855003.646802,
+            "design": "H",
+            "dropped_wall_s": 1794855004.633499,
+            "first_sequence": 30,
+            "signed_after_all_filters": true,
+            "signed_wall_s": 1794855004.617956
+          }
+        ],
+        "first_sequence": 30,
+        "verified": true
+      },
+      "absence_timing_evidence": [
+        {
+          "candidate_published_wall_s": [
+            1794855009.235801
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794855009.2618082,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794855004.634531,
+              "retries": [],
+              "sent_wall_s": 1794855004.629581,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794855007.4117818,
+          "instance": "H2",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794855004.620617
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794855009.235801
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794855009.261127,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794855004.634531,
+              "retries": [],
+              "sent_wall_s": 1794855004.629581,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794855007.411933,
+          "instance": "H3",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794855004.620617
+          ]
+        },
+        {
+          "candidate_published_wall_s": [
+            1794855009.235801
+          ],
+          "cause": "not inferred; candidate absence and delivery timing do not establish suppression",
+          "checkpoint_size": 78,
+          "detected_at": 1794855009.261958,
+          "event_delivery": [
+            {
+              "completed_wall_s": 1794855004.634531,
+              "retries": [],
+              "sent_wall_s": 1794855004.629581,
+              "status": 200
+            }
+          ],
+          "event_seq": 30,
+          "heartbeat_received_at": 1794855007.4129548,
+          "instance": "H4",
+          "present_in_exported_verified_coverage": false,
+          "record_seq": 1,
+          "source_id": "target",
+          "source_output_observed_wall_s": [
+            1794855004.620617
+          ]
+        }
+      ],
+      "case": "T9",
+      "checks": [
+        "all_verifier_snapshots_reproduced_without_truth",
+        "heartbeat_signed_bytes_identical",
+        "heartbeat_deadlines_identical",
+        "delivery_not_before_deadline",
+        "checkpoint_candidate_bytes_identical",
+        "same_first_T9_drop_signed_after_dispatch"
+      ],
+      "run_id": "T9-r27-a01-100000067",
+      "seed": 100000067
+    }
+  ],
+  "verified": true
+}

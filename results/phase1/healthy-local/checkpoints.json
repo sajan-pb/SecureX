@@ -1,0 +1,24 @@
+[
+  {
+    "consistency_from": 0,
+    "cosignature_timestamp": 1794708008,
+    "note": "securetrace.example/log\n5\niLllcvmvmDHx1OlALVoEuQmwiiLzvCbu3siJKmqPLCs=\n\n\u2014 securetrace.example/log +QRTp9/JypGDONbeMR5W3wC82WY6DKCdYVdz37MwR7RNaso6iUxaRMfdQX6ySQiBOsNhHs2H2OSXGT6TaO5CjyIK+A0=\n\u2014 securetrace.example/witness Ndll0wAAAABq+RIoBAaOZ0ITwVznGV6EtvfDBD+OYaijH+klMYmF14uxd3ZvUjTob+WyBqde5Xo4RNaX7kg2MzZTlQhpTmBLrZWeDw==\n",
+    "proof": [],
+    "root": "iLllcvmvmDHx1OlALVoEuQmwiiLzvCbu3siJKmqPLCs=",
+    "size": 5
+  },
+  {
+    "consistency_from": 5,
+    "cosignature_timestamp": 1794708009,
+    "note": "securetrace.example/log\n9\nLA41tUsYyZJ+6f5ukgegtHdhTvE49jLU20BS3b2RIng=\n\n\u2014 securetrace.example/log +QRTp4c62rHTS8NEaINZq8RzZOzovMdjH01G9F0nYKcVlNg3ViAUTcuHth/C2bVa6itP7Xy+IEPRSBYYUQQgud35kAc=\n\u2014 securetrace.example/witness Ndll0wAAAABq+RIp8Kt465pBUXsmoS+EYeWwaYZwrpDUDomM6pSGD2tVxFVGiYdAJGr5pOUcdWXPz1XuZfZGcJmP5xt2570RUQZ9Dg==\n",
+    "proof": [
+      "9luE8SQ50wAwrQ4lHgevt+oDJo+TFOFryu0zafaLCbg=",
+      "pwnMCL9/FzmyUoOnldgdaJu3gV7EwjQYs6TOy2hc+gE=",
+      "ZQyLkaYevqaZ+yHzxOYM9ZhU/WODNkQII3MVr90WeHE=",
+      "bqr6foxa9qCyCJXs2jXQrTulwhf9Zlb+aZaH7G8g7vA=",
+      "Dpxt/m7Zzp2kTZz5sR5pSyI2gjalWu+TdakDrfMlTe8="
+    ],
+    "root": "LA41tUsYyZJ+6f5ukgegtHdhTvE49jLU20BS3b2RIng=",
+    "size": 9
+  }
+]

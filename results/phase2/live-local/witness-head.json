@@ -1,0 +1,10 @@
+{
+  "body": {
+    "authority": "securetrace.example/witness",
+    "kind": "record_chain_head",
+    "last_hash": "3f80a6284427f033f7b04eeb3667620168efbaf1126432a9ff27d35a93b7bee4",
+    "last_seq": 7,
+    "signed_at": 1794716544.188246
+  },
+  "signature": "sVJC3cQXyrRpbWLHlnE2EorXMdCIhGTk6mhm/Gfq2mREo6ab8PUrRgFaeKDN0NKYMIbVEPOUho4tcvvkCb80Bg=="
+}

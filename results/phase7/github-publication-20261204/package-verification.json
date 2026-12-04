@@ -1,0 +1,29 @@
+{
+  "verified": true,
+  "export_sha256": "887ff69ead7cadd22eba04b9c71e09ab06cac762b5a7c03e5e720650f5877105",
+  "source_events": 63,
+  "witness_records": 1,
+  "metadata": {
+    "case_id": "T8-r00-a00-20208000",
+    "clock_scope": "real separate-process live run; guarded wall/monotonic clocks",
+    "coverage_limit": "Only exported verified ranges; no claim for events outside them.",
+    "k": 3,
+    "run_count": 1,
+    "seed": 20208000,
+    "source_ranges": {
+      "control": {
+        "first": 1,
+        "last": 34
+      },
+      "target": {
+        "first": 1,
+        "last": 29
+      }
+    },
+    "witness_retained_verified_limits": {
+      "control": 34,
+      "target": 29
+    }
+  },
+  "footer": "Draft \u2014 preparation package, not a legal certificate"
+}

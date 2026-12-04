@@ -1,0 +1,8 @@
+{
+  "checkpoint_and_event_verified": true,
+  "phase": "after",
+  "checkpoint_size": 856,
+  "source_id": "windows-check",
+  "verified_event_seq": 1,
+  "witness_record_count": 4
+}

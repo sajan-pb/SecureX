@@ -1,0 +1,104 @@
+{
+  "all_bytes_identical": true,
+  "config": {
+    "generator_version": 1,
+    "record_state": "unsigned_fixture_inputs"
+  },
+  "environment": {
+    "packages": {
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.4",
+      "PyYAML": "6.0.3",
+      "Pygments": "2.21.0",
+      "annotated-doc": "0.0.6",
+      "annotated-types": "0.8.0",
+      "anyio": "4.16.0",
+      "cachetools": "7.2.1",
+      "certifi": "2026.10.23",
+      "cffi": "2.1.1",
+      "click": "8.5.1",
+      "contourpy": "1.4.0",
+      "cryptography": "50.0.2",
+      "cycler": "0.12.1",
+      "fastapi": "0.163.0",
+      "fonttools": "4.68.0",
+      "h11": "0.16.0",
+      "httpcore": "1.0.9",
+      "httptools": "0.9.0",
+      "httpx": "0.28.1",
+      "idna": "3.20",
+      "iniconfig": "2.3.1",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.11.2",
+      "numpy": "2.4.6",
+      "opentelemetry-api": "1.45.2",
+      "packaging": "26.3",
+      "pillow": "13.0.0",
+      "pip": "26.2.1",
+      "pluggy": "1.7.0",
+      "pycparser": "3.12",
+      "pydantic": "2.14.3",
+      "pydantic_core": "2.50.4",
+      "pymerkle": "7.0.0",
+      "pyparsing": "3.3.3",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "python-dotenv": "1.2.4",
+      "securetrace": "0.0.0",
+      "starlette": "1.10.0",
+      "typing-inspection": "0.4.5",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "uvicorn": "0.54.0",
+      "uvloop": "0.23.0",
+      "watchfiles": "1.3.0",
+      "websockets": "17.4"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.8"
+  },
+  "experiment": "phase0_fixture_reproducibility",
+  "not_measured": [
+    "attack detection",
+    "coverage",
+    "latency",
+    "privacy scores",
+    "Windows execution"
+  ],
+  "run_count": 2,
+  "runs": [
+    {
+      "answer_sheet_sha256": "1184cad42f1ddd118747014d71b29ed721f947053f2948cfbcc242aec26b53b7",
+      "input_sha256": {
+        "case-omission/case.json": "9274f1c93af319c56bd41a3a05383ff7ff752eb3cf8bc41b7a20b83b6e55431e",
+        "case-omission/events.jsonl": "b00b02328d849060e732d3c37f5451b9987df85f0ab6a321756b5bd1bdd14562",
+        "case-omission/schedule.json": "e8ff6e6223c92b0276aaee340c7b8ad4915a471d6211dc66482ef1beed5b6af3",
+        "case-outage/case.json": "6d73c667d0b0c7828c955107cb772227ad6dbd0e23b0e34c7c9966c4a99617f1",
+        "case-outage/events.jsonl": "f031915a1838214d94724c094472687886df4dd10330cf56e24be0c89638b424",
+        "case-outage/schedule.json": "fe40ffd205039f1b38a412b8741124239a79a0b79ccdd92d659f8869815353e8",
+        "case-quiet/case.json": "07e507ada4f88d0c9469084506ef7ff100d2a9c85c95d45880d31ffe12ffdb65",
+        "case-quiet/events.jsonl": "2c490a3f915ab2755e3b169fe38343f7d64ad4be4b43b8e653e6f83b76f80c60",
+        "case-quiet/schedule.json": "d437e8d9617b0d31296570ac7b7bad596023a36eb7c77d12211c16f12d90d4db",
+        "fixture.json": "e31bab4f1658bc7deb4f7440c5d29f421a66cb021a11ba642152cb388fbd3438"
+      },
+      "run": 1
+    },
+    {
+      "answer_sheet_sha256": "1184cad42f1ddd118747014d71b29ed721f947053f2948cfbcc242aec26b53b7",
+      "input_sha256": {
+        "case-omission/case.json": "9274f1c93af319c56bd41a3a05383ff7ff752eb3cf8bc41b7a20b83b6e55431e",
+        "case-omission/events.jsonl": "b00b02328d849060e732d3c37f5451b9987df85f0ab6a321756b5bd1bdd14562",
+        "case-omission/schedule.json": "e8ff6e6223c92b0276aaee340c7b8ad4915a471d6211dc66482ef1beed5b6af3",
+        "case-outage/case.json": "6d73c667d0b0c7828c955107cb772227ad6dbd0e23b0e34c7c9966c4a99617f1",
+        "case-outage/events.jsonl": "f031915a1838214d94724c094472687886df4dd10330cf56e24be0c89638b424",
+        "case-outage/schedule.json": "fe40ffd205039f1b38a412b8741124239a79a0b79ccdd92d659f8869815353e8",
+        "case-quiet/case.json": "07e507ada4f88d0c9469084506ef7ff100d2a9c85c95d45880d31ffe12ffdb65",
+        "case-quiet/events.jsonl": "2c490a3f915ab2755e3b169fe38343f7d64ad4be4b43b8e653e6f83b76f80c60",
+        "case-quiet/schedule.json": "d437e8d9617b0d31296570ac7b7bad596023a36eb7c77d12211c16f12d90d4db",
+        "fixture.json": "e31bab4f1658bc7deb4f7440c5d29f421a66cb021a11ba642152cb388fbd3438"
+      },
+      "run": 2
+    }
+  ],
+  "seed": 20261114
+}

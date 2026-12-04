@@ -1,0 +1,113 @@
+{
+  "configuration_source": "Exact per-run process configurations and paths, not reconstructed defaults.",
+  "runs": [
+    {
+      "config_path": "results/phase3/live-dryrun/runs/T10-r00-a00-20210000/experiment/configs.json",
+      "run_id": "T10-r00-a00-20210000",
+      "seed": 20210000,
+      "sha256": "ea1177c8c3193d2b99c00e2c9157ad8e8205bcb3289a084da40c29a51cc64a72"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/T10-r01-a00-20210001/experiment/configs.json",
+      "run_id": "T10-r01-a00-20210001",
+      "seed": 20210001,
+      "sha256": "d80332f0f046566de76a27cd27dbf6c8921cf9a175c678f51f4e6ddd7373b657"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/T10-r02-a00-20210002/experiment/configs.json",
+      "run_id": "T10-r02-a00-20210002",
+      "seed": 20210002,
+      "sha256": "c876447182488389f32f8f50b88210f1917d0ab2cb815e5cd9a712f71341ff82"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/T8-r00-a00-20208000/experiment/configs.json",
+      "run_id": "T8-r00-a00-20208000",
+      "seed": 20208000,
+      "sha256": "77894a0288835a0c22e2685b8d0f876b008d94a81d2b6c3be28d5e01c8f5bb16"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/T8-r01-a00-20208001/experiment/configs.json",
+      "run_id": "T8-r01-a00-20208001",
+      "seed": 20208001,
+      "sha256": "029853ab3188900758bb679a2ff9ed0555fd68dfdc8d5afe9f747394162a0fde"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/T8-r02-a00-20208002/experiment/configs.json",
+      "run_id": "T8-r02-a00-20208002",
+      "seed": 20208002,
+      "sha256": "9388a38913bd98ef8cdf723695c6ab577350710cb80f39e284ca66edda82cf00"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/T9-r00-a00-20209000/experiment/configs.json",
+      "run_id": "T9-r00-a00-20209000",
+      "seed": 20209000,
+      "sha256": "c0492dd87c3d7bdc917132f0c6e825af1dd0bd139b2c26f0672f0390ba12f785"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/T9-r01-a00-20209001/experiment/configs.json",
+      "run_id": "T9-r01-a00-20209001",
+      "seed": 20209001,
+      "sha256": "0cc6b6657798809ff95790791dea1e0ece2f1b04c93a2ebb0b6a6c7a7e64f55d"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/T9-r02-a00-20209002/experiment/configs.json",
+      "run_id": "T9-r02-a00-20209002",
+      "seed": 20209002,
+      "sha256": "20aa5f83e92089319ccf270828f7eb3fdcdf75f92947c0652435a3943f5e5e45"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/bursty-r00-a00-20301000/experiment/configs.json",
+      "run_id": "bursty-r00-a00-20301000",
+      "seed": 20301000,
+      "sha256": "321ea91b0375c916e513a45c3f40beb5bf3ad13c63c75ad8d386dd3504cf7a01"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/bursty-r01-a00-20301001/experiment/configs.json",
+      "run_id": "bursty-r01-a00-20301001",
+      "seed": 20301001,
+      "sha256": "b19bafcf8c7d611420bf9069892623ac926a531242db63f2d9b29dcbb5d4b6e5"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/bursty-r02-a00-20301002/experiment/configs.json",
+      "run_id": "bursty-r02-a00-20301002",
+      "seed": 20301002,
+      "sha256": "aced7dfb663a76c9adbf34015bfc2f3bda6d699236a4bef67666731ac89cf099"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/jitter-r00-a00-20303000/experiment/configs.json",
+      "run_id": "jitter-r00-a00-20303000",
+      "seed": 20303000,
+      "sha256": "1cda42d391b0679fef7fd106547f7e97d0f73d314c524fcf780f9a2a43ee3e9f"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/quiet-r00-a00-20302000/experiment/configs.json",
+      "run_id": "quiet-r00-a00-20302000",
+      "seed": 20302000,
+      "sha256": "02a9a1e7c4a773f5d7a2998f0bfcaa18fbd594c91983f2083979d930c098057c"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/quiet-r01-a00-20302001/experiment/configs.json",
+      "run_id": "quiet-r01-a00-20302001",
+      "seed": 20302001,
+      "sha256": "c94e7839eddb761c2325a44a6364d18997dd0434405264583762bfb62ade7c55"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/quiet-r02-a00-20302002/experiment/configs.json",
+      "run_id": "quiet-r02-a00-20302002",
+      "seed": 20302002,
+      "sha256": "dffdd193aa515997521b39f4547d2193a6dedd237d4405f922e922f1192375b5"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/jitter-r01-a00-20303001/experiment/configs.json",
+      "run_id": "jitter-r01-a00-20303001",
+      "seed": 20303001,
+      "sha256": "4e6f6e84f4ad4bca12b0e08efd094b446c39dba1da4d5803197bad0baeeb6f62"
+    },
+    {
+      "config_path": "results/phase3/live-dryrun/runs/jitter-r02-a00-20303002/experiment/configs.json",
+      "run_id": "jitter-r02-a00-20303002",
+      "seed": 20303002,
+      "sha256": "97ecc90730096e8ad5e6f6800eb861ebec8e0eff1564419a7c1e1646be2a60af"
+    }
+  ]
+}

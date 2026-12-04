@@ -1,0 +1,63 @@
+INFO:     Started server process [24721]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9200 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54587 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54594 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54596 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54597 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54600 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54601 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54604 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54605 - "GET /checkpoint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54605 - "GET /proof/consistency?first=0&second=6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54606 - "GET /lookup?src=live-source&seq=1&size=6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54606 - "GET /proof/inclusion?index=0&size=6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54607 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54609 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54610 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54615 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54616 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54618 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54620 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54623 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54624 - "GET /checkpoint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54624 - "GET /proof/consistency?first=6&second=14 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54625 - "GET /lookup?src=live-source&seq=2&size=14 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54625 - "GET /proof/inclusion?index=6&size=14 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54624 - "GET /lookup?src=live-source&seq=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54626 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54624 - "GET /lookup?src=live-source&seq=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54627 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54630 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54632 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54624 - "GET /checkpoint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54624 - "GET /proof/consistency?first=14&second=17 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54625 - "GET /lookup?src=live-source&seq=3&size=17 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [24721]
+INFO:     Started server process [24750]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9200 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54649 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54650 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54651 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54653 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54655 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54656 - "GET /checkpoint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54656 - "GET /proof/consistency?first=14&second=22 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54657 - "GET /lookup?src=live-source&seq=3&size=22 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54657 - "GET /proof/inclusion?index=17&size=22 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54660 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54664 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54656 - "GET /lookup?src=live-source&seq=4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54656 - "GET /lookup?src=live-source&seq=4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54683 - "POST /ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54656 - "GET /lookup?src=live-source&seq=4 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [24750]

@@ -1,0 +1,50 @@
+[
+  {
+    "assertions": "2026-11-15 12:48:53 +0530 \nAssertion status system-wide:\n   BackgroundTask                 0\n   ApplePushServiceTask           0\n   UserIsActive                   1\n   PreventUserIdleDisplaySleep    0\n   SoftwareUpdateTask             0\n   PreventSystemSleep             0\n   PreventSystemSleepSecurityIndicator 0\n   ExternalMedia                  0\n   PreventUserIdleSystemSleep     1\n   NetworkClientActive            0\nListed by owning process:\n   pid 546(powerd): [0x0002453800019a6c] 02:57:05 PreventUserIdleSystemSleep named: \"Powerd - Prevent sleep while display is on\"  \n   pid 603(WindowServer): [0x000244e4000999d5] 00:00:00 UserIsActive named: \"com.apple.iohideventsystem.queue.tickle serviceID:100000aab service:AppleMultitouchDevice product:Apple Internal Keyboard / Trackpad eventType:11\"  \n\tTimeout will fire in 599 secs Action=TimeoutActionRelease\n   pid 27896(caffeinate): [0x00026eb70001a3bb] 00:00:02 PreventUserIdleSystemSleep named: \"caffeinate command-line tool\"  \n\tDetails: caffeinate asserting on behalf of '.venv/bin/python' (pid 27895)\n\tLocalized=THE CAFFEINATE TOOL IS PREVENTING SLEEP.\n   pid 27896(caffeinate): [0x00026eb70007a3bc] 00:00:02 PreventSystemSleep named: \"caffeinate command-line tool\"  \n\tDetails: caffeinate asserting on behalf of '.venv/bin/python' (pid 27895)\n\tLocalized=THE CAFFEINATE TOOL IS PREVENTING SLEEP.\nNo kernel assertions.\n",
+    "batt": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=35782755)\t30%; discharging; 4:52 remaining present: true\n",
+    "errors": [],
+    "log": "2026-11-15 12:48:50 +0530 Assertions          \tPID 27896(caffeinate) Created PreventSystemSleep \"caffeinate command-line tool\" 00:00:00  id:0x0x70000a3bc [System: PrevIdle DeclUser kDisp]          \n2026-11-15 12:48:52 +0530 : Showing all currently held IOKit power assertions",
+    "monotonic_s": 159417.958082375,
+    "owner_alive": true,
+    "owner_pid": 27896,
+    "sched": "Scheduled power events:\n [0]  wake at 11/15/2026 09:53:05 by 'com.apple.alarm.user-invisible-com.apple.acmd.alarm'\n [1]  wake at 11/15/2026 17:54:09 by 'com.apple.alarm.user-invisible-com.apple.calaccessd.travelEngine.periodicRefreshTimer'\n",
+    "stats": "Sleep Count:592\nDark Wake Count:533\nUser Wake Count:76\n",
+    "wall_s": 1794727133.21106
+  },
+  {
+    "assertions": "2026-11-15 12:48:53 +0530 \nAssertion status system-wide:\n   BackgroundTask                 0\n   ApplePushServiceTask           0\n   UserIsActive                   1\n   PreventUserIdleDisplaySleep    0\n   SoftwareUpdateTask             0\n   PreventSystemSleep             0\n   PreventSystemSleepSecurityIndicator 0\n   ExternalMedia                  0\n   PreventUserIdleSystemSleep     1\n   NetworkClientActive            0\nListed by owning process:\n   pid 546(powerd): [0x0002453800019a6c] 02:57:05 PreventUserIdleSystemSleep named: \"Powerd - Prevent sleep while display is on\"  \n   pid 878(mds_stores): [0x00026eba000ba3bd] 00:00:00 BackgroundTask named: \"com.apple.metadata.mds_stores.power\"  \n   pid 603(WindowServer): [0x000244e4000999d5] 00:00:01 UserIsActive named: \"com.apple.iohideventsystem.queue.tickle serviceID:100000aab service:AppleMultitouchDevice product:Apple Internal Keyboard / Trackpad eventType:11\"  \n\tTimeout will fire in 599 secs Action=TimeoutActionRelease\n   pid 27896(caffeinate): [0x00026eb70001a3bb] 00:00:03 PreventUserIdleSystemSleep named: \"caffeinate command-line tool\"  \n\tDetails: caffeinate asserting on behalf of '.venv/bin/python' (pid 27895)\n\tLocalized=THE CAFFEINATE TOOL IS PREVENTING SLEEP.\n   pid 27896(caffeinate): [0x00026eb70007a3bc] 00:00:03 PreventSystemSleep named: \"caffeinate command-line tool\"  \n\tDetails: caffeinate asserting on behalf of '.venv/bin/python' (pid 27895)\n\tLocalized=THE CAFFEINATE TOOL IS PREVENTING SLEEP.\nNo kernel assertions.\n",
+    "batt": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=35782755)\t30%; discharging; 4:52 remaining present: true\n",
+    "errors": [],
+    "log": "2026-11-15 12:48:50 +0530 Assertions          \tPID 27896(caffeinate) Created PreventSystemSleep \"caffeinate command-line tool\" 00:00:00  id:0x0x70000a3bc [System: PrevIdle DeclUser kDisp]          \n2026-11-15 12:48:52 +0530 : Showing all currently held IOKit power assertions",
+    "monotonic_s": 159418.479814708,
+    "owner_alive": true,
+    "owner_pid": 27896,
+    "sched": "Scheduled power events:\n [0]  wake at 11/15/2026 09:53:05 by 'com.apple.alarm.user-invisible-com.apple.acmd.alarm'\n [1]  wake at 11/15/2026 17:54:09 by 'com.apple.alarm.user-invisible-com.apple.calaccessd.travelEngine.periodicRefreshTimer'\n",
+    "stats": "Sleep Count:592\nDark Wake Count:533\nUser Wake Count:76\n",
+    "wall_s": 1794727133.732794
+  },
+  {
+    "assertions": "2026-11-15 12:48:54 +0530 \nAssertion status system-wide:\n   BackgroundTask                 0\n   ApplePushServiceTask           0\n   UserIsActive                   1\n   PreventUserIdleDisplaySleep    0\n   SoftwareUpdateTask             0\n   PreventSystemSleep             0\n   PreventSystemSleepSecurityIndicator 0\n   ExternalMedia                  0\n   PreventUserIdleSystemSleep     1\n   NetworkClientActive            0\nListed by owning process:\n   pid 546(powerd): [0x0002453800019a6c] 02:57:06 PreventUserIdleSystemSleep named: \"Powerd - Prevent sleep while display is on\"  \n   pid 878(mds_stores): [0x00026eba000ba3bd] 00:00:00 BackgroundTask named: \"com.apple.metadata.mds_stores.power\"  \n   pid 603(WindowServer): [0x000244e4000999d5] 00:00:01 UserIsActive named: \"com.apple.iohideventsystem.queue.tickle serviceID:100000aab service:AppleMultitouchDevice product:Apple Internal Keyboard / Trackpad eventType:11\"  \n\tTimeout will fire in 598 secs Action=TimeoutActionRelease\n   pid 27896(caffeinate): [0x00026eb70001a3bb] 00:00:03 PreventUserIdleSystemSleep named: \"caffeinate command-line tool\"  \n\tDetails: caffeinate asserting on behalf of '.venv/bin/python' (pid 27895)\n\tLocalized=THE CAFFEINATE TOOL IS PREVENTING SLEEP.\n   pid 27896(caffeinate): [0x00026eb70007a3bc] 00:00:03 PreventSystemSleep named: \"caffeinate command-line tool\"  \n\tDetails: caffeinate asserting on behalf of '.venv/bin/python' (pid 27895)\n\tLocalized=THE CAFFEINATE TOOL IS PREVENTING SLEEP.\nNo kernel assertions.\n",
+    "batt": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=35782755)\t29%; discharging; 4:42 remaining present: true\n",
+    "errors": [],
+    "log": "2026-11-15 12:48:50 +0530 Assertions          \tPID 27896(caffeinate) Created PreventSystemSleep \"caffeinate command-line tool\" 00:00:00  id:0x0x70000a3bc [System: PrevIdle DeclUser kDisp]          \n2026-11-15 12:48:52 +0530 : Showing all currently held IOKit power assertions",
+    "monotonic_s": 159419.002917833,
+    "owner_alive": true,
+    "owner_pid": 27896,
+    "sched": "Scheduled power events:\n [0]  wake at 11/15/2026 09:53:05 by 'com.apple.alarm.user-invisible-com.apple.acmd.alarm'\n [1]  wake at 11/15/2026 17:54:09 by 'com.apple.alarm.user-invisible-com.apple.calaccessd.travelEngine.periodicRefreshTimer'\n",
+    "stats": "Sleep Count:592\nDark Wake Count:533\nUser Wake Count:76\n",
+    "wall_s": 1794727134.255898
+  },
+  {
+    "assertions": "2026-11-15 12:48:54 +0530 \nAssertion status system-wide:\n   BackgroundTask                 0\n   ApplePushServiceTask           0\n   UserIsActive                   1\n   PreventUserIdleDisplaySleep    0\n   SoftwareUpdateTask             0\n   PreventSystemSleep             0\n   PreventSystemSleepSecurityIndicator 0\n   ExternalMedia                  0\n   PreventUserIdleSystemSleep     1\n   NetworkClientActive            0\nListed by owning process:\n   pid 546(powerd): [0x0002453800019a6c] 02:57:06 PreventUserIdleSystemSleep named: \"Powerd - Prevent sleep while display is on\"  \n   pid 878(mds_stores): [0x00026eba000ba3bd] 00:00:01 BackgroundTask named: \"com.apple.metadata.mds_stores.power\"  \n   pid 603(WindowServer): [0x000244e4000999d5] 00:00:02 UserIsActive named: \"com.apple.iohideventsystem.queue.tickle serviceID:100000aab service:AppleMultitouchDevice product:Apple Internal Keyboard / Trackpad eventType:11\"  \n\tTimeout will fire in 598 secs Action=TimeoutActionRelease\n   pid 27896(caffeinate): [0x00026eb70001a3bb] 00:00:04 PreventUserIdleSystemSleep named: \"caffeinate command-line tool\"  \n\tDetails: caffeinate asserting on behalf of '.venv/bin/python' (pid 27895)\n\tLocalized=THE CAFFEINATE TOOL IS PREVENTING SLEEP.\n   pid 27896(caffeinate): [0x00026eb70007a3bc] 00:00:04 PreventSystemSleep named: \"caffeinate command-line tool\"  \n\tDetails: caffeinate asserting on behalf of '.venv/bin/python' (pid 27895)\n\tLocalized=THE CAFFEINATE TOOL IS PREVENTING SLEEP.\nNo kernel assertions.\n",
+    "batt": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=35782755)\t29%; discharging; 4:42 remaining present: true\n",
+    "errors": [],
+    "log": "2026-11-15 12:48:50 +0530 Assertions          \tPID 27896(caffeinate) Created PreventSystemSleep \"caffeinate command-line tool\" 00:00:00  id:0x0x70000a3bc [System: PrevIdle DeclUser kDisp]          \n2026-11-15 12:48:52 +0530 : Showing all currently held IOKit power assertions",
+    "monotonic_s": 159419.52465825,
+    "owner_alive": true,
+    "owner_pid": 27896,
+    "sched": "Scheduled power events:\n [0]  wake at 11/15/2026 09:53:05 by 'com.apple.alarm.user-invisible-com.apple.acmd.alarm'\n [1]  wake at 11/15/2026 17:54:09 by 'com.apple.alarm.user-invisible-com.apple.calaccessd.travelEngine.periodicRefreshTimer'\n",
+    "stats": "Sleep Count:592\nDark Wake Count:533\nUser Wake Count:76\n",
+    "wall_s": 1794727134.777639
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "python": "3.12.13 (main, Mar  3 2026, 12:39:30) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "packages": {
+    "fastapi": "0.163.0",
+    "uvicorn": "0.54.0",
+    "httpx": "0.28.1",
+    "cryptography": "50.0.2",
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.2",
+    "jinja2": "3.1.6",
+    "pytest": "9.2.0",
+    "pymerkle": "7.0.0"
+  },
+  "custodian_public_pem_sha256": "86c7ef9b48bd7a4b3bea0dca4171441646f502be92e72d10b0de23088c16113c",
+  "native_windows_execution": "not measured; requires Windows laptop",
+  "compatibility_scope": "Actual Mac test suite under Python 3.12; not Windows/LAN measurement"
+}

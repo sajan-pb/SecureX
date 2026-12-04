@@ -1,0 +1,640 @@
+{
+  "attack_rates": [
+    {
+      "bootstrap_interval_s": [
+        5.962815046310425,
+        6.067479848861694
+      ],
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 352771634396361920,
+      "case": "T8",
+      "censored": 0,
+      "detected": 3,
+      "k": 2,
+      "median_s": 6.005378007888794,
+      "rate_wilson_95": [
+        0.4385029682449546,
+        1.0
+      ],
+      "total": 3
+    },
+    {
+      "bootstrap_interval_s": [
+        7.995984077453613,
+        8.032875776290894
+      ],
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 8410326898523965916,
+      "case": "T8",
+      "censored": 0,
+      "detected": 3,
+      "k": 3,
+      "median_s": 8.020302057266235,
+      "rate_wilson_95": [
+        0.4385029682449546,
+        1.0
+      ],
+      "total": 3
+    },
+    {
+      "bootstrap_interval_s": [
+        10.02389907836914,
+        10.071532964706421
+      ],
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 7335051889566122715,
+      "case": "T8",
+      "censored": 0,
+      "detected": 3,
+      "k": 4,
+      "median_s": 10.07113790512085,
+      "rate_wilson_95": [
+        0.4385029682449546,
+        1.0
+      ],
+      "total": 3
+    },
+    {
+      "bootstrap_interval_s": [
+        5.616841793060303,
+        6.71079421043396
+      ],
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 13634179190574888276,
+      "case": "T9",
+      "censored": 0,
+      "detected": 3,
+      "k": 2,
+      "median_s": 5.63145112991333,
+      "rate_wilson_95": [
+        0.4385029682449546,
+        1.0
+      ],
+      "total": 3
+    },
+    {
+      "bootstrap_interval_s": [
+        5.615905046463013,
+        6.710611343383789
+      ],
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 8497156382599964049,
+      "case": "T9",
+      "censored": 0,
+      "detected": 3,
+      "k": 3,
+      "median_s": 5.6300249099731445,
+      "rate_wilson_95": [
+        0.4385029682449546,
+        1.0
+      ],
+      "total": 3
+    },
+    {
+      "bootstrap_interval_s": [
+        5.615265607833862,
+        6.70922327041626
+      ],
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 11311737799652710374,
+      "case": "T9",
+      "censored": 0,
+      "detected": 3,
+      "k": 4,
+      "median_s": 5.630434989929199,
+      "rate_wilson_95": [
+        0.4385029682449546,
+        1.0
+      ],
+      "total": 3
+    },
+    {
+      "bootstrap_interval_s": [
+        5.620521306991577,
+        5.6565468311309814
+      ],
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 13689786630781028109,
+      "case": "T10",
+      "censored": 0,
+      "detected": 3,
+      "k": 2,
+      "median_s": 5.632488965988159,
+      "rate_wilson_95": [
+        0.4385029682449546,
+        1.0
+      ],
+      "total": 3
+    },
+    {
+      "bootstrap_interval_s": [
+        5.568299055099487,
+        5.662564039230347
+      ],
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 4085179794608198220,
+      "case": "T10",
+      "censored": 0,
+      "detected": 3,
+      "k": 3,
+      "median_s": 5.581369161605835,
+      "rate_wilson_95": [
+        0.4385029682449546,
+        1.0
+      ],
+      "total": 3
+    },
+    {
+      "bootstrap_interval_s": [
+        5.585123062133789,
+        5.624083995819092
+      ],
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 9170781130294266932,
+      "case": "T10",
+      "censored": 0,
+      "detected": 3,
+      "k": 4,
+      "median_s": 5.607330083847046,
+      "rate_wilson_95": [
+        0.4385029682449546,
+        1.0
+      ],
+      "total": 3
+    }
+  ],
+  "baseline_rates": [
+    {
+      "benign_hash_changes": null,
+      "case": "T8",
+      "design": "N1a",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": null,
+      "case": "T8",
+      "design": "N1b",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": null,
+      "case": "T8",
+      "design": "N2",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": null,
+      "case": "T9",
+      "design": "N1a",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": null,
+      "case": "T9",
+      "design": "N1b",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": null,
+      "case": "T9",
+      "design": "N2",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": null,
+      "case": "T10",
+      "design": "N1a",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": null,
+      "case": "T10",
+      "design": "N1b",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": null,
+      "case": "T10",
+      "design": "N2",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": 3,
+      "case": "bursty",
+      "design": "N1a",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": null,
+      "case": "bursty",
+      "design": "N1b",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": null,
+      "case": "bursty",
+      "design": "N2",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": 0,
+      "case": "quiet",
+      "design": "N1a",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": null,
+      "case": "quiet",
+      "design": "N1b",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": null,
+      "case": "quiet",
+      "design": "N2",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": 3,
+      "case": "jitter",
+      "design": "N1a",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": null,
+      "case": "jitter",
+      "design": "N1b",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "benign_hash_changes": null,
+      "case": "jitter",
+      "design": "N2",
+      "detected_or_false_alarms": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    }
+  ],
+  "false_positive_rates": [
+    {
+      "episode_count": 0,
+      "false_alarms": 0,
+      "heartbeat_replay_refusals": 0,
+      "k": 2,
+      "profile": "bursty",
+      "record_count": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "episode_count": 0,
+      "false_alarms": 0,
+      "heartbeat_replay_refusals": 0,
+      "k": 3,
+      "profile": "bursty",
+      "record_count": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "episode_count": 0,
+      "false_alarms": 0,
+      "heartbeat_replay_refusals": 0,
+      "k": 4,
+      "profile": "bursty",
+      "record_count": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "episode_count": 0,
+      "false_alarms": 0,
+      "heartbeat_replay_refusals": 0,
+      "k": 2,
+      "profile": "quiet",
+      "record_count": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "episode_count": 0,
+      "false_alarms": 0,
+      "heartbeat_replay_refusals": 0,
+      "k": 3,
+      "profile": "quiet",
+      "record_count": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "episode_count": 0,
+      "false_alarms": 0,
+      "heartbeat_replay_refusals": 0,
+      "k": 4,
+      "profile": "quiet",
+      "record_count": 0,
+      "total": 3,
+      "wilson_95": [
+        0.0,
+        0.5614970317550454
+      ]
+    },
+    {
+      "episode_count": 15,
+      "false_alarms": 3,
+      "heartbeat_replay_refusals": 17,
+      "k": 2,
+      "profile": "jitter",
+      "record_count": 29,
+      "total": 3,
+      "wilson_95": [
+        0.4385029682449546,
+        1.0
+      ]
+    },
+    {
+      "episode_count": 1,
+      "false_alarms": 1,
+      "heartbeat_replay_refusals": 18,
+      "k": 3,
+      "profile": "jitter",
+      "record_count": 2,
+      "total": 3,
+      "wilson_95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ]
+    },
+    {
+      "episode_count": 2,
+      "false_alarms": 1,
+      "heartbeat_replay_refusals": 18,
+      "k": 4,
+      "profile": "jitter",
+      "record_count": 3,
+      "total": 3,
+      "wilson_95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ]
+    }
+  ],
+  "gate": {
+    "adjudications": {
+      "jitter-r00-a00-20303000": {
+        "cause_limit": "Raw timings show delayed event delivery and checkpoint responses around the warning episode. Root cause of the transient service delay is not measured; no claim that injected heartbeat jitter alone caused it.",
+        "classification": "harness classification bug: transport timeouts incorrectly treated as experiment-invalidity criteria",
+        "exposure_s": 60.616135247721104,
+        "maximum_clock_sampling_pause_s": 0.8730634590028785,
+        "original_reasons": [
+          "ReadTimeout: timed out",
+          "ReadTimeout: timed out",
+          "ReadTimeout: timed out"
+        ],
+        "original_sha256": "89e854e4dbf52bfe24139ddb391f1b163411867cb52e8c00ce6ae6187749ad85",
+        "outcomes_unchanged": true,
+        "power_validity": {
+          "affected_interval_wall_s": [
+            1794808656.4014442,
+            1794808721.6812348
+          ],
+          "reasons": [],
+          "valid": true
+        },
+        "reasons": [],
+        "replacement_for_this_run": false,
+        "valid": true,
+        "why": "Completed full healthy window with valid monitoring. Runtime delivery delays and resulting signed warnings are operational false alarms, not approved exclusions. Preserve original raw run and include its observations."
+      }
+    },
+    "complete_matrix": true,
+    "counts": {
+      "T10": 3,
+      "T8": 3,
+      "T9": 3,
+      "bursty": 3,
+      "jitter": 3,
+      "quiet": 3
+    },
+    "flags": [
+      {
+        "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+        "k": 4,
+        "kind": "below_heartbeat_silence_threshold",
+        "run_id": "T10-r00-a00-20210000"
+      },
+      {
+        "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+        "k": 4,
+        "kind": "below_heartbeat_silence_threshold",
+        "run_id": "T10-r01-a00-20210001"
+      },
+      {
+        "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+        "k": 4,
+        "kind": "below_heartbeat_silence_threshold",
+        "run_id": "T10-r02-a00-20210002"
+      },
+      {
+        "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+        "k": 4,
+        "kind": "below_heartbeat_silence_threshold",
+        "run_id": "T9-r00-a00-20209000"
+      },
+      {
+        "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+        "k": 4,
+        "kind": "below_heartbeat_silence_threshold",
+        "run_id": "T9-r01-a00-20209001"
+      },
+      {
+        "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+        "k": 4,
+        "kind": "below_heartbeat_silence_threshold",
+        "run_id": "T9-r02-a00-20209002"
+      },
+      {
+        "classification": "operational false alarm retained; inspect delivery timings; underlying service-delay cause not measured",
+        "k": 2,
+        "kind": "jitter_coverage_or_stall_warning",
+        "run_id": "jitter-r00-a00-20303000",
+        "types": [
+          "log_stalled",
+          "unlogged_events",
+          "unlogged_events"
+        ]
+      },
+      {
+        "classification": "operational false alarm retained; inspect delivery timings; underlying service-delay cause not measured",
+        "k": 3,
+        "kind": "jitter_coverage_or_stall_warning",
+        "run_id": "jitter-r00-a00-20303000",
+        "types": [
+          "unlogged_events",
+          "unlogged_events"
+        ]
+      },
+      {
+        "classification": "operational false alarm retained; inspect delivery timings; underlying service-delay cause not measured",
+        "k": 4,
+        "kind": "jitter_coverage_or_stall_warning",
+        "run_id": "jitter-r00-a00-20303000",
+        "types": [
+          "log_stalled",
+          "unlogged_events",
+          "unlogged_events"
+        ]
+      },
+      {
+        "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+        "kind": "k2_not_fastest",
+        "run_id": "T10-r00-a00-20210000"
+      },
+      {
+        "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+        "kind": "k2_not_fastest",
+        "run_id": "T10-r01-a00-20210001"
+      },
+      {
+        "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+        "kind": "k2_not_fastest",
+        "run_id": "T10-r02-a00-20210002"
+      },
+      {
+        "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+        "kind": "k2_not_fastest",
+        "run_id": "T9-r00-a00-20209000"
+      },
+      {
+        "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+        "kind": "k2_not_fastest",
+        "run_id": "T9-r01-a00-20209001"
+      },
+      {
+        "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+        "kind": "k2_not_fastest",
+        "run_id": "T9-r02-a00-20209002"
+      }
+    ],
+    "invalid_attempts": [],
+    "passed": true
+  },
+  "runtime": {
+    "estimate_method": "sum of each measured case mean runtime times 30; excludes future invalid replacements",
+    "full_30_estimate_s": 8481.548787920037,
+    "full_matrix_measured": false,
+    "measured_suite_runtime_s": 848.1586397910432,
+    "runtime_scope": "sum of prior completed attempt durations plus resumed invocation; excludes investigation pauses",
+    "valid_counts": {
+      "T10": 3,
+      "T8": 3,
+      "T9": 3,
+      "bursty": 3,
+      "jitter": 3,
+      "quiet": 3
+    }
+  }
+}

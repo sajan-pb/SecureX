@@ -1,0 +1,9 @@
+[service]
+data_dir = "../var/sources/login-quiet"
+key_path = "../var/sources/login-quiet/keys/private.pem"
+source_registry_path = "../var/public_keys/sources.json"
+log_server_url = "http://127.0.0.1:9000"
+witness_url = "http://127.0.0.1:9100"
+heartbeat_interval_s = 2.0
+missed_heartbeats = 3
+initial_heartbeat_deadline_s = 6.0

@@ -1,0 +1,664 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261203215928
+Username: SAJANS\sajan
+RunAs User: SAJANS\sajan
+Configuration Name: 
+Machine: SAJANS (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 3528
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\sajan\SecureTrace-Windows-01\results\phase7\windows\resume-20261203-215927\session.txt
+PS C:\Users\sajan\SecureTrace-Windows-01> $env:ST_WINDOWS_EVIDENCE = $Evidence
+PS C:\Users\sajan\SecureTrace-Windows-01> @'
+import hashlib
+import json
+import os
+from pathlib import Path
+
+path = Path("tests/test_checkpoint.py")
+evidence = Path(os.environ["ST_WINDOWS_EVIDENCE"])
+original = path.read_bytes()
+text = original.decode("utf-8")
+
+old = '(Path(__file__).parent / "vectors/c2sp.json").read_text()'
+new = '(Path(__file__).parent / "vectors/c2sp.json").read_text(encoding="utf-8")'
+
+if text.count(old) == 1:
+    updated = text.replace(old, new).encode("utf-8")
+elif text.count(new) == 1:
+    updated = original
+else:
+    raise SystemExit("Unexpected test contents. Stop and share this message.")
+
+with (evidence / "test_checkpoint.before.py.txt").open("xb") as handle:
+    handle.write(original)
+
+compile(updated.decode("utf-8"), str(path), "exec")
+path.write_bytes(updated)
+
+result = {
+    "change": "Explicit UTF-8 decoding for the C2SP fixture",
+    "before_sha256": hashlib.sha256(original).hexdigest(),
+    "after_sha256": hashlib.sha256(updated).hexdigest(),
+}
+with (evidence / "utf8-correction.json").open("x", encoding="utf-8") as handle:
+    json.dump(result, handle, indent=2)
+
+print("UTF-8 fixture loading corrected.")
+'@ | .\.venv\Scripts\python.exe -
+
+PS C:\Users\sajan\SecureTrace-Windows-01> if ($LASTEXITCODE -ne 0) {
+    throw "Correction failed. Stop here."
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> .\.venv\Scripts\python.exe --version 2>&1 |
+    Tee-Object "$Evidence\python.txt"
+Python 3.12.10
+PS C:\Users\sajan\SecureTrace-Windows-01> .\.venv\Scripts\python.exe -m pip freeze |
+    Set-Content "$Evidence\pip-freeze.txt"
+PS C:\Users\sajan\SecureTrace-Windows-01> .\.venv\Scripts\python.exe -m pytest tests\test_merkle.py tests\test_checkpoint.py tests\test_witness.py tests\test_phase2_integration.py -q 2>&1 |
+    Tee-Object "$Evidence\pytest-witness.txt"
+........................................................................ [ 84%]
+.............                                                            [100%]
+85 passed in 9.90s
+PS C:\Users\sajan\SecureTrace-Windows-01> $TestExit = $LASTEXITCODE
+PS C:\Users\sajan\SecureTrace-Windows-01> $TestExit | Set-Content "$Evidence\pytest-exit-code.txt"
+PS C:\Users\sajan\SecureTrace-Windows-01> Write-Host "Test exit code: $TestExit"
+Test exit code: 0
+PS C:\Users\sajan\SecureTrace-Windows-01> $CustodianInput = Join-Path $env:USERPROFILE "Downloads\custodian.pem"
+PS C:\Users\sajan\SecureTrace-Windows-01> if (-not (Test-Path $CustodianInput)) {
+    throw "custodian.pem is missing from Downloads. Copy it from the Mac first."
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> $ExpectedKeyHash = "86c7ef9b48bd7a4b3bea0dca4171441646f502be92e72d10b0de23088c16113c"
+PS C:\Users\sajan\SecureTrace-Windows-01> $ActualKeyHash = (Get-FileHash $CustodianInput -Algorithm SHA256).Hash.ToLowerInvariant()
+PS C:\Users\sajan\SecureTrace-Windows-01> $ActualKeyHash | Set-Content "$Evidence\custodian-fingerprint.txt"
+PS C:\Users\sajan\SecureTrace-Windows-01> Write-Host "Actual public-key fingerprint: $ActualKeyHash"
+Actual public-key fingerprint: 86c7ef9b48bd7a4b3bea0dca4171441646f502be92e72d10b0de23088c16113c
+PS C:\Users\sajan\SecureTrace-Windows-01> if ($ActualKeyHash -ne $ExpectedKeyHash) {
+    throw "Public-key fingerprint mismatch. Stop here."
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> New-Item -ItemType Directory -Path results\phase4\authority -Force | Out-Null
+PS C:\Users\sajan\SecureTrace-Windows-01> if (Test-Path results\phase4\authority\custodian.pem) {
+    $ExistingHash = (Get-FileHash results\phase4\authority\custodian.pem -Algorithm SHA256).Hash.ToLowerInvariant()
+
+    if ($ExistingHash -ne $ExpectedKeyHash) {
+        throw "Existing custodian key differs. Stop here."
+    }
+} else {
+    Copy-Item $CustodianInput results\phase4\authority\custodian.pem
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> Write-Host "Custodian public-key fingerprint matches."
+Custodian public-key fingerprint matches.
+PS C:\Users\sajan\SecureTrace-Windows-01> .\.venv\Scripts\python.exe scripts\verify_minimized.py --bundle results\phase4\analyst\case-outage --custodian-public-key results\phase4\authority\custodian.pem --case case-outage 2>&1 |
+    Tee-Object "$Evidence\manifest-verification.txt"
+{
+  "verified": true,
+  "case_id": "case-outage",
+  "sha256": "bed94127591c17b6fe4c00eb6137fd4a9baca8722a20f48f5d372cedd3b98e2a",
+  "checkpoint_ref": "3798cc2a12a999c52071cab9d805709e7476c0ba6b99562f0ce1ec741aa5db8c",
+  "policy_version": "minimized-v1"
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> $ManifestExit = $LASTEXITCODE
+PS C:\Users\sajan\SecureTrace-Windows-01> $ManifestExit | Set-Content "$Evidence\manifest-exit-code.txt"
+PS C:\Users\sajan\SecureTrace-Windows-01> Write-Host "Manifest exit code: $ManifestExit"
+Manifest exit code: 0
+PS C:\Users\sajan\SecureTrace-Windows-01> if ($ManifestExit -ne 0) {
+    throw "Manifest verification failed. Share the output before continuing."
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> ipconfig |
+    Tee-Object "$Evidence\network-ipconfig.txt"
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : bbrouter
+
+Ethernet adapter Ethernet 4:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::47d3:796e:b03d:77a4%3
+   IPv4 Address. . . . . . . . . . . : 192.168.56.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . :
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 3:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : hgu_lan
+   IPv4 Address. . . . . . . . . . . : 192.168.1.34
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.1.1
+PS C:\Users\sajan\SecureTrace-Windows-01> Get-NetConnectionProfile |
+    Format-Table Name, InterfaceAlias, NetworkCategory |
+    Tee-Object "$Evidence\network-profile.txt"
+
+Name        InterfaceAlias NetworkCategory
+----        -------------- ---------------
+BSNLFTTH-5G Wi-Fi                   Public
+
+
+PS C:\Users\sajan\SecureTrace-Windows-01> $MacIP = Read-Host "Enter the Mac IPv4 address"
+PS C:\Users\sajan\SecureTrace-Windows-01> $WindowsIP = Read-Host "Enter the Windows IPv4 address"
+PS C:\Users\sajan\SecureTrace-Windows-01> @{
+    mac_ip = $MacIP
+    windows_ip = $WindowsIP
+    heartbeat_interval_s = 2
+    missed_heartbeats = 3
+    initial_heartbeat_deadline_s = 120
+    checkpoint_stall_s = 10
+} | ConvertTo-Json |
+    Set-Content "$Evidence\lan-settings.json"
+PS C:\Users\sajan\SecureTrace-Windows-01> Write-Host "Mac IPv4: $MacIP"
+Mac IPv4: 192.168.1.36
+PS C:\Users\sajan\SecureTrace-Windows-01> Write-Host "Windows IPv4: $WindowsIP"
+Windows IPv4: 192.168.1.34
+PS C:\Users\sajan\SecureTrace-Windows-01> $Adapter = Get-NetIPAddress -AddressFamily IPv4 -IPAddress "192.168.1.34" -ErrorAction Stop
+PS C:\Users\sajan\SecureTrace-Windows-01> Set-NetConnectionProfile -InterfaceIndex $Adapter.InterfaceIndex -NetworkCategory Private
+Set-NetConnectionProfile : Unable to set the NetworkCategory due to one of the following possible reasons: not running 
+PowerShell elevated; the NetworkCategory cannot be changed from 'DomainAuthenticated'; user initiated changes to 
+NetworkCategory are being prevented due to the Group Policy setting 'Network List Manager Policies'.
+At line:1 char:1
++ Set-NetConnectionProfile -InterfaceIndex $Adapter.InterfaceIndex -Net ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (MSFT_NetConnect...F98C34234EF7}"):root/StandardCi...nnectionProfile) 
+[Set-NetConnectionProfile], CimException
+    + FullyQualifiedErrorId : MI RESULT 2,Set-NetConnectionProfile
+Set-NetConnectionProfile : Unable to set the NetworkCategory due to one of the following possible reasons: not running
+PowerShell elevated; the NetworkCategory cannot be changed from 'DomainAuthenticated'; user initiated changes to
+NetworkCategory are being prevented due to the Group Policy setting 'Network List Manager Policies'.
+At line:1 char:1
++ Set-NetConnectionProfile -InterfaceIndex $Adapter.InterfaceIndex -Net ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (MSFT_NetConnect...F98C34234EF7}"):root/StandardCi...nnectionProfile)
+   [Set-NetConnectionProfile], CimException
+    + FullyQualifiedErrorId : MI RESULT 2,Set-NetConnectionProfile
+
+PS C:\Users\sajan\SecureTrace-Windows-01> $MacIP = "192.168.1.36"
+PS C:\Users\sajan\SecureTrace-Windows-01> $WindowsIP = "192.168.1.34"
+PS C:\Users\sajan\SecureTrace-Windows-01> @{
+    mac_ip = $MacIP
+    windows_ip = $WindowsIP
+    heartbeat_interval_s = 2
+    missed_heartbeats = 3
+    initial_heartbeat_deadline_s = 120
+    checkpoint_stall_s = 10
+} | ConvertTo-Json |
+    Set-Content "$Evidence\lan-settings.json"
+PS C:\Users\sajan\SecureTrace-Windows-01> Get-NetConnectionProfile |
+    Format-Table Name, InterfaceAlias, NetworkCategory |
+    Tee-Object "$Evidence\network-profile-private.txt"
+
+Name        InterfaceAlias NetworkCategory
+----        -------------- ---------------
+BSNLFTTH-5G Wi-Fi                  Private
+
+
+PS C:\Users\sajan\SecureTrace-Windows-01> Get-NetFirewallRule -DisplayName "SecureTrace witness lab 01" |
+    Format-List |
+    Out-File "$Evidence\firewall-rule.txt"
+PS C:\Users\sajan\SecureTrace-Windows-01> Get-NetFirewallRule -DisplayName "SecureTrace witness lab 01" |
+    Get-NetFirewallAddressFilter |
+    Format-List |
+    Out-File "$Evidence\firewall-address-filter.txt"
+PS C:\Users\sajan\SecureTrace-Windows-01> $PublicInput = Join-Path $env:USERPROFILE "Downloads\mac-public"
+PS C:\Users\sajan\SecureTrace-Windows-01> if (-not (Test-Path "$PublicInput\sources.json")) {
+    throw "mac-public is missing from Downloads. Complete the transfer first."
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> TerminatingError(): "mac-public is missing from Downloads. Complete the transfer first."
+mac-public is missing from Downloads. Complete the transfer first.
+mac-public is missing from Downloads. Complete the transfer first.
+At line:2 char:5
++     throw "mac-public is missing from Downloads. Complete the transfe ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (mac-public is m...transfer first.:String) [], RuntimeException
+    + FullyQualifiedErrorId : mac-public is missing from Downloads. Complete the transfer first.
+
+PS C:\Users\sajan\SecureTrace-Windows-01> New-Item -ItemType Directory -Path var -Force | Out-Null
+PS C:\Users\sajan\SecureTrace-Windows-01> $Account = [System.Security.Principal.WindowsIdentity]::GetCurrent().Name
+PS C:\Users\sajan\SecureTrace-Windows-01> icacls .\var /inheritance:r /grant:r "${Account}:(OI)(CI)F" "*S-1-5-18:(OI)(CI)F" "*S-1-5-32-544:(OI)(CI)F" |
+    Tee-Object "$Evidence\acl-setup.txt"
+processed file: .\var
+Successfully processed 1 files; Failed processing 0 files
+PS C:\Users\sajan\SecureTrace-Windows-01> if ($LASTEXITCODE -ne 0) {
+    throw "Private-directory permission setup failed."
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> New-Item -ItemType Directory -Path var\public_keys -Force | Out-Null
+PS C:\Users\sajan\SecureTrace-Windows-01> Copy-Item "$PublicInput\sources.json" var\public_keys\sources.json
+Copy-Item : Cannot find path 'C:\Users\sajan\Downloads\mac-public\sources.json' because it does not exist.
+At line:1 char:1
++ Copy-Item "$PublicInput\sources.json" var\public_keys\sources.json
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\sajan\...ic\sources.json:String) [Copy-Item], 
+ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+Copy-Item : Cannot find path 'C:\Users\sajan\Downloads\mac-public\sources.json' because it does not exist.
+At line:1 char:1
++ Copy-Item "$PublicInput\sources.json" var\public_keys\sources.json
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\sajan\...ic\sources.json:String) [Copy-Item], ItemNotFoundExce
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+
+PS C:\Users\sajan\SecureTrace-Windows-01> Copy-Item "$PublicInput\log-server.pem" var\public_keys\log-server.pem
+Copy-Item : Cannot find path 'C:\Users\sajan\Downloads\mac-public\log-server.pem' because it does not exist.
+At line:1 char:1
++ Copy-Item "$PublicInput\log-server.pem" var\public_keys\log-server.pe ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\sajan\...\log-server.pem:String) [Copy-Item], 
+ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+Copy-Item : Cannot find path 'C:\Users\sajan\Downloads\mac-public\log-server.pem' because it does not exist.
+At line:1 char:1
++ Copy-Item "$PublicInput\log-server.pem" var\public_keys\log-server.pe ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\sajan\...\log-server.pem:String) [Copy-Item], ItemNotFoundExce
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+
+PS C:\Users\sajan\SecureTrace-Windows-01> Copy-Item "$PublicInput\sources" var\public_keys -Recurse
+Copy-Item : Cannot find path 'C:\Users\sajan\Downloads\mac-public\sources' because it does not exist.
+At line:1 char:1
++ Copy-Item "$PublicInput\sources" var\public_keys -Recurse
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\sajan\...-public\sources:String) [Copy-Item], 
+ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+Copy-Item : Cannot find path 'C:\Users\sajan\Downloads\mac-public\sources' because it does not exist.
+At line:1 char:1
++ Copy-Item "$PublicInput\sources" var\public_keys -Recurse
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\sajan\...-public\sources:String) [Copy-Item], ItemNotFoundExce
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+
+PS C:\Users\sajan\SecureTrace-Windows-01> $PublicInput = Join-Path $env:USERPROFILE "Downloads\mac-public"
+PS C:\Users\sajan\SecureTrace-Windows-01> if (-not (Test-Path "$PublicInput\sources.json")) {
+    throw "mac-public is missing from Downloads. Complete the transfer first."
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> New-Item -ItemType Directory -Path var -Force | Out-Null
+PS C:\Users\sajan\SecureTrace-Windows-01> $Account = [System.Security.Principal.WindowsIdentity]::GetCurrent().Name
+PS C:\Users\sajan\SecureTrace-Windows-01> icacls .\var /inheritance:r /grant:r "${Account}:(OI)(CI)F" "*S-1-5-18:(OI)(CI)F" "*S-1-5-32-544:(OI)(CI)F" |
+    Tee-Object "$Evidence\acl-setup.txt"
+processed file: .\var
+Successfully processed 1 files; Failed processing 0 files
+PS C:\Users\sajan\SecureTrace-Windows-01> if ($LASTEXITCODE -ne 0) {
+    throw "Private-directory permission setup failed."
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> New-Item -ItemType Directory -Path var\public_keys -Force | Out-Null
+PS C:\Users\sajan\SecureTrace-Windows-01> Copy-Item "$PublicInput\sources.json" var\public_keys\sources.json
+PS C:\Users\sajan\SecureTrace-Windows-01> Copy-Item "$PublicInput\log-server.pem" var\public_keys\log-server.pem
+PS C:\Users\sajan\SecureTrace-Windows-01> Copy-Item "$PublicInput\sources" var\public_keys -Recurse
+PS C:\Users\sajan\SecureTrace-Windows-01> Copy-Item "$PublicInput\sources" var\public_keys -Recurse
+Copy-Item : An item with the specified name C:\Users\sajan\SecureTrace-Windows-01\var\public_keys\sources already 
+exists.
+At line:1 char:1
++ Copy-Item "$PublicInput\sources" var\public_keys -Recurse
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceExists: (C:\Users\sajan\...ic_keys\sources:String) [Copy-Item], IOException
+    + FullyQualifiedErrorId : DirectoryExist,Microsoft.PowerShell.Commands.CopyItemCommand
+Copy-Item : An item with the specified name C:\Users\sajan\SecureTrace-Windows-01\var\public_keys\sources already
+exists.
+At line:1 char:1
++ Copy-Item "$PublicInput\sources" var\public_keys -Recurse
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceExists: (C:\Users\sajan\...ic_keys\sources:String) [Copy-Item], IOException
+    + FullyQualifiedErrorId : DirectoryExist,Microsoft.PowerShell.Commands.CopyItemCommand
+
+PS C:\Users\sajan\SecureTrace-Windows-01> Test-Path var\public_keys\sources\windows-check.pem
+True
+PS C:\Users\sajan\SecureTrace-Windows-01> .\.venv\Scripts\python.exe scripts\generate_keys.py --data-root var --witness-only
+
+PS C:\Users\sajan\SecureTrace-Windows-01> if ($LASTEXITCODE -ne 0) {
+    throw "Key generation failed or keys already exist. Stop and share the output."
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> icacls var\witness /T |
+    Tee-Object "$Evidence\witness-directory-acl.txt"
+var\witness NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+            BUILTIN\Administrators:(OI)(CI)(F)
+            OWNER RIGHTS:(OI)(CI)(F)
+
+var\witness\keys NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+                 BUILTIN\Administrators:(OI)(CI)(F)
+                 OWNER RIGHTS:(OI)(CI)(F)
+
+var\witness\keys\private.pem NT AUTHORITY\SYSTEM:(I)(F)
+                             BUILTIN\Administrators:(I)(F)
+                             OWNER RIGHTS:(I)(F)
+
+Successfully processed 3 files; Failed processing 0 files
+PS C:\Users\sajan\SecureTrace-Windows-01> Get-FileHash var\public_keys\witness.pem -Algorithm SHA256 |
+    Format-List |
+    Tee-Object "$Evidence\witness-public-fingerprint.txt"
+
+
+Algorithm : SHA256
+Hash      : 45F2C8D5B513D9230C6F0FBC354D777DB742964A5C139EA8895ACA9AA41162D3
+Path      : C:\Users\sajan\SecureTrace-Windows-01\var\public_keys\witness.pem
+
+
+
+PS C:\Users\sajan\SecureTrace-Windows-01> Copy-Item var\public_keys\witness.pem "$Evidence\windows-witness-public.pem"
+PS C:\Users\sajan\SecureTrace-Windows-01> Copy-Item var\public_keys\witness.pem "$env:USERPROFILE\Downloads\windows-witness.pem"
+PS C:\Users\sajan\SecureTrace-Windows-01> Get-Item var\public_keys\sources.json, var\public_keys\log-server.pem, var\public_keys\sources\windows-check.pem, var\public_keys\witness.pem -ErrorAction Stop
+
+
+    Directory: C:\Users\sajan\SecureTrace-Windows-01\var\public_keys
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        03-12-2026     22:40            173 sources.json
+-a----        03-12-2026     22:40            113 log-server.pem
+
+
+    Directory: C:\Users\sajan\SecureTrace-Windows-01\var\public_keys\sources
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        03-12-2026     22:40            113 windows-check.pem
+
+
+    Directory: C:\Users\sajan\SecureTrace-Windows-01\var\public_keys
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        03-12-2026     22:45            113 witness.pem
+
+
+PS C:\Users\sajan\SecureTrace-Windows-01> if (Test-Path config\windows-witness.toml) {
+    Write-Host "Configuration already exists. Share its contents before changing it."
+    Get-Content config\windows-witness.toml
+} else {
+@"
+[service]
+host = "0.0.0.0"
+port = 9100
+data_dir = "../var/witness"
+key_path = "../var/witness/keys/private.pem"
+source_registry_path = "../var/public_keys/sources.json"
+log_public_key_path = "../var/public_keys/log-server.pem"
+witness_public_key_path = "../var/public_keys/witness.pem"
+log_server_url = "http://192.168.1.36:9000"
+witness_url = "http://192.168.1.34:9100"
+heartbeat_interval_s = 2.0
+missed_heartbeats = 3
+initial_heartbeat_deadline_s = 120.0
+grace_period_s = 1.0
+checkpoint_stall_s = 10.0
+monitor_interval_s = 0.1
+request_timeout_s = 2.0
+evidence_retry_count = 2
+evidence_retry_delay_s = 0.1
+"@ | Set-Content -Encoding ASCII config\windows-witness.toml
+
+    Copy-Item config\windows-witness.toml "$Evidence\windows-witness.toml"
+    $Evidence | Set-Content var\windows-evidence-path.txt
+    Write-Host "Windows witness configuration created."
+}
+Windows witness configuration created.
+PS C:\Users\sajan\SecureTrace-Windows-01> Get-NetConnectionProfile |
+    Format-Table Name, InterfaceAlias, NetworkCategory
+
+Name        InterfaceAlias NetworkCategory
+----        -------------- ---------------
+BSNLFTTH-5G Wi-Fi                  Private
+
+
+PS C:\Users\sajan\SecureTrace-Windows-01> Test-NetConnection 192.168.1.36 -Port 9000 |
+    Format-List |
+    Tee-Object "$Evidence\mac-connectivity.txt"
+
+
+ComputerName     : 192.168.1.36
+RemoteAddress    : 192.168.1.36
+RemotePort       : 9000
+InterfaceAlias   : Wi-Fi
+SourceAddress    : 192.168.1.34
+TcpTestSucceeded : True
+
+
+
+PS C:\Users\sajan\SecureTrace-Windows-01> Start-Sleep -Seconds 15
+PS C:\Users\sajan\SecureTrace-Windows-01> Invoke-RestMethod http://127.0.0.1:9100/health |
+    ConvertTo-Json |
+    Tee-Object "$Evidence\health-before.json"
+{
+    "phase":  2,
+    "role":  "witness",
+    "coverage_checks":  true
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> Invoke-RestMethod http://127.0.0.1:9100/coverage |
+    ConvertTo-Json -Depth 30 |
+    Tee-Object "$Evidence\coverage-before.json"
+{
+    "sources":  [
+                    {
+                        "src":  "windows-check",
+                        "public_hash":  "6acb326f929d5925ff672d1863cb669bb769845e07f3d811b05ffce151856371",
+                        "registered_at":  1796319406.1892695,
+                        "initial_deadline_s":  120.0,
+                        "counter":  0,
+                        "last_seq":  0,
+                        "last_hash":  "0000000000000000000000000000000000000000000000000000000000000000",
+                        "rx_time":  null,
+                        "open_gap":  0,
+                        "gap_start":  null,
+                        "pending_since":  null
+                    }
+                ],
+    "coverage":  [
+                     {
+                         "src":  "windows-check",
+                         "seq":  0,
+                         "hash":  "0000000000000000000000000000000000000000000000000000000000000000",
+                         "hb_counter":  0
+                     }
+                 ],
+    "checkpoint":  {
+
+                   },
+    "record_count":  0
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> Invoke-RestMethod http://127.0.0.1:9100/records |
+    ConvertTo-Json -Depth 30 |
+    Out-File "$Evidence\records-before.json"
+PS C:\Users\sajan\SecureTrace-Windows-01> Invoke-WebRequest -UseBasicParsing http://127.0.0.1:9100/checkpoint -OutFile "$Evidence\checkpoint-before.note"
+>> TerminatingError(Invoke-WebRequest): "{"detail":"no_cosigned_checkpoint"}"
+Invoke-WebRequest : {"detail":"no_cosigned_checkpoint"}
+At line:1 char:1
++ Invoke-WebRequest -UseBasicParsing http://127.0.0.1:9100/checkpoint - ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-WebRequest], 
+WebException
+    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
+Invoke-WebRequest : {"detail":"no_cosigned_checkpoint"}
+At line:1 char:1
++ Invoke-WebRequest -UseBasicParsing http://127.0.0.1:9100/checkpoint - ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-WebRequest], WebExc
+   eption
+    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
+PS C:\Users\sajan\SecureTrace-Windows-01> Get-NetTCPConnection -LocalPort 9100 -State Listen |
+    Format-Table LocalAddress, LocalPort, OwningProcess
+
+LocalAddress LocalPort OwningProcess
+------------ --------- -------------
+0.0.0.0           9100         18496
+
+
+PS C:\Users\sajan\SecureTrace-Windows-01> Invoke-RestMethod http://192.168.1.34:9100/health |
+    ConvertTo-Json
+{
+    "phase":  2,
+    "role":  "witness",
+    "coverage_checks":  true
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> Get-NetFirewallRule -DisplayName "SecureTrace witness lab 01" |
+    Format-List Enabled, Direction, Action, Profile
+
+
+Enabled   : True
+Direction : Inbound
+Action    : Allow
+Profile   : Private
+
+
+
+PS C:\Users\sajan\SecureTrace-Windows-01> Get-NetFirewallRule -DisplayName "SecureTrace witness lab 01" |
+    Get-NetFirewallPortFilter |
+    Format-List Protocol, LocalPort
+
+
+Protocol  : TCP
+LocalPort : 9100
+
+
+
+PS C:\Users\sajan\SecureTrace-Windows-01> Get-NetFirewallRule -DisplayName "SecureTrace witness lab 01" |
+    Get-NetFirewallAddressFilter |
+    Format-List LocalAddress, RemoteAddress
+
+
+LocalAddress  : Any
+RemoteAddress : 192.168.1.36
+
+
+
+PS C:\Users\sajan\SecureTrace-Windows-01> $Connected = Join-Path $Evidence ("connected-" + (Get-Date -Format "yyyyMMdd-HHmmss"))
+PS C:\Users\sajan\SecureTrace-Windows-01> New-Item -ItemType Directory -Path $Connected | Out-Null
+PS C:\Users\sajan\SecureTrace-Windows-01> Start-Sleep -Seconds 10
+PS C:\Users\sajan\SecureTrace-Windows-01> Invoke-RestMethod http://127.0.0.1:9100/health |
+    ConvertTo-Json |
+    Tee-Object "$Connected\health.json"
+{
+    "phase":  2,
+    "role":  "witness",
+    "coverage_checks":  true
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> Invoke-RestMethod http://127.0.0.1:9100/coverage |
+    ConvertTo-Json -Depth 30 |
+    Tee-Object "$Connected\coverage.json"
+{
+    "sources":  [
+                    {
+                        "src":  "windows-check",
+                        "public_hash":  "6acb326f929d5925ff672d1863cb669bb769845e07f3d811b05ffce151856371",
+                        "registered_at":  1796319406.1892695,
+                        "initial_deadline_s":  120.0,
+                        "counter":  729,
+                        "last_seq":  1,
+                        "last_hash":  "53ac5192d61f3107758782da1c3d0117e705322ae68a4bb01832759ac5b86776",
+                        "rx_time":  1796320154.3106499,
+                        "open_gap":  0,
+                        "gap_start":  null,
+                        "pending_since":  null
+                    }
+                ],
+    "coverage":  [
+                     {
+                         "src":  "windows-check",
+                         "seq":  1,
+                         "hash":  "53ac5192d61f3107758782da1c3d0117e705322ae68a4bb01832759ac5b86776",
+                         "hb_counter":  728
+                     }
+                 ],
+    "checkpoint":  {
+                       "size":  729,
+                       "accepted_at":  1796320154.3772416,
+                       "progress_at":  1796320153.2675624
+                   },
+    "record_count":  2
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> Invoke-RestMethod http://127.0.0.1:9100/records |
+    ConvertTo-Json -Depth 30 |
+    Out-File "$Connected\records.json"
+PS C:\Users\sajan\SecureTrace-Windows-01> Invoke-WebRequest -UseBasicParsing http://127.0.0.1:9100/checkpoint -OutFile "$Connected\checkpoint.note"
+PS C:\Users\sajan\SecureTrace-Windows-01> $AfterRestart = Join-Path $Connected "after-restart"
+PS C:\Users\sajan\SecureTrace-Windows-01> New-Item -ItemType Directory -Path $AfterRestart | Out-Null
+PS C:\Users\sajan\SecureTrace-Windows-01> Start-Sleep -Seconds 10
+PS C:\Users\sajan\SecureTrace-Windows-01> Invoke-RestMethod http://127.0.0.1:9100/health |
+    ConvertTo-Json |
+    Tee-Object "$AfterRestart\health.json"
+{
+    "phase":  2,
+    "role":  "witness",
+    "coverage_checks":  true
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> Invoke-RestMethod http://127.0.0.1:9100/coverage |
+    ConvertTo-Json -Depth 30 |
+    Tee-Object "$AfterRestart\coverage.json"
+{
+    "sources":  [
+                    {
+                        "src":  "windows-check",
+                        "public_hash":  "6acb326f929d5925ff672d1863cb669bb769845e07f3d811b05ffce151856371",
+                        "registered_at":  1796319406.1892695,
+                        "initial_deadline_s":  120.0,
+                        "counter":  851,
+                        "last_seq":  1,
+                        "last_hash":  "53ac5192d61f3107758782da1c3d0117e705322ae68a4bb01832759ac5b86776",
+                        "rx_time":  1796320398.8801873,
+                        "open_gap":  0,
+                        "gap_start":  null,
+                        "pending_since":  null
+                    }
+                ],
+    "coverage":  [
+                     {
+                         "src":  "windows-check",
+                         "seq":  1,
+                         "hash":  "53ac5192d61f3107758782da1c3d0117e705322ae68a4bb01832759ac5b86776",
+                         "hb_counter":  850
+                     }
+                 ],
+    "checkpoint":  {
+                       "size":  851,
+                       "accepted_at":  1796320399.170588,
+                       "progress_at":  1796320398.055388
+                   },
+    "record_count":  4
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> Invoke-RestMethod http://127.0.0.1:9100/records |
+    ConvertTo-Json -Depth 30 |
+    Out-File "$AfterRestart\records.json"
+PS C:\Users\sajan\SecureTrace-Windows-01> Invoke-WebRequest -UseBasicParsing http://127.0.0.1:9100/checkpoint -OutFile "$AfterRestart\checkpoint.note"
+PS C:\Users\sajan\SecureTrace-Windows-01> Get-FileHash var\public_keys\witness.pem -Algorithm SHA256 |
+    Format-List |
+    Tee-Object "$AfterRestart\witness-public-fingerprint.txt"
+
+
+Algorithm : SHA256
+Hash      : 45F2C8D5B513D9230C6F0FBC354D777DB742964A5C139EA8895ACA9AA41162D3
+Path      : C:\Users\sajan\SecureTrace-Windows-01\var\public_keys\witness.pem
+
+
+
+PS C:\Users\sajan\SecureTrace-Windows-01> Get-Date -Format o |
+    Set-Content "$Evidence\windows-finished-at.txt"
+PS C:\Users\sajan\SecureTrace-Windows-01> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261203232445
+**********************

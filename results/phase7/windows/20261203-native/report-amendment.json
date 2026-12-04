@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-03",
+  "reason": "Native Windows acceptance amendment; November generation/source audits remain historical",
+  "native_verification": "results/phase7/windows/20261203-native/verification.json",
+  "full_mac_pytest": "395 passed, 1 warning in 17.83s",
+  "files": {
+    "REPORT_DRAFT.md": "6ad2f1ab24029e2bdd2ed6876be8029e66e9c566e7dd63c90db94c2bf41bcdd7",
+    "PROJECT_REPORT_BRIEF.md": "2ec4abab765efb3c21ef84271f5b4bed54ed2ebceb5a66c8535606883430aad6",
+    "WINDOWS_RESUME_GUIDE.md": "025d5fd3c05334517a8ce03a15e96df1f8feb0536e12c25c145fbd5f37bf65d0",
+    "SLIDES_OUTLINE.md": "b8fbdd0b0897e074d1caff4a0aeed44ba6cba54e884c1fad3bd22a6959177729",
+    "REPORT_NOTES.md": "ed0e473b92c48146ee02a0102234cbe32eddf06ce4b32814394df6ddef48569b",
+    "STATE.md": "1f9672da3e60fba54449acb90ad42e51c7908c278d8a93cd50a2582b8eb5515c",
+    "FINAL_STATUS.md": "8064a3d119e9643c558e136432d2d0d056b2ff3db31eebc50f302a076ee1d027",
+    "HUMAN_NEEDED.md": "6e9c28bbd6a7061d1058fb36ff923c09e4379c153d28d190cdb2e6649571c96c",
+    "DEVIATIONS.md": "7c7073f0b02805e2bfe91ba33d84059ada6769558d6786ded6b87f15ea81f6a3",
+    "DECISIONS.md": "b41c0f70f6b3f55711e4664beaec35ba5fd29d5c399cf8f352f04e577cde2458",
+    "docs/WINDOWS_WITNESS.md": "1e03420dbcf54e2e19b0a61141b3eb4d1b27160987a9865097b7252f9b569e92",
+    "docs/EXPLAIN.md": "6dd4eb73395366b274e473291f2cd8b58db9623ff7d5c9d0e443884b91acc763",
+    "reviews/REVIEW_7_WINDOWS.md": "e47cfe81738aef993649ba5eded4a74268689f9e9c07b7012b73a2d217e04a80",
+    "tests/test_checkpoint.py": "695f118574421cc7a4f4ba197fe231082f9383aff0bbfb6b62edef396e4fa8a8",
+    "results/README.md": "7029b050384362635e0fd8b119b5cb0736e464f9963f7f9c652bc00e8447a02b",
+    "PROGRESS.md": "9afe1ce09e1019e1bcc86f089e05cf969f783ec1fe71a4531d24b9bc70ec2964"
+  },
+  "human_fields": "Submission/role names, real approval/refusal minutes, triage/closure and risk judgments remain pending",
+  "git": "No new commit under the recorded user deferral"
+}

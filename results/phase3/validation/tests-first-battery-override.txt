@@ -1,0 +1,19 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_ test_explicit_battery_override_keeps_idle_assertion_and_sleep_monitor_requirements _
+
+    def test_explicit_battery_override_keeps_idle_assertion_and_sleep_monitor_requirements():
+        from securetrace.experiments.power import preflight_reasons
+        checks = dict(errors=[],owner_alive=True,owner_pid=123,
+                      assertions='pid 123(caffeinate): PreventUserIdleSystemSleep',
+                      batt="Now drawing from 'Battery Power'",log='no sleep events',
+                      stats='Sleep Count: 0\nDark Wake Count: 0\nUser Wake Count: 0')
+        assert 'ac_power_missing' in preflight_reasons(checks)
+>       assert preflight_reasons(checks,allow_battery=True) == []
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: preflight_reasons() got an unexpected keyword argument 'allow_battery'
+
+tests/test_structural_controls.py:133: TypeError
+=========================== short test summary info ============================
+FAILED tests/test_structural_controls.py::test_explicit_battery_override_keeps_idle_assertion_and_sleep_monitor_requirements
+1 failed in 0.13s

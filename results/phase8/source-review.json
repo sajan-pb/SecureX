@@ -1,0 +1,37 @@
+{
+  "review_date": "2026-11-18",
+  "source_type": "official primary legal sources; document metadata, not experiment outcomes",
+  "checks": [
+    {
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "status": "retrieved",
+      "supports": "Data minimisation mapping; educational use, no overall compliance determination."
+    },
+    {
+      "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/20063/1/aa202347.pdf",
+      "status": "retrieved",
+      "supports": "Schedule lists record hash/hash report and expert Part B; project leaves Part B blank."
+    },
+    {
+      "url": "https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf",
+      "status": "retrieved",
+      "supports": "G.S.R.843(E) dated 13 November 2025 places the section 8 group eighteen months from publication.",
+      "approved_design_calendar_date": "2027-05-13",
+      "date_limit": "Calendar interpretation retained from approved SPEC; not a project measurement or independent comprehensive review of later amendments."
+    },
+    {
+      "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_45_0_00003_2023-22_1763464807080&filename=c56ceae6c383460ca69577428d36828b.pdf&type=hindinotification",
+      "status": "timeout; official MeitY copy above retrieved"
+    },
+    {
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/1/a2023-22.pdf",
+      "status": "full-document timeout; official indexed commencement annotation available"
+    },
+    {
+      "url": "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf",
+      "status": "timeout",
+      "limit": "Retain SPEC reference and narrow workflow-support mapping; no new retention measurement or fresh full-document verification claim."
+    }
+  ],
+  "other_references": "SPEC Section 18 bibliography preserved; listing an implementation is not claiming to have executed it."
+}

@@ -1,0 +1,8 @@
+{
+    "missed_heartbeats":  3,
+    "checkpoint_stall_s":  10,
+    "windows_ip":  "192.168.1.34",
+    "initial_heartbeat_deadline_s":  120,
+    "mac_ip":  "192.168.1.36",
+    "heartbeat_interval_s":  2
+}

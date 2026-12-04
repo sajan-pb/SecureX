@@ -1,0 +1,341 @@
+diff --git a/docs/EXPERIMENT_DESIGN.md b/docs/EXPERIMENT_DESIGN.md
+index 82e0262..d84264e 100644
+--- a/docs/EXPERIMENT_DESIGN.md
++++ b/docs/EXPERIMENT_DESIGN.md
+@@ -1 +1 @@
+-# Phase 3 experiment design — awaiting approval
++# Phase 3 experiment design — version 2 review checkpoint
+@@ -3,3 +3,4 @@
+-Version 1, 15 November 2026. This is a preregistered proposal, not a results
+-report. No Phase 3 experiments have run. Approval of this file is required before
+-implementing the experiment harness or running the matrix. Expectations below
++Version 2, 15 November 2026. Version 1 is approved subject to the user's changes
++incorporated here. This revision is a design-only review checkpoint, not a results
++report. No Phase 3 harness has been implemented or experiments run. STOP for the user's review
++before implementing the experiment harness or running the matrix. Expectations below
+@@ -7 +8,2 @@ are hypotheses or design properties; observed outcomes will be stored separately
+-SPEC.md remains unchanged. TSA and multiple witnesses are excluded as agreed.
++SPEC.md remains unchanged. TSA and a production witness quorum remain excluded.
++Three independent timing-evaluation instances are planned as described below.
+@@ -26,2 +28,4 @@ Separate processes, keys and directories on this Mac model these access
+-boundaries; they do not demonstrate independent administration. One witness is
+-used. The harness may know the attack truth for scoring, but seals verifier
++boundaries; they do not demonstrate independent administration. T7 and structural
++runs use one witness. Live runs use three independent evaluation instances,
++without a quorum, shared state or cross-instance trust. The harness may know
++the attack truth for scoring, but seals verifier
+@@ -35 +39,2 @@ outbox, expected event count, attack flag, schedule or answer sheet as extra hel
+-| N1: plain JSONL + periodic whole-file SHA-256 | Only the last whole-file digest; the checksum beside the log is attacker-controlled. | Compute the current whole-file digest and report unchanged/changed against that reference. | A changed digest cannot distinguish legitimate append from rewrite during growth. No authenticated prefix proof, source liveness, signed coverage, replay state or equivocation comparison. |
++| N1a: spec-literal whole-file SHA-256, weak by design | Only the last whole-file digest; the checksum beside the log is attacker-controlled. | Compute the current whole-file digest and report unchanged/changed against that reference. | A changed digest cannot distinguish legitimate append from rewrite during growth. No authenticated prefix proof, source liveness, signed coverage, replay state or equivocation comparison. |
++| N1b: plain JSONL + retained prefix length | Only the last (whole-file SHA-256, byte length L) pair from reference time. | Require the current file to contain at least L bytes; hash exactly its first L bytes and compare with the retained digest. Replace the pair only after that prefix check passes. | No source liveness, new-event completeness, source-signature semantics, replay prevention or equivocation comparison. Changes confined to the suffix after L need not be detected. |
+@@ -39,13 +44,18 @@ outbox, expected event count, attack flag, schedule or answer sheet as extra hel
+-N1 uses whole-file hashing only; adding saved file sizes, prefix scanning,
+-authenticated append proofs or an immutable snapshot archive would change this
+-baseline. N2 does not gain source-coverage checks from H. Any collector checks
+-on the compromised host are not independent N2 evidence.
+-
+-**N1 interpretation requiring approval:** the primary comparison is a growing
+-log, with ordinary appends between reference retention and audit. A hash change
+-is reported as `changed`, not automatically as an attack. Thus N1 cannot identify
+-a full rewrite in that regime. A retained digest *would* detect a changed frozen
+-file, including a full rewrite, if the verifier independently knew no append was
+-permitted. That is a mathematical capability, not an experimental discovery;
+-we will not give N1 that extra freeze oracle or claim it cannot compare hashes.
+-Benign hash-change frequency will be reported alongside alarm rates.
++N1a is explicitly weak by design: whole-file hashing only, without retained
++length, prefix scanning, authenticated append proofs or a snapshot archive.
++N1b gets exactly one additional retained value, L, measured in BYTES including
++JSONL newline bytes. It gets the same input bytes and audit schedule as N1a,
++and no original file, source keys, heartbeats, expected counts, attack schedule
++or other oracle. Hash a binary byte prefix, not parsed/re-serialized JSON.
++N2 does not gain source-coverage checks from H. Collector checks on the
++compromised host are not independent baseline evidence. Report N1a, N1b, N2
++and H side by side; N1b must not be folded into N1a or omitted from charts.
++
++The approved primary comparison is a growing log with ordinary appends between
++reference retention and audit. N1a reports a changed digest as `changed`, not
++automatically as an attack. A frozen-file comparison could detect a rewrite,
++but no freeze oracle is supplied. Report benign N1a hash-change frequency.
++N1b can check that the retained prefix survived ordinary append: changed prefix
++bytes or a file shorter than L are supported detections, even after log-side
++checksums are recomputed. It cannot establish completeness of an appended suffix.
++These are design properties, not experimental discoveries.
+@@ -63,17 +73,17 @@ not a discovery from repetitions. All cells are expectations; none are results.
+-N1 cells use the growing-log regime above. T1–T6 modify the retained prefix.
+-
+-| Attack | N1 expected outcome and reason | N2 expected outcome and reason | H expected outcome and reason |
+-|---|---|---|---|
+-| T1 edit | ND (DP): changed hash is also normal during growth. | D (DP): retained root cannot authenticate the changed prefix. | D (DP): inconsistent prefix; source signature also fails for changed content. |
+-| T2 delete one | ND (DP): no authenticated append relation. | D (DP): deletion changes retained prefix. | D (DP): consistency failure; retained source evidence adds context. |
+-| T3 delete range, renumber | ND (DP): plain hashing authenticates no sequence semantics. | D (DP): retained prefix changes. | D (DP): prefix failure; renumbering also invalidates source signatures. |
+-| T4 reorder | ND (DP): changed digest alone is inconclusive. | D (DP): ordered prefix root changes. | D (DP): ordered root changes; per-source order is also checked. |
+-| T5 truncate | ND (DP): last digest supplies no growth/size proof. | D (DP): shrinking or replaced retained prefix fails consistency. | D (DP): retained checkpoint rejects rollback; heartbeats retain reported sequences. |
+-| T6 rewrite, re-sign | ND (DP), subject to the frozen-file qualification above. | D (DP): log-key possession does not replace the retained root. | D (DP): witness retains the prior root and refuses inconsistency. |
+-| T7 split view | ND (DP): no authenticated relation or gossip. | ND (DP): each fork extends the common retained prefix; verifiers do not compare each other. | D (DP): the second view conflicts with the single witness's same-size cosigned checkpoint. |
+-| T8 silence source | ND (DP): no source timer. | ND (DP): no source timer or heartbeat. | D expected: target `silent_source`; timing/scheduling effectiveness must be measured. |
+-| T9 drop new source events | ND (DP): other traffic can keep changing the file. | ND (DP): retained prefix still extends consistently. | D expected: eligible signed heartbeat plus valid absence yields `unlogged_events`. |
+-| T10 stop checkpointing | ND (DP): no checkpoint mechanism. | ND (DP): no independent pending-event/liveness evidence. | D expected: `log_stalled` while signed reports show pending events. |
+-| T11 replay | ND (DP): repeated rows can be appended. | ND (DP): repeated leaves can be valid extensions. | T11a P expected at normal ingress: event duplicate ignored, heartbeat replay refused. T11b ND (DP) for host-inserted duplicate leaves; see procedure. |
+-| T12 delete before read | ND (DP): no observed record. | ND (DP): no signed sequence existed. | ND (DP): honest boundary demonstration, not a successful coverage guarantee. |
+-| T13 false signed event | ND (DP): no truth oracle. | ND (DP): valid cryptographic data need not be true. | ND (DP): uncompromised witness verifies a false but validly signed statement. |
++N1a/N1b cells use the growing-log regime above. T1–T6 modify the retained prefix.
++
++| Attack | N1a expected outcome and reason | N1b expected outcome and reason | N2 expected outcome and reason | H expected outcome and reason |
++|---|---|---|---|---|
++| T1 edit | ND (DP): changed hash is also normal during growth. | D (DP): edited retained bytes change the first-L-byte digest. | D (DP): retained root cannot authenticate the changed prefix. | D (DP): inconsistent prefix; source signature also fails for changed content. |
++| T2 delete one | ND (DP): no authenticated append relation. | D (DP): deletion changes the retained byte prefix or makes it shorter than L. | D (DP): deletion changes retained prefix. | D (DP): consistency failure; retained source evidence adds context. |
++| T3 delete range, renumber | ND (DP): hashing authenticates no sequence semantics. | D (DP): deletion/renumbering changes retained bytes, without needing sequence semantics. | D (DP): retained prefix changes. | D (DP): prefix failure; renumbering also invalidates source signatures. |
++| T4 reorder | ND (DP): changed digest alone is inconclusive. | D (DP): ordered retained byte prefix changes. | D (DP): ordered prefix root changes. | D (DP): ordered root changes; per-source order is also checked. |
++| T5 truncate | ND (DP): last digest supplies no growth/size proof. | D (DP): current file is shorter than L or appended replacement bytes fail its prefix hash. | D (DP): shrinking or replaced retained prefix fails consistency. | D (DP): retained checkpoint rejects rollback; heartbeats retain reported sequences. |
++| T6 rewrite, re-sign | ND (DP): no append relation; frozen-file qualification still applies. | D (DP): attacker cannot replace the retained digest/length pair. | D (DP): log-key possession does not replace the retained root. | D (DP): witness retains the prior root and refuses inconsistency. |
++| T7 split view | ND (DP): no authenticated relation or gossip. | ND (DP): both forks preserve the retained byte prefix; no gossip. | ND (DP): both forks extend the retained root; no gossip. | D (DP): second view conflicts with the single witness's same-size cosigned checkpoint. |
++| T8 silence source | ND (DP): no source timer. | ND (DP): prefix can remain intact while source is silent. | ND (DP): no source timer or heartbeat. | D expected: target silent_source; timing must be measured. |
++| T9 drop new source events | ND (DP): other traffic can change the file. | ND (DP): missing new events do not change the retained prefix. | ND (DP): retained prefix still extends consistently. | D expected: eligible heartbeat plus valid absence yields unlogged_events. |
++| T10 stop checkpointing | ND (DP): no checkpoint mechanism. | ND (DP): prefix check says nothing about checkpoint progress. | ND (DP): no independent pending-event/liveness evidence. | D expected: log_stalled while signed reports show pending events. |
++| T11 replay | ND (DP): repeated rows can be appended. | ND (DP): a duplicate in the new suffix preserves the retained prefix. | ND (DP): repeated leaves can be valid extensions. | T11a P at normal ingress; T11b ND (DP) for host-inserted duplicate leaves. |
++| T12 delete before read | ND (DP): no observed record. | ND (DP): unsigned candidate never entered the retained prefix. | ND (DP): no signed sequence existed. | ND (DP): outside-boundary demonstration. |
++| T13 false signed event | ND (DP): no truth oracle. | ND (DP): valid appended bytes need not describe truth. | ND (DP): cryptographic validity does not establish truth. | ND (DP): false but validly signed statement verifies. |
+@@ -95 +105,21 @@ After this reference, allow four genuine control events before structural audit,
+-so N1 sees the ordinary growth condition. Seeds vary payloads, not attack targets.
++so N1a/N1b see the ordinary growth condition. Seeds vary payloads AND attack
++positions. Let i = 1 + (run_seed mod 16), a target-source index in the retained
++range 1..16. The consecutive nominal seeds cover every index, including first
++and last, within the first 16 repetitions. Record source sequence, common event
++row, actual tree index and byte offsets; never assume H's extra leaves align.
++
++T3 uses a three-event range starting at a = 1 + (run_seed mod 14), ending at a+2;
++its starts include 1 and 14, so ranges include either boundary. Supply a genuine
++post-reference target event 17 in this case so even deleting 14..16 leaves a
++later event to renumber. T4 swaps i with i+1, except i=16 swaps with 15.
++For T5, let q = run_seed mod 32: retain c=0 rows if q=0, c=31 if q=1, otherwise
++c=q-1 rows. Cut immediately before common initialized event row c+1. The T5
++nominal seeds below include both endpoints (erase the retained range, or remove
++its last event) within 30 repetitions. Extra H heartbeat leaves follow the actual
++mapped cut; the retained verifier reference is never changed. Invalid-attempt
++replacement seeds preserve the same position stratum (mod 224). Save actual
++position coverage.
++
++The report must state: “Structural repetitions demonstrate behavior across
++varied attack positions; they are not a probability estimate.” Show unique
++positions and first/last coverage, not an estimated attack-success probability.
+@@ -106,5 +136,5 @@ on an accidentally stale local hash. Save the submitted bytes/proofs verbatim.
+-| T1 | After reference retention, log attacker changes target event 8's payload to a different value. Its source signature is left unchanged. |
+-| T2 | Log attacker deletes target event 8 after reference retention; surviving signed source sequences remain unchanged. |
+-| T3 | Log attacker deletes target events 6–8 and changes surviving target sequences 9–16 to 6–13. Recompute claimed event hashes but retain the original source signatures. |
+-| T4 | Log attacker swaps target events 8 and 9 in physical log order; signed bytes are otherwise unchanged. |
+-| T5 | Log attacker truncates at the position before the last four initialized event rows, removes everything after it, then appends the four genuine post-reference control events. No retained reference is truncated. |
++| T1 | After reference retention, log attacker changes target event i's payload to a different value. Its source signature is left unchanged. |
++| T2 | Log attacker deletes target event i after reference retention; surviving signed source sequences remain unchanged. |
++| T3 | Log attacker deletes target events a..a+2 and subtracts 3 from every subsequent target sequence, including post-reference event 17. Recompute claimed event hashes but retain the original source signatures. |
++| T4 | Log attacker swaps the seeded adjacent target pair defined above in physical log order; signed bytes are otherwise unchanged. |
++| T5 | Log attacker truncates at the seeded c-row boundary above, removes everything after it, then appends the four genuine post-reference control events. No retained reference is truncated. |
+@@ -112,2 +142,2 @@ on an accidentally stale local hash. Save the submitted bytes/proofs verbatim.
+-| T7 | From the common retained prefix, construct two equal-size extensions containing the same genuine next target/control events in different cross-source order. Both extend that prefix. Verifier A sees only A, B sees only B. N2 has no gossip. H's single witness cosigns A, then refuses B; verifier B compares its log-signed B with witness-cosigned A at the same size. |
+-| T8 | During ongoing traffic, immediately after a healthy target heartbeat receipt, harness attacker dispatches a force-kill of the target source process. Keep control traffic, log and witness running. Already queued network deliveries are allowed to finish. Record kill dispatch and process-exit times. |
++| T7 | From the common retained prefix, construct two equal-size extensions containing the same genuine next target/control events in different cross-source order (run_seed parity selects which order is A). Both extend that prefix. Verifier A sees only A, B sees only B. N2 has no gossip. H's single witness cosigns A, then refuses B; verifier B compares its log-signed B with witness-cosigned A at the same size. |
++| T8 | During ongoing traffic, immediately after all three instances receive the same healthy target heartbeat, harness attacker dispatches a force-kill of the target source process. Keep control traffic, log and witness running. Already queued network deliveries are allowed to finish. Record kill dispatch and process-exit times. |
+@@ -116,4 +146,4 @@ on an accidentally stale local hash. Save the submitted bytes/proofs verbatim.
+-| T11a | Replay an exact previously accepted target event and an old signed heartbeat through normal ingestion endpoints without altering signatures. N1/N2 append the repeated event; H's normal collector must ignore the duplicate and the independent witness must reject the heartbeat without refreshing its deadline. This is an API prevention check, not protection against bypassing a compromised collector. |
+-| T11b | Using the model's full host access, append an old signed event directly as another leaf, bypassing ingestion. Rebuild/sign a valid extension. No new source sequence is claimed. H's sequence-coverage check need not notice the duplicate leaf. Report this limitation separately; do not combine it with T11a as unconditional replay detection. |
+-| T12 | After reference retention, harness creates an unsigned candidate in the synthetic source input, then deletes it before the source reads/signs it. Resume normal reads, signing, heartbeats and checkpoints. Verify contiguous observed sequences and successful verification. Keep the deleted candidate only in the harness truth file, unavailable to verifiers. |
+-| T13 | After reference retention, deliberately compromised source generates a false synthetic event with its real key, correct next sequence and previous hash. Deliver it normally. Show successful signature/proof/coverage verification despite falsity recorded in harness truth. This is the explicit exception to source trust, not a log-only attacker forging a source key. |
++| T11a | Replay retained target event i and an old signed heartbeat through normal ingestion endpoints without altering signatures. N1a/N1b/N2 append the repeated event; H's normal collector must ignore the duplicate and the independent witness must reject the heartbeat without refreshing its deadline. This is an API prevention check, not protection against bypassing a compromised collector. |
++| T11b | Using the model's full host access, append retained signed target event i directly as another leaf, bypassing ingestion. Rebuild/sign a valid extension. No new source sequence is claimed. H's sequence-coverage check need not notice the duplicate leaf. Report this limitation separately; do not combine it with T11a as unconditional replay detection. |
++| T12 | After reference retention, harness creates a new batch of 16 unsigned candidates and deletes candidate i before the source reads/signs the batch. Resume normal reads, signing, heartbeats and checkpoints. Verify contiguous observed sequences and successful verification. Keep the deleted candidate only in the harness truth file, unavailable to verifiers. |
++| T13 | After reference retention, deliberately compromised source generates a batch of 16 new signed events, making position i false while using its real key and correct sequences/previous hashes. Deliver it normally. Show successful signature/proof/coverage verification despite falsity recorded in harness truth. This is the explicit exception to source trust, not a log-only attacker forging a source key. |
+@@ -131 +161 @@ an authenticated witness record matching the target/reason/sequence. Harness
+-truth alone, a changed growing-file hash, HTTP failure alone or an unsupported
++truth alone, an N1a changed growing-file hash, HTTP failure alone or an unsupported
+@@ -133 +163,3 @@ summary flag is not detection. Baselines cite their own evidence, never borrowed
+-witness observations. Where no witness alert exists, record that explicitly.
++witness observations. N1b evidence includes the retained digest/L and actual
++first-L-byte digest or short-file length. Where no witness alert exists, record
++that explicitly.
+@@ -147 +179 @@ and raw record counts too. Benign replay refusals caused by reordering are count
+-separately. For N1, also report benign `changed` outputs: zero attack alarms from
++separately. For N1a, also report benign `changed` outputs: zero attack alarms from
+@@ -163 +195,2 @@ clock corrections. Sample wall-minus-monotonic every 0.1 s; a change greater tha
+-0.05 s invalidates that run's latency, retaining its artifacts and explanation.
++0.05 s is a clock jump and invalidates the WHOLE matched run, not just latency;
++retain every design/instance output and record the reason.
+@@ -168,2 +201,11 @@ Structural runs finish after one complete audit and any prescribed retry. Live
+-attack runs warm up for at least 12 s, establish the retained reference, then
+-observe 20 s from attack dispatch. Log a failed setup as invalid, not a detection
++attack runs warm up for at least 12 s, establish each independent reference,
++and allow at most 20 s from the common attack dispatch. End early as soon as
++all three H instances have qualifying detections and all baseline audits finish.
++Baselines' predeclared lack of a liveness detector is a design property, not a
++claim that they were watched for the unused remainder. Report actual exposure
++for every design. If any H instance is undetected, use the full 20 s; classify
++its miss/censoring only then. Never stop on the first instance's alert.
++Healthy negative decisions require the full 60 s observation window; end those
++runs early only if every reported decision is already terminal (all required
++positive false-alarm verdicts). Always finish power/clock validation before
++sealing outcomes. Log a failed setup as invalid, not a detection
+@@ -171 +213 @@ or an undetected attack. Preserve and report invalid attempts; never silently
+-replace a valid miss. Undetected runs are right-censored at 20 s. Baseline T8–T10
++replace a valid miss. Undetected H runs are right-censored at 20 s. Baseline T8–T10
+@@ -176,2 +218,2 @@ latency is not measured when there is no supporting detection.
+-Matched runs feed the same source events to all three designs. Only H receives
+-direct heartbeats; N1/N2 verifiers cannot inspect the harness's copied source
++Matched runs feed the same source events to all four designs. Only H receives
++direct heartbeats; N1a/N1b/N2 verifiers cannot inspect the harness's copied source
+@@ -219 +261,26 @@ Production defaults remain documented as 30 s heartbeats and 90 s timeout.
+-## 7. Repetitions and statistics
++## 7. Independent timing instances and repetitions
++
++Each live attack or healthy repetition runs three ordinary witness processes:
++H(k=2), H(k=3), H(k=4). Each has its own name, random key, port, SQLite database,
++data directory, accepted checkpoint, coverage and record chain. Each H verifier
++trusts only its own instance. These are parallel evaluation instances of the
++single-witness design, not a quorum, consensus protocol or stronger deployment.
++T7 still uses exactly ONE witness; structural runs use k=3.
++
++One source schedule and one delay draw per heartbeat are fanned out to all three
++instances with identical signed bytes and scheduled arrival targets. Record
++actual receipt differences caused by scheduling. Send the log heartbeat copy
++once. Fan out the same log-signed candidate checkpoint bytes at the same scheduled
++publication times, using independent delivery workers so one instance's refusal
++or timeout cannot stall another. Consistency paths may differ because they start
++from each instance's own retained checkpoint; save these state-relative paths.
++No instance borrows another's cosignature, timer, progress or records. All instances
++keep running until the shared stop; retain each first qualifying observation.
++
++This is feasible with configuration and evaluation fan-out; no reduction in the
++30 repetitions is proposed. It changes only evaluation orchestration, not the
++production witness protocol. N1a, N1b and N2 retain separate baseline references;
++all four designs see matched event/fault inputs. Live H outcomes have an instance
++k column; each baseline has one outcome per paired repetition, not three copies.
++
++### Repetitions and statistics
+@@ -223,2 +290,3 @@ profile plus missed-heartbeat threshold. Use 30 repetitions with distinct seeds,
+-matched across N1/N2/H. Do not count three matched designs as 90 independent
+-repetitions. Serial execution avoids competition between different repetitions.
++matched across N1a/N1b/N2/H and across the three timing instances. Do not count
++three thresholds or four matched designs as additional independent repetitions.
++Serial execution avoids competition between different repetitions.
+@@ -228,4 +296,8 @@ For repetition r=0..29 (or r=0..99 after the runtime rule below):
+-- Structural T1–T7, T11a/b, T12/T13: seed = 3,000,000 + 1,000*T + r.
+-  T11 variants deliberately share their matched input seed and remain separate rows.
+-- Real T8–T10 with missed count k: seed = 4,000,000 + 10,000*T + 1,000*k + r.
+-- Healthy profile p=1,2,3 with missed count k: seed = 5,000,000 + 10,000*p + 1,000*k + r.
++- Base B(f,c) = 20,000,000 + 100,000*f + 1,000*c; run_seed = B(f,c) + r.
++- Structural family f=1, case c=T for T1–T7, T11a/b, T12/T13. T11 variants share
++  matched inputs/position strata but remain separate outcomes.
++- Live attack family f=2, case c=T for T8–T10. No k term: all three instances
++  receive the SAME seed/schedule within a run, with 30 distinct seeds per k.
++- Healthy family f=3, case c=p for bursty/quiet/jitter p=1/2/3. Again no k term.
++- The seeded position formulas in Section 4 use run_seed; save chosen positions,
++  ranges and cut points as well as payload/traffic generator seeds.
+@@ -244 +316,3 @@ their fixed observation windows. Record the runtime decision and actual counts.
+-Use two-sided 95% Wilson intervals for run-level detection and false-alarm rates,
++Structural results are position-coverage/pass counts, not probability estimates;
++do not attach probabilistic detection-rate intervals to these design properties.
++Use two-sided 95% Wilson intervals for LIVE detection and false-alarm rates,
+@@ -246 +320 @@ with z=1.959963984540054 and the actual denominator. Report counts x/n, includin
+-zero/all-success cells. T11a prevention has a separate rate; boundary cases have
++zero/all-success cells. T11a prevention has separate pass counts; boundary cases have
+@@ -248,6 +322,9 @@ separate descriptive counts. Do not pool attacks, thresholds or healthy profiles
+-Invalid attempts are listed separately and excluded only from the affected metric,
+-with their reasons. Clock invalidity does not erase a valid detection/miss outcome.
+-Replace infrastructure-invalid attempts using fresh recorded seeds from a
+-reserved range: original configuration seed at r=0 plus 10,000,000 plus replacement
+-index starting at 0. Retain every attempt and obtain 30 valid repetitions; never
+-replace a valid miss. No outcome-based exclusions or stopping rules are allowed.
++Invalid attempts are listed separately with raw outputs and reasons. Sleep,
++clock jumps or a lost sleep-prevention assertion invalidate the entire matched
++run and exclude it from every aggregate, with no deletion of its evidence.
++Replace invalid attempts using the smallest globally unused integer seed at
++least 100,000,000 with the original seed's residue mod 224 (the LCM of 16,
++14 and 32), preserving event, range and truncation strata while changing payload/traffic seeds. Retain every attempt and obtain
++30 valid repetitions (100 only under the structural runtime rule). Never replace
++a valid miss. No outcome-based exclusions or post-hoc stopping rules are allowed;
++only the preregistered decision-completion stopping rule above is used.
+@@ -259,2 +336,2 @@ quantiles. Use a recorded bootstrap seed from the first eight SHA-256 bytes of
+-`phase3-v1|attack|variant|design|profile|missed_count` interpreted big-endian; fields are substituted, for example
+-`phase3-v1|T8|main|H|steady|2`.
++`phase3-v2|attack|variant|design|profile|missed_count` interpreted big-endian; fields are substituted, for example
++`phase3-v2|T8|main|H|steady|2`.
+@@ -269,3 +346,4 @@ verifier processes, real HTTP and SQLite on this Mac. Healthy false-positive
+-runs also use real separate processes and the network-delay shim. N1 and N2 use
+-their own log/verifier processes and keys where applicable. A matched harness
+-repetition runs all three designs against the same generated traffic/fault;
++runs also use real separate processes and the network-delay shim. N1a, N1b and N2 use
++their own log/verifier processes and keys where applicable; H uses the three
++independent witness/verifier pairs described above. A matched harness
++repetition runs all four designs against the same generated traffic/fault;
+@@ -283,0 +362,53 @@ Matched same-Mac live measurements also share CPU and clock; report that limit.
++### Sleep and clock preflight (Mac evaluation wrapper only)
++
++Launch the whole Phase 3 matrix, including structural runs, under
++`caffeinate -is <runner command>` on AC power with the lid open. This is a planned
++invocation for the future approved runner, not executed during this design step.
++The local `caffeinate(8)` manual confirms -i prevents idle system sleep and -s prevents
++system sleep on AC power; neither guarantees protection against every forced
++sleep. Production services and Windows startup remain platform-independent.
++
++The runner must refuse to start without: a live owning caffeinate process;
++`pmset -g assertions` showing its PreventUserIdleSystemSleep and
++PreventSystemSleep assertions; AC power confirmed by `pmset -g batt`; and
++readable sleep/clock monitoring of the REAL host clock (separate from any
++injected structural-test clock). Save these checks and `pmset -g sched` before
++each run. Do not silently change system power settings or ignore an imminent
++scheduled sleep. Recheck assertions/power during the run and at shutdown.
++
++Save before/after `pmset -g stats` and the relevant `pmset -g log` sleep/wake
++history, preserving raw times/timezones. A sleep/wake event, increased sleep
++count, clock jump as defined above, lost assertion or unavailable monitoring
++makes the whole matched run INVALID, with explicit reason and affected time
++interval. A monitor sampling pause over 1 s is conservatively invalid with
++reason `scheduling_pause`; do not mislabel it proven sleep. Do not rely solely
++on wall-minus-monotonic: clocks can behave differently across sleep. Keep raw
++verifier observations even when excluded. This preflight is not yet implemented.
++
++### Whole-matrix runtime budget (estimate, NOT a measured result)
++
++Three simultaneous thresholds reduce paired live ATTACK executions from 270 to
++90 (3 attacks x 30 seeds), and HEALTHY executions from 270 to 90 (3 profiles x
++30 seeds), without reducing any per-threshold sample count. Keep repetitions
++serial; only instances inside a matched run execute concurrently.
++
++Planning assumptions: 12 s warmup per attack run, 6 s combined setup/reference-
++barrier/shutdown overhead per run, 60 s healthy exposure (including startup
++registration), and either 12 s until all attack decisions or the full 20 s cap.
++The 6 s overhead and 12 s decision allowance are UNMEASURED budget assumptions,
++not promises or detection results. The minimum warmup/reference conditions still
++apply if setup is slower.
++
++| Component | Early-decision budget | Full-window budget |
++|---|---|---|
++| 90 live attack runs | 90*(12+12+6) = 2,700 s = 45 min | 90*(12+20+6) = 3,420 s = 57 min |
++| 90 healthy runs, negative decisions need full exposure | 90*(60+6) = 5,940 s = 99 min | Same: 99 min |
++| Live subtotal | 144 min | 156 min |
++| Structural suite, artifacts and summaries | Reserve 10–20 min, unmeasured | Reserve 10–20 min, unmeasured |
++
++Budget approximately **2.5–3 hours for the whole Phase 3 matrix**, excluding
++implementation time, invalid-run replacements and unusually slow setup/I/O.
++This is conditional arithmetic, not a hard upper bound. The structural extension
++to 100 retains its runtime-only cheapness gate; timing/healthy cells stay at 30.
++Record actual elapsed time and update this forecast only after approved runs.
++
+@@ -291 +422,2 @@ Create these only during the approved experiment step, under `results/phase3/`:
+-| `configs.json`, `seeds.csv` | Exact settings and every planned/attempted seed, configuration, mode and repetition. |
++| `power/`, `clocks/` | Raw preflight/assertion/power/sleep evidence and clock samples, plus invalidation reasons for every affected run. |
++| `configs.json`, `seeds.csv` | Exact settings, every planned/attempted seed, chosen attack positions/cuts, configuration, evaluation instance, mode and repetition. |
+@@ -295,2 +427,2 @@ Create these only during the approved experiment step, under `results/phase3/`:
+-| `runs/<run_id>/witness/` | Raw signed records JSONL, signed heads, heartbeat receipts, checkpoint requests/responses and coverage snapshots; explicitly empty/not applicable when no witness record exists. |
+-| `attacks.csv` | One row per run/design/attack variant: seed, config, expected outcome/DP flag, observed detection/prevention/miss, validity, evidence references and censoring. |
++| `runs/<run_id>/witness/` | Raw signed records JSONL, signed heads, heartbeat receipts, checkpoint requests/responses and coverage snapshots per independent instance; explicitly empty/not applicable when no witness record exists. |
++| `attacks.csv` | One row per run/design/attack variant/instance where applicable, with N1a/N1b/N2/H side by side in summaries: seed, config, expected outcome/DP flag, observed detection/prevention/miss, validity, evidence references and censoring. |
+@@ -298 +430 @@ Create these only during the approved experiment step, under `results/phase3/`:
+-| `summary.json`, `attacks.md`, `charts/` | Actual numerators/denominators, Wilson/bootstrap outputs, observed matrix and matplotlib PNG/PDF plots generated solely from saved rows. |
++| `summary.json`, `attacks.md`, `charts/` | Actual numerators/denominators, structural position coverage, live Wilson/bootstrap outputs, four-design observed matrix and matplotlib PNG/PDF plots generated solely from saved rows. |
+@@ -314 +446 @@ must not be given fictitious witness alerts. Preserve invalid/failed attempts.
+-- External timestamps, multiple witnesses, real-log adapters, dashboard or legal conclusions.
++- External timestamps, production multiple-witness/quorum guarantees, real-log adapters, dashboard or legal conclusions.
+@@ -324,2 +456,3 @@ signed sequences were independently checked and where coverage is unknown.”
+-STOP: this design, particularly the N1 growing-log interpretation and T11
+-normal-ingress versus host-bypass distinction, awaits the user's approval.
++STOP at version 2 review. N1a/N1b, seeded positions, independent timing instances
++and caffeinate/invalidity changes are documented; T11a/T11b and the rest of
++version 1 remain approved. No harness or experiments are authorized in this step.

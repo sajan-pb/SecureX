@@ -1,0 +1,58 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+__________ test_published_vector_loads_under_legacy_default_encoding ___________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10bc303e0>
+
+    def test_published_vector_loads_under_legacy_default_encoding(monkeypatch):
+        """Keep the external note valid when the OS default is not UTF-8."""
+        import runpy
+    
+        original_read = Path.read_text
+    
+        def legacy_read(path, *args, **kwargs):
+            if path.name == "c2sp.json" and not args and kwargs.get("encoding") is None:
+                kwargs["encoding"] = "cp1252"
+            return original_read(path, *args, **kwargs)
+    
+        monkeypatch.setattr(Path, "read_text", legacy_read)
+        namespace = runpy.run_path(str(Path(__file__)))
+>       namespace["test_published_c2sp_signed_note_example"]()
+
+tests/test_checkpoint.py:45: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_checkpoint.py:29: in test_published_c2sp_signed_note_example
+    assert verify_note(vector["note"], name, public) == "This is an example message.\n"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/securetrace/checkpoint/note.py:101: in verify_note
+    text, signature = _trusted_signature(note, name, public, 1)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/securetrace/checkpoint/note.py:92: in _trusted_signature
+    text, signatures = parse_note(note)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+note = 'This is an example message.\n\nâ€” example.com/foo Uw2QOkn8srV1yJGh2VYRlL1Tnagv1YEq6TfXppzi2ONncAlTgK7Ztg1ERYNZXsYjOBH3mFXmRKuwHjG1Yu72IneyaQM=\n'
+
+    def parse_note(note: str):
+        if not isinstance(note, str) or len(note.encode()) > 262144:
+            raise ValueError("Note too large or invalid")
+        valid_text(note)
+        body, separator, signatures = note.rpartition("\n\n")
+        if not separator:
+            raise ValueError("Missing note signature separator")
+        text = body + "\n"
+        lines = signatures[:-1].split("\n")
+        if not 1 <= len(lines) <= 64:
+            raise ValueError("Invalid signature count")
+        parsed, seen = [], set()
+        for line in lines:
+            parts = line.split(" ")
+            if len(parts) != 3 or parts[0] != "—":
+>               raise ValueError("Malformed signature line")
+E               ValueError: Malformed signature line
+
+src/securetrace/checkpoint/note.py:71: ValueError
+=========================== short test summary info ============================
+FAILED tests/test_checkpoint.py::test_published_vector_loads_under_legacy_default_encoding
+1 failed in 0.06s

@@ -1,0 +1,164 @@
+[
+  {
+    "label": "first_healthy_cosigned_checkpoint",
+    "note": "securetrace.example/log\n6\nYG6QSxVkB72YDxyHCECvspVfYQC86rUY46m7bccE7x8=\n\n\u2014 securetrace.example/log G3RIHnKeko0rJI67BHXAKMv9v4GcPzh7lK1taBverYZ1gjyyQR8DB7OgSVmYK5Ijaoou/T916YUNxIjFaP3x1SkN5w4=\n",
+    "proof": [],
+    "response": {
+      "cosignature": "\u2014 securetrace.example/witness 4cF6OgAAAABq+TNvI2gWuyK4hG+hcpmlINmpiHN5FcRYffO4MWYSZs4kdF8vFtNlmiBn63UHP38XTHHn2lAFBt3c2auMPgTXedYfDQ==\n",
+      "coverage": {
+        "live-source": {
+          "hash": "970f6d06c2be099a3a1a257c3214b27c2bf65c32a7d8bd5bdaa2b4c6218757ed",
+          "hb_counter": 4,
+          "seq": 1,
+          "src": "live-source"
+        },
+        "never-started": {
+          "hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hb_counter": 1,
+          "seq": 0,
+          "src": "never-started"
+        }
+      },
+      "coverage_checked": true,
+      "heartbeat_cutoff": 1794716527.075017,
+      "note": "securetrace.example/log\n6\nYG6QSxVkB72YDxyHCECvspVfYQC86rUY46m7bccE7x8=\n\n\u2014 securetrace.example/log G3RIHnKeko0rJI67BHXAKMv9v4GcPzh7lK1taBverYZ1gjyyQR8DB7OgSVmYK5Ijaoou/T916YUNxIjFaP3x1SkN5w4=\n\u2014 securetrace.example/witness 4cF6OgAAAABq+TNvI2gWuyK4hG+hcpmlINmpiHN5FcRYffO4MWYSZs4kdF8vFtNlmiBn63UHP38XTHHn2lAFBt3c2auMPgTXedYfDQ==\n"
+    },
+    "status": 200,
+    "submitted_at": 1794716527.379822
+  },
+  {
+    "label": "second_healthy_cosigned_checkpoint",
+    "note": "securetrace.example/log\n14\nChaIQ4C06yLCOwyeN9YlyG831qQr2Ilu0zhKwYh1dow=\n\n\u2014 securetrace.example/log G3RIHt16hAFdbp+bmGCIuq9C6i9xSxZI9U20WTP6c0KJHqEYseUf6cGXyv5qFyWv9b8CtfV5n3DxBxSqT82Uy5DXYg0=\n",
+    "proof": [
+      "dtP0GA5DntOHUgRcNNtGbk9BeG19jYrtLxkmDJnxi+I=",
+      "nmn0EsndVt5r96laYCWYh0eGtF4kBqkbRvZYGc/ln7E=",
+      "0Bk7e6ddCoTXAgWhpQH9UL/GC2BhMnBXScdzbRyXvxA=",
+      "RhPNPUPzjOIX3TpYkoEMtHGkD05F3zsJf07RzAGqBY0="
+    ],
+    "response": {
+      "cosignature": "\u2014 securetrace.example/witness 4cF6OgAAAABq+TN2Z6My2Q9GgPtVfA9R/3ja+HHEUWc83GC6ij2nFkjyMWfTY5iKY/9hE1LAJ9qT2tBsNORAcfe+g83gJdLu3JhiCA==\n",
+      "coverage": {
+        "live-source": {
+          "hash": "c2e03f4c4e6bf628c5ef2e34d19ad120748a52c01a9ee80a85eaba0283306d15",
+          "hb_counter": 7,
+          "seq": 2,
+          "src": "live-source"
+        },
+        "never-started": {
+          "hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hb_counter": 4,
+          "seq": 0,
+          "src": "never-started"
+        }
+      },
+      "coverage_checked": true,
+      "heartbeat_cutoff": 1794716534.463222,
+      "note": "securetrace.example/log\n14\nChaIQ4C06yLCOwyeN9YlyG831qQr2Ilu0zhKwYh1dow=\n\n\u2014 securetrace.example/log G3RIHt16hAFdbp+bmGCIuq9C6i9xSxZI9U20WTP6c0KJHqEYseUf6cGXyv5qFyWv9b8CtfV5n3DxBxSqT82Uy5DXYg0=\n\u2014 securetrace.example/witness 4cF6OgAAAABq+TN2Z6My2Q9GgPtVfA9R/3ja+HHEUWc83GC6ij2nFkjyMWfTY5iKY/9hE1LAJ9qT2tBsNORAcfe+g83gJdLu3JhiCA==\n"
+    },
+    "status": 200,
+    "submitted_at": 1794716534.765868
+  },
+  {
+    "label": "valid_absence_produces_unlogged_events",
+    "note": "securetrace.example/log\n17\nSZhrkbmePDSWOhc4h8LvDQrJpB61Sv4GHpJWsq0DTmc=\n\n\u2014 securetrace.example/log G3RIHma5r2DZfU4Urc6LD8h59m7MChbsCXfaPV3IZFfppB5L4FpyTxfI2AV78UJE1ArM6/IkkiLmHGG4aLwaqHzpZAs=\n",
+    "proof": [
+      "qXIw2BQ9aUecB/rsZ8SRKXsu8K6fJ8iz7ysDuIqI4UM=",
+      "MBYZ/JEF8udxJ+CH+CXW88giHMcA1xwB+OHXvbu1nBw=",
+      "eNPpq9HRIefmQPVlRgzu/2h0YRdoebpU/kMTdl+iMYY=",
+      "dNAs5jhwbE1VaeKfrLRPw5qYG3UQ1Au39jX9zTAJoxs=",
+      "reZHdS8wmU/j5A7O+TmkCLjKnYTVWskFin6edQSTqjM="
+    ],
+    "response": {
+      "detail": {
+        "code": "unlogged_events",
+        "record_seq": 5
+      }
+    },
+    "status": 422,
+    "submitted_at": 1794716537.155091
+  },
+  {
+    "label": "unreachable_log_produces_evidence_unavailable",
+    "note": "securetrace.example/log\n17\nSZhrkbmePDSWOhc4h8LvDQrJpB61Sv4GHpJWsq0DTmc=\n\n\u2014 securetrace.example/log G3RIHma5r2DZfU4Urc6LD8h59m7MChbsCXfaPV3IZFfppB5L4FpyTxfI2AV78UJE1ArM6/IkkiLmHGG4aLwaqHzpZAs=\n",
+    "proof": [
+      "qXIw2BQ9aUecB/rsZ8SRKXsu8K6fJ8iz7ysDuIqI4UM=",
+      "MBYZ/JEF8udxJ+CH+CXW88giHMcA1xwB+OHXvbu1nBw=",
+      "eNPpq9HRIefmQPVlRgzu/2h0YRdoebpU/kMTdl+iMYY=",
+      "dNAs5jhwbE1VaeKfrLRPw5qYG3UQ1Au39jX9zTAJoxs=",
+      "reZHdS8wmU/j5A7O+TmkCLjKnYTVWskFin6edQSTqjM="
+    ],
+    "response": {
+      "detail": {
+        "code": "evidence_unavailable",
+        "record_seq": 6
+      }
+    },
+    "status": 422,
+    "submitted_at": 1794716537.552542
+  },
+  {
+    "label": "restored_healthy_cosigned_checkpoint",
+    "note": "securetrace.example/log\n22\nfYA80OSYbj4E/xf1CiBVliMrbNtEleuyfVVWGPTioLE=\n\n\u2014 securetrace.example/log G3RIHpuJH8gDTKD7/bpHxPJr0Ad6jUkTsF8Mmn1fpggjhU8jc/HGD14Z2nnfqfbm/qhNJ12m7S9pKCG8xo45t8FMYw8=\n",
+    "proof": [
+      "qXIw2BQ9aUecB/rsZ8SRKXsu8K6fJ8iz7ysDuIqI4UM=",
+      "MBYZ/JEF8udxJ+CH+CXW88giHMcA1xwB+OHXvbu1nBw=",
+      "eNPpq9HRIefmQPVlRgzu/2h0YRdoebpU/kMTdl+iMYY=",
+      "dNAs5jhwbE1VaeKfrLRPw5qYG3UQ1Au39jX9zTAJoxs=",
+      "0G8Bo0wHicwe7F1Oo0KzotmzSTh11CfePvbkniUgWGU="
+    ],
+    "response": {
+      "cosignature": "\u2014 securetrace.example/witness 4cF6OgAAAABq+TN9+EKCv4fDelaNNxax/+rsAueoiB6CzFhbrmD+CwTK3WnnmAq657JzQInEvuiHLWgbkbeFcnJYqLCrWiqurRXAAg==\n",
+      "coverage": {
+        "live-source": {
+          "hash": "feb066549455cae4a1d508aca24b279d8138e27be9e0bb756d2566cf564b6832",
+          "hb_counter": 11,
+          "seq": 3,
+          "src": "live-source"
+        },
+        "never-started": {
+          "hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hb_counter": 7,
+          "seq": 0,
+          "src": "never-started"
+        }
+      },
+      "coverage_checked": true,
+      "heartbeat_cutoff": 1794716540.9174511,
+      "note": "securetrace.example/log\n22\nfYA80OSYbj4E/xf1CiBVliMrbNtEleuyfVVWGPTioLE=\n\n\u2014 securetrace.example/log G3RIHpuJH8gDTKD7/bpHxPJr0Ad6jUkTsF8Mmn1fpggjhU8jc/HGD14Z2nnfqfbm/qhNJ12m7S9pKCG8xo45t8FMYw8=\n\u2014 securetrace.example/witness 4cF6OgAAAABq+TN9+EKCv4fDelaNNxax/+rsAueoiB6CzFhbrmD+CwTK3WnnmAq657JzQInEvuiHLWgbkbeFcnJYqLCrWiqurRXAAg==\n"
+    },
+    "status": 200,
+    "submitted_at": 1794716541.2219808
+  },
+  {
+    "label": "authenticated_same_size_fork_produces_inconsistent_checkpoint",
+    "note": "securetrace.example/log\n22\nfIA80OSYbj4E/xf1CiBVliMrbNtEleuyfVVWGPTioLE=\n\n\u2014 securetrace.example/log G3RIHjt7SehBceQRF96ALh+tIjN0yJdsgPWZoOTQUjIbFfG2FSiKOezRS+ZKijaZMDmXLJYeJt+g9i0XACMIo0kuCAI=\n",
+    "proof": [],
+    "response": {
+      "detail": {
+        "code": "inconsistent_checkpoint",
+        "record_seq": 7
+      }
+    },
+    "status": 409,
+    "submitted_at": 1794716541.225685
+  },
+  {
+    "heartbeat": {
+      "hb_counter": 1,
+      "last_event_hash": "970f6d06c2be099a3a1a257c3214b27c2bf65c32a7d8bd5bdaa2b4c6218757ed",
+      "last_event_seq": 1,
+      "sent_time": "2026-11-15T04:22:00.650494Z",
+      "signature": "SfcRg4LfmD+YWxB1Yq50vTp5CI+Y9bxoO9J5iDaS/Rn0r5ZHzdTa9BZb83aK4GSVh1k2ahJhzT5cbDlncoRZCQ==",
+      "source_id": "live-source"
+    },
+    "label": "replayed_heartbeat_after_restart",
+    "response": {
+      "detail": {
+        "code": "replayed_heartbeat",
+        "stored_hash": "e0775414a99091f7a7e41ecf15a656d864ea5e7a35176a3b3e79a6db1213f688"
+      }
+    },
+    "status": 409,
+    "submitted_at": 1794716544.18714
+  }
+]

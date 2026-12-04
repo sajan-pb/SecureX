@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/sajan/securetrace/results/phase7/windows/20261203-native/audit.py", line 18, in <module>
+    from securetrace.privacy.manifest import verify_manifest
+ImportError: cannot import name 'verify_manifest' from 'securetrace.privacy.manifest' (/Users/sajan/securetrace/src/securetrace/privacy/manifest.py)

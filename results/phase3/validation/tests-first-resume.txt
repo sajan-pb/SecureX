@@ -1,0 +1,23 @@
+........................................................................ [ 69%]
+.............................FF                                          [100%]
+=================================== FAILURES ===================================
+_ test_resume_skips_valid_slots_and_replaces_only_invalid_slots_in_same_stratum _
+
+    def test_resume_skips_valid_slots_and_replaces_only_invalid_slots_in_same_stratum():
+>       from securetrace.experiments.matrix import next_attempt
+E       ImportError: cannot import name 'next_attempt' from 'securetrace.experiments.matrix' (/Users/sajan/securetrace/src/securetrace/experiments/matrix.py)
+
+tests/test_structural_harness.py:339: ImportError
+_____ test_resume_reconstructs_rows_from_sealed_outputs_and_rejects_edits ______
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-30/test_resume_reconstructs_rows_0')
+
+    def test_resume_reconstructs_rows_from_sealed_outputs_and_rejects_edits(tmp_path):
+>       from securetrace.experiments.matrix import score_attempt
+E       ImportError: cannot import name 'score_attempt' from 'securetrace.experiments.matrix' (/Users/sajan/securetrace/src/securetrace/experiments/matrix.py)
+
+tests/test_structural_harness.py:354: ImportError
+=========================== short test summary info ============================
+FAILED tests/test_structural_harness.py::test_resume_skips_valid_slots_and_replaces_only_invalid_slots_in_same_stratum
+FAILED tests/test_structural_harness.py::test_resume_reconstructs_rows_from_sealed_outputs_and_rejects_edits
+2 failed, 101 passed in 4.56s

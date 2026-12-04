@@ -1,0 +1,25 @@
+.............FF                                                          [100%]
+=================================== FAILURES ===================================
+____________ test_resume_amendment_pins_design_and_changed_sources _____________
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-37/test_resume_amendment_pins_des0')
+
+    def test_resume_amendment_pins_design_and_changed_sources(tmp_path):
+>       from securetrace.experiments.matrix import validate_resume_sources
+E       ImportError: cannot import name 'validate_resume_sources' from 'securetrace.experiments.matrix' (/Users/sajan/securetrace/src/securetrace/experiments/matrix.py)
+
+tests/test_structural_controls.py:82: ImportError
+_ test_control_runner_preflight_failure_does_not_run_control_and_preserves_attempt _
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-37/test_control_runner_preflight_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x108f34e20>
+
+    def test_control_runner_preflight_failure_does_not_run_control_and_preserves_attempt(tmp_path, monkeypatch):
+>       from securetrace.experiments import control_matrix
+E       ImportError: cannot import name 'control_matrix' from 'securetrace.experiments' (/Users/sajan/securetrace/src/securetrace/experiments/__init__.py)
+
+tests/test_structural_controls.py:107: ImportError
+=========================== short test summary info ============================
+FAILED tests/test_structural_controls.py::test_resume_amendment_pins_design_and_changed_sources
+FAILED tests/test_structural_controls.py::test_control_runner_preflight_failure_does_not_run_control_and_preserves_attempt
+2 failed, 13 passed in 2.29s

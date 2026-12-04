@@ -1,0 +1,31 @@
+{
+  "sources": [
+    {
+      "src": "windows-check",
+      "public_hash": "6acb326f929d5925ff672d1863cb669bb769845e07f3d811b05ffce151856371",
+      "registered_at": 1796319406.1892695,
+      "initial_deadline_s": 120.0,
+      "counter": 855,
+      "last_seq": 1,
+      "last_hash": "53ac5192d61f3107758782da1c3d0117e705322ae68a4bb01832759ac5b86776",
+      "rx_time": 1796320406.9159162,
+      "open_gap": 0,
+      "gap_start": null,
+      "pending_since": null
+    }
+  ],
+  "coverage": [
+    {
+      "src": "windows-check",
+      "seq": 1,
+      "hash": "53ac5192d61f3107758782da1c3d0117e705322ae68a4bb01832759ac5b86776",
+      "hb_counter": 854
+    }
+  ],
+  "checkpoint": {
+    "size": 856,
+    "accepted_at": 1796320407.173744,
+    "progress_at": 1796320407.173744
+  },
+  "record_count": 4
+}

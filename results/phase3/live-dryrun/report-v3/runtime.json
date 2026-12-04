@@ -1,0 +1,15 @@
+{
+  "estimate_method": "sum of each measured case mean runtime times 30; excludes future invalid replacements",
+  "full_30_estimate_s": 8481.548787920037,
+  "full_matrix_measured": false,
+  "measured_suite_runtime_s": 848.1586397910432,
+  "runtime_scope": "sum of prior completed attempt durations plus resumed invocation; excludes investigation pauses",
+  "valid_counts": {
+    "T10": 3,
+    "T8": 3,
+    "T9": 3,
+    "bursty": 3,
+    "jitter": 3,
+    "quiet": 3
+  }
+}

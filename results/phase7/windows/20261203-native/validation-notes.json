@@ -1,0 +1,10 @@
+{
+  "native_original_failure": "Locale-default decoding of the UTF-8 C2SP vector; preserved original output and corrected native rerun",
+  "regression": "New legacy-default-encoding test failed before explicit UTF-8 and passed afterward; current full Mac suite passed",
+  "audit_initial_failure": "Unused verify_manifest import did not exist; initial source/output retained; corrected to real verify_bundle and audit-v2 passed",
+  "observations_changed": false,
+  "seed": null,
+  "run_count": 1,
+  "git_workflow": "Prior direct user instruction defers Git housekeeping; no new commit or clean-tree claim",
+  "power": "Manual functionality/restart check; not a Phase 3 latency measurement or AC-only experiment"
+}

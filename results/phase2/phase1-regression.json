@@ -1,0 +1,57 @@
+{
+  "config": {
+    "heartbeat_interval_s": 2.0,
+    "heartbeat_schedule": "explicit healthy-check commands; not a timing experiment",
+    "log_data_dir": "log_server",
+    "log_name": "securetrace.example/log",
+    "log_port": 9200,
+    "missed_heartbeats": 3,
+    "scope": "consistency only; no source coverage",
+    "witness_data_dir": "witness",
+    "witness_name": "securetrace.example/witness",
+    "witness_port": 9300
+  },
+  "environment": {
+    "cryptography": "50.0.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.8"
+  },
+  "experiment": "phase1_healthy_separate_processes",
+  "measured": {
+    "direct_heartbeat_receipts": 3,
+    "elapsed_s": 1.9774322509765625,
+    "events": 6,
+    "heartbeats": 3,
+    "leaves": 9,
+    "verified_checkpoints": 2,
+    "verified_inclusion_proofs": 9
+  },
+  "not_measured": [
+    "source coverage",
+    "attack detection",
+    "detection latency",
+    "Windows execution"
+  ],
+  "processes": [
+    {
+      "batch": 0,
+      "log_pid": 25290,
+      "witness_pid": 25296
+    },
+    {
+      "batch": 1,
+      "log_pid": 25298,
+      "witness_pid": 25306
+    }
+  ],
+  "restart_checks": {
+    "log_prefix_retained": true,
+    "source_counters_continued": true,
+    "source_exit_code": -9,
+    "source_was_force_killed": true,
+    "witness_checkpoint_retained": true
+  },
+  "run_count": 1,
+  "seed": 20261115,
+  "verified": true
+}

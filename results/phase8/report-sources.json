@@ -1,0 +1,61 @@
+{
+  "format": "securetrace-report-sources-v1",
+  "new_experiments_run": false,
+  "source_structural_runs": 330,
+  "source_live_runs": 180,
+  "source_live_counts": {
+    "T10": 30,
+    "T8": 30,
+    "T9": 30,
+    "bursty": 30,
+    "jitter": 30,
+    "quiet": 30
+  },
+  "phase6r": "skipped; not measured",
+  "pending_human_fields": [
+    "Windows output",
+    "student and role names",
+    "approval/refusal decisions and minutes",
+    "triage acknowledgment",
+    "closure and risk acceptance"
+  ],
+  "files": {
+    "results/phase3/complete-v2/summary.json": "74f7ab53207d2875442dada00b0d539b6cf4330d561045c3a4d808a55ff88b71",
+    "results/phase3/complete-v2/attacks.csv": "d336a91e303a73cceb8545882a6fbb59abb6f76e640743bee2a16bc2d71a05a2",
+    "results/phase3/complete-v2/attacks.md": "b795619852fad573f069a79d095953b502505e0ab108e0ab3607f650f9bfe4b4",
+    "results/phase3/complete-v2/latencies.csv": "841fdd02b31b1c8d3ff448c53565de9fe8e3e5de40c0def55969a36b80589740",
+    "results/phase3/complete-v2/false_positives.csv": "8862a76d0b4d6253a22e6f3c12783c7a687e6ca63a29c0d9ead0330f1f268a1d",
+    "results/phase3/complete-v2/runtime.json": "7eb97b9c857128e2736e503381fa99ac1672ebe6d6ef77604ed828603cf95f1e",
+    "results/phase3/complete-v2/configs.json": "e502d3b84e8cfd6803fe2176cd1d839e6805a35338ddf4bb977c192d9d472bca",
+    "results/phase3/complete-v2/seeds.csv": "4f79b316a088489d3d709d4489af68f4cd64ae231550beff954b7f4b63f56fdf",
+    "results/phase3/complete-v2/heartbeat_replays.csv": "aaff2ff3c48476d69e3650d14ed2445d99d8fc04490f78608a733912222a2246",
+    "results/phase4/summary.json": "44835cd859ca21bd7c93c31585028510bff4874645cd01051e07a1c740d6bb4e",
+    "results/phase4/review-measurements.json": "4c716d8f55ffa9638d5f0ac3484d628714744cd5620c06829826b0d085c79fea",
+    "results/phase5/scoring/scoring.json": "2ce5d3a6381526d97fd4f0a0b2eade0f7171f055a5d76009a1b2c35b3ee488a9",
+    "results/phase5/scoring/scoring.md": "f9f87c74ba030139c75f71668be588fc3a64e8143d5c1054db82d1b2b9960a71",
+    "results/phase5/recovery/summary.json": "d5582cbe332d4a4bec232232c001570808ab7ba45da11153217dfc881a56a66e",
+    "results/phase5/recovery/drill.md": "56c20746e85b34cb9082e3d0648744718aa5238ed787beb8fe109876571ce5e0",
+    "results/phase5/recovery/reconciliation-v2.json": "6f8936ec8fc1e09a9c4849316ce789ddc5b5eb6b858edfb459e089ca5ef2520e",
+    "results/phase6/verification.json": "57899cb8e3bd8cf82fdcb1e4bae81eb614078628447470fe62a3794c9771e250",
+    "results/phase3/validation/stage-a-checks.json": "90c1e52ca6c6cfedc103abb3b9415942d677b6a8c08df193a2646f56db412c1e",
+    "results/phase3/controls/summary.json": "cdd7668b249ae1e174ce4afd79ae528d62cf96477f15700218cab6f389a75834",
+    "results/phase3/controls/controls.csv": "2a38cd6d76baaf7ab83419010f26b801691740d2a26c61c73ea4daf64a1bfc0a",
+    "REPORT_NOTES.md": "50bd77d13369125b441266b6b614d39c574596862f73341f7cb0df6430d0a896",
+    "docs/RISK_REGISTER.md": "a793c6c0fe90ef7ed2cb2b91a5311381faec8ef035392c9087b2d3da0087f2c1",
+    "SPEC.md": "8340def9e7e083bcb08b170494f4fa5cceae5a4d2f4cfc27825e2fa5b79ca752",
+    "docs/EXPERIMENT_DESIGN.md": "673826cfe92dc000c989077ae28d6b2a29684fbf38ef4b7aa50d1b7058defdb2",
+    "docs/C2SP_REFERENCE.md": "bd11f7aa2dcd44f36a711806e6695428f4ade0eb011a34cb7a871d5c4fb15bb7",
+    "results/phase1/c2sp.json": "f77a68a6613023f26e4d9d0d70064191fa0fa9ffaefa2cd53dfa65b6ffc6ad89",
+    "results/phase8/source-review.json": "bd81d4c29d9a734a156e59b9ebdb73f8425e943bdeeb6b5a5322b640469eba12",
+    "scripts/write_report.py": "5f0bc03ba003a45864d4c05161d044a186f9d373a35c64964b16ebf0d40f629b",
+    "DECISIONS.md": "441974fb57eeea025b65e7c040b8980a90ae506a029272a0b484029113412376",
+    "DEVIATIONS.md": "3b35e19f738d381fcf47ef159e810ecbd1ac8bb8f094930b13d616e2b8bb8b35",
+    "results/phase3/complete-v2/charts/latency-by-k.png": "0fa27449e4b77d134f81a15ebc67613a8e769196fea071361c08b1acd532f4ba",
+    "results/phase3/complete-v2/charts/false-alarm-by-k.png": "728e1976fa7f9e93187614c0654fd762036806215d647bf01222df020f60c608",
+    "results/phase3/complete-v2/charts/structural-counts.png": "802ebd47a8b910ec4d2543fce9b31d69f489da36e5c81b9ac5af391c1bb82db9"
+  },
+  "outputs": {
+    "REPORT_DRAFT.md": "4058dc2760eeb84a59169817d0467d396c83eca910011155300bf6e7e759c0a8",
+    "SLIDES_OUTLINE.md": "5108cdbb1539bac1db6183447a5b05dc9751c83ca9f86a8d174d31b89686255a"
+  }
+}

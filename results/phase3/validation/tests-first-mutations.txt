@@ -1,0 +1,61 @@
+....................................................................FF.. [ 78%]
+...................F                                                     [100%]
+=================================== FAILURES ===================================
+_______ test_t11a_actually_appends_replayed_event_to_all_three_baselines _______
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-22/test_t11a_actually_appends_rep0')
+
+    def test_t11a_actually_appends_replayed_event_to_all_three_baselines(tmp_path):
+        output = tmp_path/'output'
+        result = run_case('T11a', run_seed(1, 11, 0), tmp_path/'private', output)
+        ingress = json.loads((output/'raw/ingress.json').read_bytes())
+        for design in ('N1a', 'N1b'):
+            rows = [json.loads(line) for line in (output/f'raw/{design}/A.jsonl').read_bytes().splitlines()]
+>           assert rows[-1] == ingress['event']
+E           AssertionError: assert {'event': {'a...460000Z', ...} == {'event': {'a...170000Z', ...}
+E             
+E             Differing items:
+E             {'prev_event_hash': 'de6b87c263727b98f92ea93fa3a0a631860ee86b6c244fa58bebda1e5171c7d8'} != {'prev_event_hash': 'c02abf6247206e8a34ea872238a87cb31f2c169e93be913238674a0986b7a002'}
+E             {'event_hash': '581eb4fe2c60f5a6fea22827346646dd64aa8a750e4bd4fe356156846bbd6eb4'} != {'event_hash': '19e39bd403826e8a68e680f6aab8a4b33414e0059add174d5d353bc1b578e71a'}
+E             {'event_time': '2026-11-15T00:00:01.460000Z'} != {'event_time': '2026-11-15T00:00:00.170000Z'}
+E             {'source_id': 'control'} != {'source_id': 'target'}
+E             {'signature': 'eqDv3JLrmfJ2H1j2tYKkvyU3fOpeBMU5m6suaTh6SMtEjkcAnqIB7S...
+E             
+E             ...Full output truncated, use '-vv' to show
+
+tests/test_structural_harness.py:151: AssertionError
+_____ test_t7_compares_two_authenticated_same_size_views_with_one_witness ______
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-22/test_t7_compares_two_authentic0')
+
+    def test_t7_compares_two_authenticated_same_size_views_with_one_witness(tmp_path):
+        output = tmp_path/'output'
+        result = run_case('T7', run_seed(1, 7, 0), tmp_path/'private', output)
+        a = json.loads((output/'raw/H/A.json').read_bytes())
+        b = json.loads((output/'raw/H/B.json').read_bytes())
+>       assert b['consistency_proof'] == []  # witness already accepted A at this size
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: assert ['Urtnem1qNPI...kIq8tBpah9U='] == []
+E         
+E         Left contains 5 more items, first extra item: 'Urtnem1qNPI3HnAxJnWeOv8xkXOpl1TpyW6DkciIoMU='
+E         Use -v to get more diff
+
+tests/test_structural_harness.py:164: AssertionError
+_____________ test_failed_witness_calls_still_record_file_accesses _____________
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-22/test_failed_witness_calls_stil0')
+
+    def test_failed_witness_calls_still_record_file_accesses(tmp_path):
+        output = tmp_path/'output'
+        run_case('T1', run_seed(1,1,0), tmp_path/'private', output)
+        accesses = json.loads((output/'verifier-access.json').read_bytes())
+>       assert any(a.get('scope') == 'witness_refusal' for a in accesses)
+E       assert False
+E        +  where False = any(<generator object test_failed_witness_calls_still_record_file_accesses.<locals>.<genexpr> at 0x109105ee0>)
+
+tests/test_structural_harness.py:222: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_structural_harness.py::test_t11a_actually_appends_replayed_event_to_all_three_baselines
+FAILED tests/test_structural_harness.py::test_t7_compares_two_authenticated_same_size_views_with_one_witness
+FAILED tests/test_structural_harness.py::test_failed_witness_calls_still_record_file_accesses
+3 failed, 89 passed in 3.63s

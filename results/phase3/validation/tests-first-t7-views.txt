@@ -1,0 +1,27 @@
+.....................................................................F.. [ 72%]
+...........................                                              [100%]
+=================================== FAILURES ===================================
+_____ test_t7_compares_two_authenticated_same_size_views_with_one_witness ______
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-26/test_t7_compares_two_authentic0')
+
+    def test_t7_compares_two_authenticated_same_size_views_with_one_witness(tmp_path):
+        output = tmp_path/'output'
+        result = run_case('T7', run_seed(1, 7, 0), tmp_path/'private', output)
+        a = json.loads((output/'raw/H/A.json').read_bytes())
+        b = json.loads((output/'raw/H/B.json').read_bytes())
+        assert b['consistency_proof'] == []  # witness already accepted A at this size
+        assert result['outcomes']['H']['checks']['same_size_authenticated_fork']
+        assert result['outcomes']['H']['checks']['exact_witness_checkpoint_mismatch']
+        assert [d['outcome'] for d in result['outcomes']['N2']['views']] == ['ND','ND']
+>       assert [d['outcome'] for d in result['outcomes']['H']['views']] == ['ND','D']
+E       AssertionError: assert ['D'] == ['ND', 'D']
+E         
+E         At index 0 diff: 'D' != 'ND'
+E         Right contains one more item: 'D'
+E         Use -v to get more diff
+
+tests/test_structural_harness.py:167: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_structural_harness.py::test_t7_compares_two_authenticated_same_size_views_with_one_witness
+1 failed, 98 passed in 4.02s

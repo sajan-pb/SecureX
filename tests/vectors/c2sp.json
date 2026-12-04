@@ -1,0 +1,24 @@
+{
+  "signed_note": {
+    "source": "https://github.com/C2SP/C2SP/blob/main/signed-note.md#example",
+    "vkey": "example.com/foo+530d903a+AekyeRrm56hApGFkyQR4ZCbV54Id2LKaANYcrnKv3U2k",
+    "note": "This is an example message.\n\n— example.com/foo Uw2QOkn8srV1yJGh2VYRlL1Tnagv1YEq6TfXppzi2ONncAlTgK7Ztg1ERYNZXsYjOBH3mFXmRKuwHjG1Yu72IneyaQM=\n"
+  },
+  "cosignature_serialization": {
+    "source": "https://github.com/C2SP/C2SP/blob/main/tlog-cosignature.md#ed25519",
+    "text": "example.com/behind-the-sofa\n20852163\nCsUYapGGPo4dkMgIAUqom/Xajj7h2fB2MPA3j2jxq2I=\n",
+    "timestamp": 1679315147,
+    "message": "cosignature/v1\ntime 1679315147\nexample.com/behind-the-sofa\n20852163\nCsUYapGGPo4dkMgIAUqom/Xajj7h2fB2MPA3j2jxq2I=\n"
+  },
+  "cosignature_timestamp": {
+    "source": "https://github.com/transparency-dev/formats/blob/main/note/note_cosigv1_test.go",
+    "test": "TestCoSigV1Timestamp/works",
+    "signature_with_key_id": "ZGhGuQAAAABm/qTPeyKXD+R2rzyQsxPiP8mXum7qq/iF0u4vanlqJyocWODBt97w9uL+8qT7S5gxEHWWOworDcFiEBYJXORmnFBOBA==",
+    "timestamp": 1727964367
+  },
+  "limits": {
+    "offline_reference_found_before_download": false,
+    "go_reference_executed": false,
+    "full_external_cosignature_signature_vector": "not available: the cited timestamp vector provides no message/public key"
+  }
+}

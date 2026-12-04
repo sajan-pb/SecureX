@@ -1,0 +1,506 @@
+{
+  "cells": [
+    {
+      "benign_changed": 30,
+      "design": "N1a",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T1",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N1b",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T1",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N2",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T1",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "H",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T1",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 30,
+      "design": "N1a",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T11a",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N1b",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T11a",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N2",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T11a",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "H",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T11a",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 30,
+      "design": "N1a",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T11b",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N1b",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T11b",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N2",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T11b",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "H",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T11b",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 30,
+      "design": "N1a",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T12",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N1b",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T12",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N2",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T12",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "H",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T12",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 30,
+      "design": "N1a",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T13",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N1b",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T13",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N2",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T13",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "H",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T13",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 30,
+      "design": "N1a",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T2",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N1b",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T2",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N2",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T2",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "H",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T2",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 30,
+      "design": "N1a",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T3",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N1b",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T3",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N2",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T3",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "H",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T3",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 30,
+      "design": "N1a",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T4",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N1b",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T4",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N2",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T4",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "H",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T4",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 30,
+      "design": "N1a",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T5",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N1b",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T5",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N2",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T5",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "H",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T5",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 30,
+      "design": "N1a",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T6",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N1b",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T6",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N2",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T6",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "H",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T6",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 30,
+      "design": "N1a",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T7",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N1b",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T7",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "N2",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T7",
+      "pass_count": 30,
+      "valid_n": 30
+    },
+    {
+      "benign_changed": 0,
+      "design": "H",
+      "failed_check_runs": 0,
+      "observed_counts": {
+        "ND": 30
+      },
+      "paired_case": "T7",
+      "pass_count": 30,
+      "valid_n": 30
+    }
+  ],
+  "claim": "Exact paired structural controls; no live false-positive rate is inferred.",
+  "flags": [],
+  "invalid_attempts": [
+    {
+      "attempt": 0,
+      "execution_reached": false,
+      "paired_attack": "T1-r000-s20101000-a0",
+      "paired_case": "T1",
+      "reasons": [
+        "ac_power_missing"
+      ],
+      "repetition": 0,
+      "run_id": "T1-r000-s20101000-a0-control-a0",
+      "seed": 20101000,
+      "session": 0,
+      "valid": false
+    }
+  ]
+}

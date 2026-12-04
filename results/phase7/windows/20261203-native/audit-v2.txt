@@ -1,0 +1,71 @@
+{
+  "verified": true,
+  "run_count": 1,
+  "seed": null,
+  "scope": "manual native Windows functionality and restart check, not a repeated attack/latency experiment",
+  "python": "3.12.10",
+  "portable_tests": {
+    "passed": 85,
+    "seconds": 9.9,
+    "exit_code": 0
+  },
+  "original_failure_preserved": true,
+  "utf8_patch_verified": true,
+  "native_manifest": {
+    "verified": true,
+    "case_id": "case-outage",
+    "sha256": "bed94127591c17b6fe4c00eb6137fd4a9baca8722a20f48f5d372cedd3b98e2a",
+    "checkpoint_ref": "3798cc2a12a999c52071cab9d805709e7476c0ba6b99562f0ce1ec741aa5db8c",
+    "policy_version": "minimized-v1"
+  },
+  "witness_public_key_sha256": "45f2c8d5b513d9230c6f0fbc354d777db742964a5c139ea8895aca9aa41162d3",
+  "mac_ip": "192.168.1.36",
+  "windows_ip": "192.168.1.34",
+  "checkpoint_sizes": {
+    "windows_before": 729,
+    "windows_after": 851,
+    "mac_before": 749,
+    "mac_after": 856
+  },
+  "log_entries_reverified": 856,
+  "source_events_reverified": 1,
+  "registered_at_preserved": true,
+  "windows_heartbeat_counters": [
+    729,
+    851
+  ],
+  "verified_event_seq_before_after": [
+    1,
+    1
+  ],
+  "record_count_before_after": [
+    2,
+    4
+  ],
+  "record_reasons": [
+    "silent_source",
+    "source_resumed",
+    "silent_source",
+    "source_resumed"
+  ],
+  "resumptions": [
+    {
+      "resumed_counter": 696,
+      "skipped_count": 695,
+      "only_time_elapsed": false,
+      "detected_at": 1796320090.2116597
+    },
+    {
+      "resumed_counter": 841,
+      "skipped_count": 3,
+      "only_time_elapsed": false,
+      "detected_at": 1796320378.8414633
+    }
+  ],
+  "limitations": [
+    "true cross-machine clock offset/latency not measured",
+    "independent administration not demonstrated",
+    "setup connection interruption and planned restart produced retained gap/recovery records",
+    "portable subset passed; entire Mac suite was not run on Windows"
+  ]
+}

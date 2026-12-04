@@ -1,0 +1,285 @@
+{
+  "checkpoint": "securetrace.example/log\n22\nfYA80OSYbj4E/xf1CiBVliMrbNtEleuyfVVWGPTioLE=\n\n\u2014 securetrace.example/log G3RIHpuJH8gDTKD7/bpHxPJr0Ad6jUkTsF8Mmn1fpggjhU8jc/HGD14Z2nnfqfbm/qhNJ12m7S9pKCG8xo45t8FMYw8=\n\u2014 securetrace.example/witness 4cF6OgAAAABq+TN9+EKCv4fDelaNNxax/+rsAueoiB6CzFhbrmD+CwTK3WnnmAq657JzQInEvuiHLWgbkbeFcnJYqLCrWiqurRXAAg==\n",
+  "records": {
+    "head": {
+      "body": {
+        "authority": "securetrace.example/witness",
+        "kind": "record_chain_head",
+        "last_hash": "3f80a6284427f033f7b04eeb3667620168efbaf1126432a9ff27d35a93b7bee4",
+        "last_seq": 7,
+        "signed_at": 1794716544.1834922
+      },
+      "signature": "k3FVNE3R8JjVM5m7RAI12buK7pIWSG7seO926IOUx1KRAivMumGLpegq18CgWFK3mLlicymhWgDyME5zjhkcBQ=="
+    },
+    "records": [
+      {
+        "body": {
+          "authority": "securetrace.example/witness",
+          "classification": "definite reporting gap",
+          "deadline": 1794716526.5390432,
+          "detected_at": 1794716526.640725,
+          "gap_start": 1794716520.5390432,
+          "last_event_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "last_event_seq": 0,
+          "last_hb_counter": 0,
+          "last_receive_time": null,
+          "never_received": true,
+          "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "reason": "silent_source",
+          "rec_seq": 1,
+          "source_id": "never-started",
+          "threshold_s": 6.0,
+          "witness": "securetrace.example/witness"
+        },
+        "record_hash": "456104b705698b6c1ee1c6e3c40c49237f97d1a7f39384eaab0be71131db6799",
+        "signature": "FKCSl4QabDZSOYKpowpfo/4DeRdvndBtA8qzROGub4Z0/wZeTQT5WF0ISeV6KeE50yooWZIe8wYw4YVe/4cDCQ=="
+      },
+      {
+        "body": {
+          "authority": "securetrace.example/witness",
+          "before_first_checkpoint": true,
+          "classification": "definite reporting gap",
+          "detected_at": 1794716526.743114,
+          "gap_start": 1794716520.670072,
+          "last_checkpoint_progress_at": 1794716520.538549,
+          "last_checkpoint_size": 0,
+          "last_event_hash": null,
+          "last_event_seq": null,
+          "last_hb_counter": null,
+          "pending_sources": [
+            "live-source"
+          ],
+          "prev_hash": "456104b705698b6c1ee1c6e3c40c49237f97d1a7f39384eaab0be71131db6799",
+          "reason": "log_stalled",
+          "rec_seq": 2,
+          "source_id": null,
+          "threshold_s": 6.0,
+          "witness": "securetrace.example/witness"
+        },
+        "record_hash": "2e033f09d022b3c194c936e21d9babe9b9c0451ce81db80b55ea588a13897eb9",
+        "signature": "uFr58E/OUm+FIdSpms50bj2Y6a0Xm+ut3q8QKsXqcU4EtJYw6pCnO0zt1YdvBeMZnmMNvdHb6KOMuDoNjlaoAg=="
+      },
+      {
+        "body": {
+          "authority": "securetrace.example/witness",
+          "classification": "definite reporting gap",
+          "counters_skipped": false,
+          "detected_at": 1794716526.911386,
+          "gap_start": 1794716520.5390432,
+          "last_event_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "last_event_seq": 0,
+          "last_hb_counter": 0,
+          "missed_from": null,
+          "missed_to": null,
+          "only_time_elapsed": true,
+          "prev_hash": "2e033f09d022b3c194c936e21d9babe9b9c0451ce81db80b55ea588a13897eb9",
+          "reason": "source_resumed",
+          "rec_seq": 3,
+          "resumed_at": 1794716526.911233,
+          "resumed_counter": 1,
+          "silence_duration_s": 6.37218976020813,
+          "skipped_count": 0,
+          "source_id": "never-started",
+          "threshold_s": 6.0,
+          "witness": "securetrace.example/witness"
+        },
+        "record_hash": "7afae0136ed09265b795b4f12e1de6cba42e3f60b01dda9bf2d91179b2475f04",
+        "signature": "QQZEETXOWqeefSKW/9uFiedAy7huCYWBaAgU1i5dmQp7/n6ps0C4Q7zc/vYIylMgFXDwFRitFVCkZvgrh1hFBw=="
+      },
+      {
+        "body": {
+          "authority": "securetrace.example/witness",
+          "before_first_checkpoint": false,
+          "classification": "definite reporting gap",
+          "detected_at": 1794716534.758334,
+          "gap_start": 1794716528.676609,
+          "last_checkpoint_progress_at": 1794716527.378882,
+          "last_checkpoint_size": 6,
+          "last_event_hash": null,
+          "last_event_seq": null,
+          "last_hb_counter": null,
+          "pending_sources": [
+            "live-source"
+          ],
+          "prev_hash": "7afae0136ed09265b795b4f12e1de6cba42e3f60b01dda9bf2d91179b2475f04",
+          "reason": "log_stalled",
+          "rec_seq": 4,
+          "source_id": null,
+          "threshold_s": 6.0,
+          "witness": "securetrace.example/witness"
+        },
+        "record_hash": "a16b548c7dbef4fcc788198a04d25be63fb04ba092ab96e2d049649d1403bee2",
+        "signature": "2SNptIVZdeaPWRaWjeriH4g3SRLpIYFTtdm0EEEhrw96yH5LeXrugivU0n03ymWtQEMhmt7L5U3zYO3erUfFBA=="
+      },
+      {
+        "body": {
+          "authority": "securetrace.example/witness",
+          "checkpoint_note": "securetrace.example/log\n17\nSZhrkbmePDSWOhc4h8LvDQrJpB61Sv4GHpJWsq0DTmc=\n\n\u2014 securetrace.example/log G3RIHma5r2DZfU4Urc6LD8h59m7MChbsCXfaPV3IZFfppB5L4FpyTxfI2AV78UJE1ArM6/IkkiLmHGG4aLwaqHzpZAs=\n",
+          "checkpoint_size": 17,
+          "classification": "probable suppression",
+          "detected_at": 1794716537.154312,
+          "failure": "valid_absence_response",
+          "gap_start": null,
+          "heartbeat": {
+            "hb_counter": 9,
+            "last_event_hash": "feb066549455cae4a1d508aca24b279d8138e27be9e0bb756d2566cf564b6832",
+            "last_event_seq": 3,
+            "sent_time": "2026-11-15T04:22:16.686312Z",
+            "signature": "kU9PBQzoznYbal+I9eXpnq+j/tjg71ceg40edB3ygQVtKMak9QZ3Vstt1AqMMHlusZCzGqLqKjiyBHflLN9LBw==",
+            "source_id": "live-source"
+          },
+          "heartbeat_received_at": 1794716536.693449,
+          "last_event_hash": "feb066549455cae4a1d508aca24b279d8138e27be9e0bb756d2566cf564b6832",
+          "last_event_seq": 3,
+          "last_hb_counter": 9,
+          "prev_hash": "a16b548c7dbef4fcc788198a04d25be63fb04ba092ab96e2d049649d1403bee2",
+          "reason": "unlogged_events",
+          "rec_seq": 5,
+          "response": {
+            "event_seq": 3,
+            "found": false,
+            "index": null,
+            "size": 17,
+            "source_id": "live-source"
+          },
+          "sequence": 3,
+          "source_id": "live-source",
+          "threshold_s": 6.0,
+          "witness": "securetrace.example/witness"
+        },
+        "record_hash": "a8589e2e0a409bdf71b6f79648946db326d73118ffe320772ab20ec95852ffdd",
+        "signature": "xka7mEsGqN5xG75f0vUKES+eF9HxICUIN0ACHP8Z9Wsm5IRxDiYa51OAqwmd0ghAHkP1hhVtfS8KN1QHOpVEAw=="
+      },
+      {
+        "body": {
+          "authority": "securetrace.example/witness",
+          "checkpoint_note": "securetrace.example/log\n17\nSZhrkbmePDSWOhc4h8LvDQrJpB61Sv4GHpJWsq0DTmc=\n\n\u2014 securetrace.example/log G3RIHma5r2DZfU4Urc6LD8h59m7MChbsCXfaPV3IZFfppB5L4FpyTxfI2AV78UJE1ArM6/IkkiLmHGG4aLwaqHzpZAs=\n",
+          "checkpoint_size": 17,
+          "classification": "unknown cause",
+          "detected_at": 1794716537.551014,
+          "gap_start": null,
+          "heartbeat": {
+            "hb_counter": 9,
+            "last_event_hash": "feb066549455cae4a1d508aca24b279d8138e27be9e0bb756d2566cf564b6832",
+            "last_event_seq": 3,
+            "sent_time": "2026-11-15T04:22:16.686312Z",
+            "signature": "kU9PBQzoznYbal+I9eXpnq+j/tjg71ceg40edB3ygQVtKMak9QZ3Vstt1AqMMHlusZCzGqLqKjiyBHflLN9LBw==",
+            "source_id": "live-source"
+          },
+          "heartbeat_received_at": 1794716536.693449,
+          "last_event_hash": "feb066549455cae4a1d508aca24b279d8138e27be9e0bb756d2566cf564b6832",
+          "last_event_seq": 3,
+          "last_hb_counter": 9,
+          "prev_hash": "a8589e2e0a409bdf71b6f79648946db326d73118ffe320772ab20ec95852ffdd",
+          "reason": "evidence_unavailable",
+          "rec_seq": 6,
+          "sequence": 3,
+          "source_id": "live-source",
+          "threshold_s": 6.0,
+          "unavailable": {
+            "attempt_count": 3,
+            "attempts": [
+              {
+                "attempt": 1,
+                "error": "[Errno 61] Connection refused",
+                "error_type": "ConnectError"
+              },
+              {
+                "attempt": 2,
+                "error": "[Errno 61] Connection refused",
+                "error_type": "ConnectError"
+              },
+              {
+                "attempt": 3,
+                "error": "[Errno 61] Connection refused",
+                "error_type": "ConnectError"
+              }
+            ],
+            "parameters": {
+              "seq": 3,
+              "size": 17,
+              "src": "live-source"
+            },
+            "path": "/lookup"
+          },
+          "witness": "securetrace.example/witness"
+        },
+        "record_hash": "3810d6ecbec6b2d461e5cae22c001ac0aa2f881a5bcf6eda69a7bb8bf3128995",
+        "signature": "L0iuYbVpzc68toKYjd0kDOQOkcf752Ztcje1TLl8qdToTJ+1MHKn6QxLe7eokCLLJvoI1Ll+OOEDrdmwwR8OAw=="
+      },
+      {
+        "body": {
+          "authority": "securetrace.example/witness",
+          "checkpoint_note": "securetrace.example/log\n22\nfIA80OSYbj4E/xf1CiBVliMrbNtEleuyfVVWGPTioLE=\n\n\u2014 securetrace.example/log G3RIHjt7SehBceQRF96ALh+tIjN0yJdsgPWZoOTQUjIbFfG2FSiKOezRS+ZKijaZMDmXLJYeJt+g9i0XACMIo0kuCAI=\n",
+          "checkpoint_size": 22,
+          "classification": "unknown cause",
+          "consistency_proof": [],
+          "detected_at": 1794716541.224812,
+          "gap_start": null,
+          "last_event_hash": null,
+          "last_event_seq": null,
+          "last_hb_counter": null,
+          "prev_hash": "3810d6ecbec6b2d461e5cae22c001ac0aa2f881a5bcf6eda69a7bb8bf3128995",
+          "previous_note": "securetrace.example/log\n22\nfYA80OSYbj4E/xf1CiBVliMrbNtEleuyfVVWGPTioLE=\n\n\u2014 securetrace.example/log G3RIHpuJH8gDTKD7/bpHxPJr0Ad6jUkTsF8Mmn1fpggjhU8jc/HGD14Z2nnfqfbm/qhNJ12m7S9pKCG8xo45t8FMYw8=\n\u2014 securetrace.example/witness 4cF6OgAAAABq+TN9+EKCv4fDelaNNxax/+rsAueoiB6CzFhbrmD+CwTK3WnnmAq657JzQInEvuiHLWgbkbeFcnJYqLCrWiqurRXAAg==\n",
+          "reason": "inconsistent_checkpoint",
+          "rec_seq": 7,
+          "source_id": null,
+          "threshold_s": 6.0,
+          "witness": "securetrace.example/witness"
+        },
+        "record_hash": "3f80a6284427f033f7b04eeb3667620168efbaf1126432a9ff27d35a93b7bee4",
+        "signature": "u5LpLcRUjqpFdZHJVQnxu/rpCc6gTy454xsXKQad2i+yBNQZjiKtiSkLKp55DoEBqUjWFKlCRPE8ZipB45ojBQ=="
+      }
+    ]
+  },
+  "state": {
+    "checkpoint": {
+      "accepted_at": 1794716541.220909,
+      "progress_at": 1794716541.220909,
+      "size": 22
+    },
+    "coverage": [
+      {
+        "hash": "feb066549455cae4a1d508aca24b279d8138e27be9e0bb756d2566cf564b6832",
+        "hb_counter": 11,
+        "seq": 3,
+        "src": "live-source"
+      },
+      {
+        "hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hb_counter": 7,
+        "seq": 0,
+        "src": "never-started"
+      }
+    ],
+    "record_count": 7,
+    "sources": [
+      {
+        "counter": 11,
+        "gap_start": null,
+        "initial_deadline_s": 6.0,
+        "last_hash": "feb066549455cae4a1d508aca24b279d8138e27be9e0bb756d2566cf564b6832",
+        "last_seq": 3,
+        "open_gap": 0,
+        "pending_since": null,
+        "public_hash": "5575e743921de6daca8ba879aa9916869233caf09616c8376de1e228fba61a1b",
+        "registered_at": 1794716520.538809,
+        "rx_time": 1794716540.702464,
+        "src": "live-source"
+      },
+      {
+        "counter": 8,
+        "gap_start": null,
+        "initial_deadline_s": 6.0,
+        "last_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "last_seq": 0,
+        "open_gap": 0,
+        "pending_since": null,
+        "public_hash": "ebe9864d34f2ba8e4bf0e545b38da5ded289322c6fd608ebf99852c2f55e44a9",
+        "registered_at": 1794716520.5390432,
+        "rx_time": 1794716540.931884,
+        "src": "never-started"
+      }
+    ]
+  }
+}

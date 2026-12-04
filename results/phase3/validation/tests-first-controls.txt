@@ -1,0 +1,173 @@
+FFFFFFFFFFFFF                                                            [100%]
+=================================== FAILURES ===================================
+_ test_control_reuses_exact_references_and_four_genuine_events_without_attack[T1] _
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-35/test_control_reuses_exact_refe0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a6e5480>
+case = 'T1'
+
+    @pytest.mark.parametrize('case', STRUCTURAL_CASES)
+    def test_control_reuses_exact_references_and_four_genuine_events_without_attack(tmp_path, monkeypatch, case):
+>       from securetrace.experiments.controls import run_control
+E       ModuleNotFoundError: No module named 'securetrace.experiments.controls'
+
+tests/test_structural_controls.py:14: ModuleNotFoundError
+_ test_control_reuses_exact_references_and_four_genuine_events_without_attack[T2] _
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-35/test_control_reuses_exact_refe1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a6e55b0>
+case = 'T2'
+
+    @pytest.mark.parametrize('case', STRUCTURAL_CASES)
+    def test_control_reuses_exact_references_and_four_genuine_events_without_attack(tmp_path, monkeypatch, case):
+>       from securetrace.experiments.controls import run_control
+E       ModuleNotFoundError: No module named 'securetrace.experiments.controls'
+
+tests/test_structural_controls.py:14: ModuleNotFoundError
+_ test_control_reuses_exact_references_and_four_genuine_events_without_attack[T3] _
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-35/test_control_reuses_exact_refe2')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a7520f0>
+case = 'T3'
+
+    @pytest.mark.parametrize('case', STRUCTURAL_CASES)
+    def test_control_reuses_exact_references_and_four_genuine_events_without_attack(tmp_path, monkeypatch, case):
+>       from securetrace.experiments.controls import run_control
+E       ModuleNotFoundError: No module named 'securetrace.experiments.controls'
+
+tests/test_structural_controls.py:14: ModuleNotFoundError
+_ test_control_reuses_exact_references_and_four_genuine_events_without_attack[T4] _
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-35/test_control_reuses_exact_refe3')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a697ce0>
+case = 'T4'
+
+    @pytest.mark.parametrize('case', STRUCTURAL_CASES)
+    def test_control_reuses_exact_references_and_four_genuine_events_without_attack(tmp_path, monkeypatch, case):
+>       from securetrace.experiments.controls import run_control
+E       ModuleNotFoundError: No module named 'securetrace.experiments.controls'
+
+tests/test_structural_controls.py:14: ModuleNotFoundError
+_ test_control_reuses_exact_references_and_four_genuine_events_without_attack[T5] _
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-35/test_control_reuses_exact_refe4')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a7d4270>
+case = 'T5'
+
+    @pytest.mark.parametrize('case', STRUCTURAL_CASES)
+    def test_control_reuses_exact_references_and_four_genuine_events_without_attack(tmp_path, monkeypatch, case):
+>       from securetrace.experiments.controls import run_control
+E       ModuleNotFoundError: No module named 'securetrace.experiments.controls'
+
+tests/test_structural_controls.py:14: ModuleNotFoundError
+_ test_control_reuses_exact_references_and_four_genuine_events_without_attack[T6] _
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-35/test_control_reuses_exact_refe5')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a7b5850>
+case = 'T6'
+
+    @pytest.mark.parametrize('case', STRUCTURAL_CASES)
+    def test_control_reuses_exact_references_and_four_genuine_events_without_attack(tmp_path, monkeypatch, case):
+>       from securetrace.experiments.controls import run_control
+E       ModuleNotFoundError: No module named 'securetrace.experiments.controls'
+
+tests/test_structural_controls.py:14: ModuleNotFoundError
+_ test_control_reuses_exact_references_and_four_genuine_events_without_attack[T7] _
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-35/test_control_reuses_exact_refe6')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a7b6150>
+case = 'T7'
+
+    @pytest.mark.parametrize('case', STRUCTURAL_CASES)
+    def test_control_reuses_exact_references_and_four_genuine_events_without_attack(tmp_path, monkeypatch, case):
+>       from securetrace.experiments.controls import run_control
+E       ModuleNotFoundError: No module named 'securetrace.experiments.controls'
+
+tests/test_structural_controls.py:14: ModuleNotFoundError
+_ test_control_reuses_exact_references_and_four_genuine_events_without_attack[T11a] _
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-35/test_control_reuses_exact_refe7')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a707a70>
+case = 'T11a'
+
+    @pytest.mark.parametrize('case', STRUCTURAL_CASES)
+    def test_control_reuses_exact_references_and_four_genuine_events_without_attack(tmp_path, monkeypatch, case):
+>       from securetrace.experiments.controls import run_control
+E       ModuleNotFoundError: No module named 'securetrace.experiments.controls'
+
+tests/test_structural_controls.py:14: ModuleNotFoundError
+_ test_control_reuses_exact_references_and_four_genuine_events_without_attack[T11b] _
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-35/test_control_reuses_exact_refe8')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a7075c0>
+case = 'T11b'
+
+    @pytest.mark.parametrize('case', STRUCTURAL_CASES)
+    def test_control_reuses_exact_references_and_four_genuine_events_without_attack(tmp_path, monkeypatch, case):
+>       from securetrace.experiments.controls import run_control
+E       ModuleNotFoundError: No module named 'securetrace.experiments.controls'
+
+tests/test_structural_controls.py:14: ModuleNotFoundError
+_ test_control_reuses_exact_references_and_four_genuine_events_without_attack[T12] _
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-35/test_control_reuses_exact_refe9')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a78a0b0>
+case = 'T12'
+
+    @pytest.mark.parametrize('case', STRUCTURAL_CASES)
+    def test_control_reuses_exact_references_and_four_genuine_events_without_attack(tmp_path, monkeypatch, case):
+>       from securetrace.experiments.controls import run_control
+E       ModuleNotFoundError: No module named 'securetrace.experiments.controls'
+
+tests/test_structural_controls.py:14: ModuleNotFoundError
+_ test_control_reuses_exact_references_and_four_genuine_events_without_attack[T13] _
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-35/test_control_reuses_exact_refe10')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a78acf0>
+case = 'T13'
+
+    @pytest.mark.parametrize('case', STRUCTURAL_CASES)
+    def test_control_reuses_exact_references_and_four_genuine_events_without_attack(tmp_path, monkeypatch, case):
+>       from securetrace.experiments.controls import run_control
+E       ModuleNotFoundError: No module named 'securetrace.experiments.controls'
+
+tests/test_structural_controls.py:14: ModuleNotFoundError
+_________ test_control_summary_flags_every_detection_and_failed_check __________
+
+    def test_control_summary_flags_every_detection_and_failed_check():
+>       from securetrace.experiments.controls import summarize_controls
+E       ModuleNotFoundError: No module named 'securetrace.experiments.controls'
+
+tests/test_structural_controls.py:54: ModuleNotFoundError
+__ test_csv_rows_include_exact_sealed_check_details_without_baseline_witness ___
+
+tmp_path = PosixPath('/private/var/folders/lf/lqgp6w3j1sjb6b5fjc4bvhs80000gn/T/pytest-of-sajan/pytest-35/test_csv_rows_include_exact_se0')
+
+    def test_csv_rows_include_exact_sealed_check_details_without_baseline_witness(tmp_path):
+        from securetrace.experiments.matrix import score_attempt
+        seed = run_seed(1,1,0)
+        run_case('T1',seed,tmp_path/'private',tmp_path/'results/runs/test')
+        status = dict(execution_reached=True,run_id='test',case='T1',seed=seed,
+                      nominal_seed=seed,repetition=0,valid=True,reasons=[])
+        rows = score_attempt(tmp_path/'results',status)
+        for row in rows:
+>           check = json.loads(row['check_details'])
+                               ^^^^^^^^^^^^^^^^^^^^
+E           KeyError: 'check_details'
+
+tests/test_structural_controls.py:72: KeyError
+=========================== short test summary info ============================
+FAILED tests/test_structural_controls.py::test_control_reuses_exact_references_and_four_genuine_events_without_attack[T1]
+FAILED tests/test_structural_controls.py::test_control_reuses_exact_references_and_four_genuine_events_without_attack[T2]
+FAILED tests/test_structural_controls.py::test_control_reuses_exact_references_and_four_genuine_events_without_attack[T3]
+FAILED tests/test_structural_controls.py::test_control_reuses_exact_references_and_four_genuine_events_without_attack[T4]
+FAILED tests/test_structural_controls.py::test_control_reuses_exact_references_and_four_genuine_events_without_attack[T5]
+FAILED tests/test_structural_controls.py::test_control_reuses_exact_references_and_four_genuine_events_without_attack[T6]
+FAILED tests/test_structural_controls.py::test_control_reuses_exact_references_and_four_genuine_events_without_attack[T7]
+FAILED tests/test_structural_controls.py::test_control_reuses_exact_references_and_four_genuine_events_without_attack[T11a]
+FAILED tests/test_structural_controls.py::test_control_reuses_exact_references_and_four_genuine_events_without_attack[T11b]
+FAILED tests/test_structural_controls.py::test_control_reuses_exact_references_and_four_genuine_events_without_attack[T12]
+FAILED tests/test_structural_controls.py::test_control_reuses_exact_references_and_four_genuine_events_without_attack[T13]
+FAILED tests/test_structural_controls.py::test_control_summary_flags_every_detection_and_failed_check
+FAILED tests/test_structural_controls.py::test_csv_rows_include_exact_sealed_check_details_without_baseline_witness
+13 failed in 0.45s

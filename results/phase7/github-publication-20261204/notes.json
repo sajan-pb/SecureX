@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-04",
+  "initial_selection_test": "394 passed, one failed because the temporary source-only copy had no .git/HEAD; the experiment provenance test requires a committed Git checkout",
+  "correction": "Validate a local clone of the fresh initial commit; no test or production logic weakened",
+  "measurements_changed": false,
+  "history": "Prior history removed at owner request; no history backup created",
+  "dataset": "Private runtime and bulky raw run trees excluded; required fixtures and selected measured evidence included"
+}

@@ -1,0 +1,30 @@
+{
+  "attack_design_observations": 1320,
+  "attack_mismatches": 0,
+  "baseline_rows_without_witness_observation": 662,
+  "control_design_observations": 1320,
+  "control_flags": 0,
+  "exact_control_references_and_four_events_checked": true,
+  "invalid_attack_reasons": {
+    "ac_power_missing": 3
+  },
+  "invalid_control_reasons": {
+    "ac_power_missing": 1
+  },
+  "n1a_control_changed": 330,
+  "power_policy_attempt_counts": {
+    "attacks": {
+      "battery_override": 156,
+      "original_ac_rule": 177
+    },
+    "controls": {
+      "battery_override": 330,
+      "original_ac_rule": 1
+    }
+  },
+  "sample_evidence_interpretation": "T1/T3/T5 H detects failed consistency before source coverage; T7 H authenticates a same-size fork. No unreached source-signature failure is claimed.",
+  "sample_rows": "sample-evidence.csv; exact complete rows from attacks.csv",
+  "stage_b": "not implemented or run; requires next",
+  "valid_paired_attacks": 330,
+  "valid_paired_controls": 330
+}

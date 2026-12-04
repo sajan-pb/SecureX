@@ -1,0 +1,258 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261124094954
+Username: SAJANS\sajan
+RunAs User: SAJANS\sajan
+Configuration Name: 
+Machine: SAJANS (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 18056
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\sajan\SecureTrace-Windows-01\results\phase7\windows\session.txt
+PS C:\Users\sajan\SecureTrace-Windows-01> .\.venv\Scripts\python.exe --version 2>&1 |
+    Tee-Object "$Evidence\python.txt"
+Python 3.12.10
+PS C:\Users\sajan\SecureTrace-Windows-01> .\.venv\Scripts\python.exe -m pip install -r requirements.txt 2>&1 |
+    Tee-Object "$Evidence\pip-install.txt"
+Obtaining file:///C:/Users/sajan/SecureTrace-Windows-01 (from -r requirements.txt (line 12))
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Collecting fastapi==0.163.0 (from -r requirements.txt (line 3))
+  Downloading fastapi-0.163.0-py3-none-any.whl.metadata (27 kB)
+Collecting uvicorn==0.54.0 (from uvicorn[standard]==0.54.0->-r requirements.txt (line 4))
+  Downloading uvicorn-0.54.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting httpx==0.28.1 (from -r requirements.txt (line 5))
+  Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting cryptography==50.0.2 (from -r requirements.txt (line 6))
+  Downloading cryptography-50.0.2-cp311-abi3-win_amd64.whl.metadata (4.4 kB)
+Collecting numpy==2.4.6 (from -r requirements.txt (line 7))
+  Downloading numpy-2.4.6-cp312-cp312-win_amd64.whl.metadata (6.6 kB)
+Collecting matplotlib==3.11.2 (from -r requirements.txt (line 8))
+  Downloading matplotlib-3.11.2-cp312-cp312-win_amd64.whl.metadata (80 kB)
+Collecting jinja2==3.1.6 (from -r requirements.txt (line 9))
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting pytest==9.2.0 (from -r requirements.txt (line 10))
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting pymerkle==7.0.0 (from -r requirements.txt (line 11))
+  Downloading pymerkle-7.0.0-py3-none-any.whl.metadata (11 kB)
+Collecting starlette>=0.46.0 (from fastapi==0.163.0->-r requirements.txt (line 3))
+  Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting anyio>=4.1.0 (from fastapi==0.163.0->-r requirements.txt (line 3))
+  Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting pydantic>=2.9.0 (from fastapi==0.163.0->-r requirements.txt (line 3))
+  Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+Collecting typing-extensions>=4.8.0 (from fastapi==0.163.0->-r requirements.txt (line 3))
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting typing-inspection>=0.4.2 (from fastapi==0.163.0->-r requirements.txt (line 3))
+  Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+Collecting annotated-doc>=0.0.2 (from fastapi==0.163.0->-r requirements.txt (line 3))
+  Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+Collecting opentelemetry-api>=1.44.0 (from fastapi==0.163.0->-r requirements.txt (line 3))
+  Downloading opentelemetry_api-1.45.2-py3-none-any.whl.metadata (1.4 kB)
+Collecting click>=7.0 (from uvicorn==0.54.0->uvicorn[standard]==0.54.0->-r requirements.txt (line 4))
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting h11>=0.8 (from uvicorn==0.54.0->uvicorn[standard]==0.54.0->-r requirements.txt (line 4))
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting certifi (from httpx==0.28.1->-r requirements.txt (line 5))
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting httpcore==1.* (from httpx==0.28.1->-r requirements.txt (line 5))
+  Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting idna (from httpx==0.28.1->-r requirements.txt (line 5))
+  Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Collecting cffi>=2.0.0 (from cryptography==50.0.2->-r requirements.txt (line 6))
+  Downloading cffi-2.1.1-cp312-cp312-win_amd64.whl.metadata (2.6 kB)
+Collecting contourpy>=1.0.1 (from matplotlib==3.11.2->-r requirements.txt (line 8))
+  Downloading contourpy-1.4.0-cp312-cp312-win_amd64.whl.metadata (3.8 kB)
+Collecting cycler>=0.10 (from matplotlib==3.11.2->-r requirements.txt (line 8))
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.28.2 (from matplotlib==3.11.2->-r requirements.txt (line 8))
+  Downloading fonttools-4.68.0-cp312-cp312-win_amd64.whl.metadata (142 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib==3.11.2->-r requirements.txt (line 8))
+  Downloading kiwisolver-1.5.1-cp312-cp312-win_amd64.whl.metadata (5.2 kB)
+Collecting packaging>=20.0 (from matplotlib==3.11.2->-r requirements.txt (line 8))
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pillow>=9 (from matplotlib==3.11.2->-r requirements.txt (line 8))
+  Downloading pillow-13.0.0-cp312-cp312-win_amd64.whl.metadata (9.3 kB)
+Collecting pyparsing>=3 (from matplotlib==3.11.2->-r requirements.txt (line 8))
+  Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Collecting python-dateutil>=2.7 (from matplotlib==3.11.2->-r requirements.txt (line 8))
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting MarkupSafe>=2.0 (from jinja2==3.1.6->-r requirements.txt (line 9))
+  Downloading markupsafe-3.0.4-cp312-cp312-win_amd64.whl.metadata (2.8 kB)
+Collecting colorama>=0.4 (from pytest==9.2.0->-r requirements.txt (line 10))
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting iniconfig>=2 (from pytest==9.2.0->-r requirements.txt (line 10))
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting pluggy<2,>=1.6 (from pytest==9.2.0->-r requirements.txt (line 10))
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest==9.2.0->-r requirements.txt (line 10))
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting cachetools==7.2.1 (from pymerkle==7.0.0->-r requirements.txt (line 11))
+  Downloading cachetools-7.2.1-py3-none-any.whl.metadata (5.5 kB)
+Collecting httptools>=0.8.0 (from uvicorn[standard]==0.54.0->-r requirements.txt (line 4))
+  Downloading httptools-0.9.0-cp312-cp312-win_amd64.whl.metadata (3.7 kB)
+Collecting python-dotenv>=0.13 (from uvicorn[standard]==0.54.0->-r requirements.txt (line 4))
+  Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+Collecting pyyaml>=5.1 (from uvicorn[standard]==0.54.0->-r requirements.txt (line 4))
+  Downloading pyyaml-6.0.4-cp312-cp312-win_amd64.whl.metadata (2.4 kB)
+Collecting watchfiles>=0.20 (from uvicorn[standard]==0.54.0->-r requirements.txt (line 4))
+  Downloading watchfiles-1.3.0-cp310-abi3-win_amd64.whl.metadata (5.0 kB)
+Collecting websockets>=13.0 (from uvicorn[standard]==0.54.0->-r requirements.txt (line 4))
+  Downloading websockets-17.4-cp312-cp312-win_amd64.whl.metadata (6.5 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography==50.0.2->-r requirements.txt (line 6))
+  Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Collecting annotated-types>=0.6.0 (from pydantic>=2.9.0->fastapi==0.163.0->-r requirements.txt (line 3))
+  Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.50.5 (from pydantic>=2.9.0->fastapi==0.163.0->-r requirements.txt (line 3))
+  Downloading pydantic_core-2.50.5-cp312-cp312-win_amd64.whl.metadata (6.7 kB)
+Collecting tzdata (from python-dateutil>=2.7->matplotlib==3.11.2->-r requirements.txt (line 8))
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading fastapi-0.163.0-py3-none-any.whl (154 kB)
+Downloading uvicorn-0.54.0-py3-none-any.whl (87 kB)
+Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+Downloading cryptography-50.0.2-cp311-abi3-win_amd64.whl (3.8 MB)
+   ---------------------------------------- 3.8/3.8 MB 250.5 kB/s eta 0:00:00
+Downloading numpy-2.4.6-cp312-cp312-win_amd64.whl (12.3 MB)
+   ---------------------------------------- 12.3/12.3 MB 240.3 kB/s eta 0:00:00
+Downloading matplotlib-3.11.2-cp312-cp312-win_amd64.whl (9.3 MB)
+   ---------------------------------------- 9.3/9.3 MB 209.2 kB/s eta 0:00:00
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading pymerkle-7.0.0-py3-none-any.whl (33 kB)
+Downloading cachetools-7.2.1-py3-none-any.whl (17 kB)
+Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+Downloading cffi-2.1.1-cp312-cp312-win_amd64.whl (185 kB)
+Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading contourpy-1.4.0-cp312-cp312-win_amd64.whl (234 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.68.0-cp312-cp312-win_amd64.whl (2.5 MB)
+   ---------------------------------------- 2.5/2.5 MB 263.3 kB/s eta 0:00:00
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading httptools-0.9.0-cp312-cp312-win_amd64.whl (92 kB)
+Downloading idna-3.20-py3-none-any.whl (69 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading kiwisolver-1.5.1-cp312-cp312-win_amd64.whl (70 kB)
+Downloading markupsafe-3.0.4-cp312-cp312-win_amd64.whl (14 kB)
+Downloading opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pillow-13.0.0-cp312-cp312-win_amd64.whl (7.3 MB)
+   ---------------------------------------- 7.3/7.3 MB 223.3 kB/s eta 0:00:00
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+Downloading pydantic_core-2.50.5-cp312-cp312-win_amd64.whl (2.3 MB)
+   ---------------------------------------- 2.3/2.3 MB 290.0 kB/s eta 0:00:00
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ---------------------------------------- 1.3/1.3 MB 187.7 kB/s eta 0:00:00
+Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+Downloading pyyaml-6.0.4-cp312-cp312-win_amd64.whl (154 kB)
+Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Downloading watchfiles-1.3.0-cp310-abi3-win_amd64.whl (290 kB)
+Downloading websockets-17.4-cp312-cp312-win_amd64.whl (219 kB)
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Building wheels for collected packages: securetrace
+  Building editable for securetrace (pyproject.toml): started
+  Building editable for securetrace (pyproject.toml): finished with status 'done'
+  Created wheel for securetrace: filename=securetrace-0.0.0-0.editable-py3-none-any.whl size=1298 sha256=393cd01805dbbcde39ed366c7b0555bd454cb4139055efaf1db44a126cdf729a
+  Stored in directory: C:\Users\sajan\AppData\Local\Temp\pip-ephem-wheel-cache-yhk6aylv\wheels\d0\3b\1e\d81c45c3e49af22491abb72c4b3bea482ef51ddd86aca894e4
+Successfully built securetrace
+Installing collected packages: websockets, tzdata, typing-extensions, securetrace, pyyaml, python-dotenv, pyparsing, pygments, pycparser, pluggy, pillow, packaging, numpy, MarkupSafe, kiwisolver, iniconfig, idna, httptools, h11, fonttools, cycler, colorama, click, certifi, cachetools, annotated-types, annotated-doc, uvicorn, typing-inspection, python-dateutil, pytest, pymerkle, pydantic-core, opentelemetry-api, jinja2, httpcore, contourpy, cffi, anyio, watchfiles, starlette, pydantic, matplotlib, httpx, cryptography, fastapi
+Successfully installed MarkupSafe-3.0.4 annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 cachetools-7.2.1 certifi-2026.11.20 cffi-2.1.1 click-8.5.1 colorama-0.4.6 contourpy-1.4.0 cryptography-50.0.2 cycler-0.12.1 fastapi-0.163.0 fonttools-4.68.0 h11-0.16.0 httpcore-1.0.9 httptools-0.9.0 httpx-0.28.1 idna-3.20 iniconfig-2.3.1 jinja2-3.1.6 kiwisolver-1.5.1 matplotlib-3.11.2 numpy-2.4.6 opentelemetry-api-1.45.2 packaging-26.4 pillow-13.0.0 pluggy-1.7.0 pycparser-3.12 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 pymerkle-7.0.0 pyparsing-3.3.3 pytest-9.2.0 python-dateutil-4.0.0 python-dotenv-1.2.4 pyyaml-6.0.4 securetrace-0.0.0 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 uvicorn-0.54.0 watchfiles-1.3.0 websockets-17.4
+.\.venv\Scripts\python.exe :
+At line:1 char:1
++ .\.venv\Scripts\python.exe -m pip install -r requirements.txt 2>&1 |
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: C:\Users\sajan\SecureTrace-Windows-01\.venv\Scripts\python.exe -m pip install --upgrade pip
+PS C:\Users\sajan\SecureTrace-Windows-01> $InstallExit = $LASTEXITCODE
+PS C:\Users\sajan\SecureTrace-Windows-01> $InstallExit | Set-Content "$Evidence\pip-exit-code.txt"
+PS C:\Users\sajan\SecureTrace-Windows-01> if ($InstallExit -ne 0) {
+    throw "Installation failed. Stop here and share the error."
+}
+PS C:\Users\sajan\SecureTrace-Windows-01> Get-Content "$Evidence\pip-exit-code.txt"
+0
+PS C:\Users\sajan\SecureTrace-Windows-01> .\.venv\Scripts\python.exe -m pip freeze |
+    Set-Content "$Evidence\pip-freeze.txt"
+PS C:\Users\sajan\SecureTrace-Windows-01> .\.venv\Scripts\python.exe -m pytest tests\test_merkle.py tests\test_checkpoint.py tests\test_witness.py tests\test_phase2_integration.py -q 2>&1 |
+    Tee-Object "$Evidence\pytest-witness.txt"
+.................F...................................................... [ 84%]
+.............                                                            [100%]
+================================== FAILURES ===================================
+___________________ test_published_c2sp_signed_note_example ___________________
+
+    def test_published_c2sp_signed_note_example():
+        vector = VECTORS["signed_note"]
+        name, public, signature_type = parse_vkey(vector["vkey"])
+        assert signature_type == 1
+>       assert verify_note(vector["note"], name, public) == "This is an example message.\n"
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_checkpoint.py:29:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\securetrace\checkpoint\note.py:101: in verify_note
+    text, signature = _trusted_signature(note, name, public, 1)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\securetrace\checkpoint\note.py:92: in _trusted_signature
+    text, signatures = parse_note(note)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+note = 'This is an example message.\n\nΓÇö example.com/foo Uw2QOkn8srV1yJGh2VYRlL1Tnagv1YEq6TfXppzi2ONncAlTgK7Ztg1ERYNZXsYjOBH3mFXmRKuwHjG1Yu72IneyaQM=\n'
+
+    def parse_note(note: str):
+        if not isinstance(note, str) or len(note.encode()) > 262144:
+            raise ValueError("Note too large or invalid")
+        valid_text(note)
+        body, separator, signatures = note.rpartition("\n\n")
+        if not separator:
+            raise ValueError("Missing note signature separator")
+        text = body + "\n"
+        lines = signatures[:-1].split("\n")
+        if not 1 <= len(lines) <= 64:
+            raise ValueError("Invalid signature count")
+        parsed, seen = [], set()
+        for line in lines:
+            parts = line.split(" ")
+            if len(parts) != 3 or parts[0] != "ù":
+>               raise ValueError("Malformed signature line")
+E               ValueError: Malformed signature line
+
+src\securetrace\checkpoint\note.py:71: ValueError
+=========================== short test summary info ===========================
+FAILED tests/test_checkpoint.py::test_published_c2sp_signed_note_example - Va...
+1 failed, 84 passed in 8.23s
+PS C:\Users\sajan\SecureTrace-Windows-01> $TestExit = $LASTEXITCODE
+PS C:\Users\sajan\SecureTrace-Windows-01> $TestExit | Set-Content "$Evidence\pytest-exit-code.txt"
+PS C:\Users\sajan\SecureTrace-Windows-01> Write-Host "Test exit code: $TestExit"
+Test exit code: 1
+PS C:\Users\sajan\SecureTrace-Windows-01> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261124100939
+**********************

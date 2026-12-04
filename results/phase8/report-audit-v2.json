@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "source_files_rehashed": 33,
+  "exact_copied_tables": [
+    {
+      "source": "results/phase3/complete-v2/attacks.md",
+      "table_index": 0,
+      "exact_match": true
+    },
+    {
+      "source": "results/phase3/complete-v2/attacks.md",
+      "table_index": 1,
+      "exact_match": true
+    },
+    {
+      "source": "results/phase3/complete-v2/attacks.md",
+      "table_index": 2,
+      "exact_match": true
+    },
+    {
+      "source": "results/phase5/scoring/scoring.md",
+      "table_index": 0,
+      "exact_match": true
+    },
+    {
+      "source": "REPORT_NOTES.md",
+      "table_index": 0,
+      "exact_match": true
+    },
+    {
+      "source": "docs/RISK_REGISTER.md",
+      "table_index": 0,
+      "exact_match": true
+    },
+    {
+      "source": "results/phase5/recovery/drill.md",
+      "table_index": 0,
+      "exact_match": true
+    }
+  ],
+  "existing_local_links_checked": 92,
+  "slides": 12,
+  "honest_framing_checked": true,
+  "windows_output": "HUMAN_FILL; not measured",
+  "phase6r": "SKIPPED",
+  "source_manifest": "results/phase8/report-sources-v2.json"
+}

@@ -1,0 +1,16 @@
+{
+  "config": {
+    "command": "python -m pytest -q",
+    "merkle_seeds": [
+      0,
+      7,
+      20261115
+    ]
+  },
+  "exit_code": 0,
+  "experiment": "phase1_complete_pytest_suite",
+  "output": "pytest.txt",
+  "python": "3.14.8",
+  "run_count": 1,
+  "seed": null
+}

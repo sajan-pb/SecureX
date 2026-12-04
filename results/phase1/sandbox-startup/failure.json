@@ -1,0 +1,17 @@
+{
+  "experiment": "phase1_healthy_startup_attempt",
+  "seed": 20261115,
+  "run_count": 1,
+  "config": {
+    "log_port": 9000,
+    "witness_port": 9100,
+    "data_root": "var/phase1",
+    "sandbox": "workspace sandbox"
+  },
+  "exit_code": 1,
+  "status": "failed_before_any_checkpoint",
+  "reason": "Sandbox denied binding 127.0.0.1:9000 (Errno 1: operation not permitted)",
+  "observation": "log-process.txt",
+  "follow_up": "Successful authorized local-bind run saved separately in ../healthy-local/",
+  "not_measured": ["healthy checkpoints in this attempt", "attack detection", "source coverage"]
+}

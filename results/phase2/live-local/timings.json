@@ -1,0 +1,129 @@
+[
+  {
+    "action": "event_1_committed",
+    "elapsed_s": 0.6000659465789795,
+    "event_seq": 1,
+    "wall_time": 1794716520.583067
+  },
+  {
+    "action": "stall_before_first_checkpoint_observed",
+    "elapsed_s": 6.808229923248291,
+    "wall_time": 1794716526.791231
+  },
+  {
+    "action": "never_seen_source_silence_observed",
+    "elapsed_s": 6.810176134109497,
+    "wall_time": 1794716526.7931771
+  },
+  {
+    "action": "source_resumed_observed",
+    "elapsed_s": 6.981082916259766,
+    "wall_time": 1794716526.964084
+  },
+  {
+    "action": "first_healthy_cosigned_checkpoint",
+    "checkpoint_size": 6,
+    "elapsed_s": 7.39707612991333,
+    "status": 200,
+    "wall_time": 1794716527.3800771
+  },
+  {
+    "action": "event_2_committed",
+    "elapsed_s": 7.399147033691406,
+    "event_seq": 2,
+    "wall_time": 1794716527.382148
+  },
+  {
+    "action": "stall_after_first_checkpoint_observed",
+    "elapsed_s": 14.777190923690796,
+    "wall_time": 1794716534.760192
+  },
+  {
+    "action": "second_healthy_cosigned_checkpoint",
+    "checkpoint_size": 14,
+    "elapsed_s": 14.783039093017578,
+    "status": 200,
+    "wall_time": 1794716534.76604
+  },
+  {
+    "action": "event_3_committed",
+    "elapsed_s": 14.78368592262268,
+    "event_seq": 3,
+    "wall_time": 1794716534.766687
+  },
+  {
+    "action": "event_3_arrived_at_log",
+    "elapsed_s": 14.840734004974365,
+    "wall_time": 1794716534.823735
+  },
+  {
+    "action": "attacker_deleted_unaccepted_event_3",
+    "elapsed_s": 14.84131908416748,
+    "original_index": 14,
+    "wall_time": 1794716534.82432
+  },
+  {
+    "action": "signed_heartbeat_claiming_event_3_received",
+    "elapsed_s": 16.76236605644226,
+    "wall_time": 1794716536.745367
+  },
+  {
+    "action": "valid_absence_produces_unlogged_events",
+    "checkpoint_size": 17,
+    "elapsed_s": 17.172098875045776,
+    "status": 422,
+    "wall_time": 1794716537.1550999
+  },
+  {
+    "action": "log_process_stopped_for_unavailability",
+    "elapsed_s": 17.354926824569702,
+    "wall_time": 1794716537.3379278
+  },
+  {
+    "action": "unreachable_log_produces_evidence_unavailable",
+    "checkpoint_size": 17,
+    "elapsed_s": 17.569555044174194,
+    "status": 422,
+    "wall_time": 1794716537.552556
+  },
+  {
+    "action": "direct_heartbeats_continue_with_log_down",
+    "elapsed_s": 18.73815608024597,
+    "wall_time": 1794716538.721157
+  },
+  {
+    "action": "event_3_restored_as_append",
+    "elapsed_s": 19.024494886398315,
+    "wall_time": 1794716539.0074959
+  },
+  {
+    "action": "restored_healthy_cosigned_checkpoint",
+    "checkpoint_size": 22,
+    "elapsed_s": 21.239259004592896,
+    "status": 200,
+    "wall_time": 1794716541.22226
+  },
+  {
+    "action": "authenticated_same_size_fork_produces_inconsistent_checkpoint",
+    "checkpoint_size": 22,
+    "elapsed_s": 21.242690801620483,
+    "status": 409,
+    "wall_time": 1794716541.2256918
+  },
+  {
+    "action": "witness_force_killed",
+    "elapsed_s": 21.249979972839355,
+    "returncode": -9,
+    "wall_time": 1794716541.232981
+  },
+  {
+    "action": "agent_and_log_continue_with_witness_down",
+    "elapsed_s": 23.771605014801025,
+    "wall_time": 1794716543.754606
+  },
+  {
+    "action": "replay_rejected_after_real_restart",
+    "elapsed_s": 24.204144954681396,
+    "wall_time": 1794716544.187146
+  }
+]

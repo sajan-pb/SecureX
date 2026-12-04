@@ -1,0 +1,10 @@
+{
+  "affected_interval_wall_s": [
+    1794727130.5455291,
+    1794727132.7062888
+  ],
+  "reasons": [
+    "ac_power_missing"
+  ],
+  "valid": false
+}

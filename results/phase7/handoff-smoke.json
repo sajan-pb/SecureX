@@ -1,0 +1,16 @@
+{
+  "returncode": 0,
+  "command": [
+    "/Users/sajan/securetrace/var/python312-check/bin/python",
+    "-m",
+    "pytest",
+    "tests/test_merkle.py",
+    "tests/test_checkpoint.py",
+    "tests/test_witness.py",
+    "tests/test_phase2_integration.py",
+    "-q"
+  ],
+  "cwd": "/Users/sajan/securetrace/var/windows-handoff-check",
+  "extracted_files_verified": 125,
+  "scope": "Actual Mac Python 3.12 execution of extracted handoff; not Windows execution"
+}

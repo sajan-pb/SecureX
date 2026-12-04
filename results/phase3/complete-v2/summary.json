@@ -1,0 +1,2586 @@
+{
+  "cells": [
+    {
+      "attack": "T1",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "k3",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T1",
+      "design": "N1a",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T1",
+      "design": "N1b",
+      "differs": false,
+      "expected": "D",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T1",
+      "design": "N2",
+      "differs": false,
+      "expected": "D",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T10",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "2",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T10",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "3",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T10",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "4",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T10",
+      "design": "N1a",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T10",
+      "design": "N1b",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T10",
+      "design": "N2",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11a",
+      "design": "H",
+      "differs": false,
+      "expected": "P",
+      "instance": "k3",
+      "matches_expected": 30,
+      "observed_counts": {
+        "P": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11a",
+      "design": "N1a",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11a",
+      "design": "N1b",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11a",
+      "design": "N2",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11b",
+      "design": "H",
+      "differs": false,
+      "expected": "ND",
+      "instance": "k3",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11b",
+      "design": "N1a",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11b",
+      "design": "N1b",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11b",
+      "design": "N2",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T12",
+      "design": "H",
+      "differs": false,
+      "expected": "ND",
+      "instance": "k3",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T12",
+      "design": "N1a",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T12",
+      "design": "N1b",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T12",
+      "design": "N2",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T13",
+      "design": "H",
+      "differs": false,
+      "expected": "ND",
+      "instance": "k3",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T13",
+      "design": "N1a",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T13",
+      "design": "N1b",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T13",
+      "design": "N2",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T2",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "k3",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T2",
+      "design": "N1a",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T2",
+      "design": "N1b",
+      "differs": false,
+      "expected": "D",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T2",
+      "design": "N2",
+      "differs": false,
+      "expected": "D",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T3",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "k3",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T3",
+      "design": "N1a",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T3",
+      "design": "N1b",
+      "differs": false,
+      "expected": "D",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T3",
+      "design": "N2",
+      "differs": false,
+      "expected": "D",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T4",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "k3",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T4",
+      "design": "N1a",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T4",
+      "design": "N1b",
+      "differs": false,
+      "expected": "D",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T4",
+      "design": "N2",
+      "differs": false,
+      "expected": "D",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T5",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "k3",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T5",
+      "design": "N1a",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T5",
+      "design": "N1b",
+      "differs": false,
+      "expected": "D",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T5",
+      "design": "N2",
+      "differs": false,
+      "expected": "D",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T6",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "k3",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T6",
+      "design": "N1a",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T6",
+      "design": "N1b",
+      "differs": false,
+      "expected": "D",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T6",
+      "design": "N2",
+      "differs": false,
+      "expected": "D",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T7",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "k3",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T7",
+      "design": "N1a",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T7",
+      "design": "N1b",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T7",
+      "design": "N2",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T8",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "2",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T8",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "3",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T8",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "4",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T8",
+      "design": "N1a",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T8",
+      "design": "N1b",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T8",
+      "design": "N2",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T9",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "2",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T9",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "3",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T9",
+      "design": "H",
+      "differs": false,
+      "expected": "D",
+      "instance": "4",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T9",
+      "design": "N1a",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T9",
+      "design": "N1b",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T9",
+      "design": "N2",
+      "differs": false,
+      "expected": "ND",
+      "instance": "",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    }
+  ],
+  "cohort_policy": "Dry-run observations are separate; no pooling with the full matrix.",
+  "live": {
+    "attack_rates": [
+      {
+        "bootstrap_interval_s": [
+          6.008421540260315,
+          6.054118633270264
+        ],
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 352771634396361920,
+        "case": "T8",
+        "censored": 0,
+        "detected": 30,
+        "k": 2,
+        "median_s": 6.041252970695496,
+        "rate_wilson_95": [
+          0.8864866068260312,
+          1.0
+        ],
+        "total": 30
+      },
+      {
+        "bootstrap_interval_s": [
+          8.015109062194824,
+          8.049229979515076
+        ],
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 8410326898523965916,
+        "case": "T8",
+        "censored": 0,
+        "detected": 30,
+        "k": 3,
+        "median_s": 8.024900794029236,
+        "rate_wilson_95": [
+          0.8864866068260312,
+          1.0
+        ],
+        "total": 30
+      },
+      {
+        "bootstrap_interval_s": [
+          10.019906401634216,
+          10.044390559196472
+        ],
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 7335051889566122715,
+        "case": "T8",
+        "censored": 0,
+        "detected": 30,
+        "k": 4,
+        "median_s": 10.039127111434937,
+        "rate_wilson_95": [
+          0.8864866068260312,
+          1.0
+        ],
+        "total": 30
+      },
+      {
+        "bootstrap_interval_s": [
+          4.701732635498047,
+          5.6442718505859375
+        ],
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 13634179190574888276,
+        "case": "T9",
+        "censored": 0,
+        "detected": 30,
+        "k": 2,
+        "median_s": 5.616589069366455,
+        "rate_wilson_95": [
+          0.8864866068260312,
+          1.0
+        ],
+        "total": 30
+      },
+      {
+        "bootstrap_interval_s": [
+          4.700805187225342,
+          5.644974708557129
+        ],
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 8497156382599964049,
+        "case": "T9",
+        "censored": 0,
+        "detected": 30,
+        "k": 3,
+        "median_s": 5.6154913902282715,
+        "rate_wilson_95": [
+          0.8864866068260312,
+          1.0
+        ],
+        "total": 30
+      },
+      {
+        "bootstrap_interval_s": [
+          4.700904607772827,
+          5.644432783126831
+        ],
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 11311737799652710374,
+        "case": "T9",
+        "censored": 0,
+        "detected": 30,
+        "k": 4,
+        "median_s": 5.616515874862671,
+        "rate_wilson_95": [
+          0.8864866068260312,
+          1.0
+        ],
+        "total": 30
+      },
+      {
+        "bootstrap_interval_s": [
+          5.661968231201172,
+          5.704295039176941
+        ],
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 13689786630781028109,
+        "case": "T10",
+        "censored": 0,
+        "detected": 30,
+        "k": 2,
+        "median_s": 5.6934638023376465,
+        "rate_wilson_95": [
+          0.8864866068260312,
+          1.0
+        ],
+        "total": 30
+      },
+      {
+        "bootstrap_interval_s": [
+          5.6480491161346436,
+          5.713995695114136
+        ],
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 4085179794608198220,
+        "case": "T10",
+        "censored": 0,
+        "detected": 30,
+        "k": 3,
+        "median_s": 5.69848895072937,
+        "rate_wilson_95": [
+          0.8864866068260312,
+          1.0
+        ],
+        "total": 30
+      },
+      {
+        "bootstrap_interval_s": [
+          5.635021805763245,
+          5.695374131202698
+        ],
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 9170781130294266932,
+        "case": "T10",
+        "censored": 0,
+        "detected": 30,
+        "k": 4,
+        "median_s": 5.661892533302307,
+        "rate_wilson_95": [
+          0.8864866068260312,
+          1.0
+        ],
+        "total": 30
+      }
+    ],
+    "baseline_rates": [
+      {
+        "benign_hash_changes": null,
+        "case": "T8",
+        "design": "N1a",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": null,
+        "case": "T8",
+        "design": "N1b",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": null,
+        "case": "T8",
+        "design": "N2",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": null,
+        "case": "T9",
+        "design": "N1a",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": null,
+        "case": "T9",
+        "design": "N1b",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": null,
+        "case": "T9",
+        "design": "N2",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": null,
+        "case": "T10",
+        "design": "N1a",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": null,
+        "case": "T10",
+        "design": "N1b",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": null,
+        "case": "T10",
+        "design": "N2",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": 30,
+        "case": "bursty",
+        "design": "N1a",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": null,
+        "case": "bursty",
+        "design": "N1b",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": null,
+        "case": "bursty",
+        "design": "N2",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": 0,
+        "case": "quiet",
+        "design": "N1a",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": null,
+        "case": "quiet",
+        "design": "N1b",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": null,
+        "case": "quiet",
+        "design": "N2",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": 30,
+        "case": "jitter",
+        "design": "N1a",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": null,
+        "case": "jitter",
+        "design": "N1b",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "benign_hash_changes": null,
+        "case": "jitter",
+        "design": "N2",
+        "detected_or_false_alarms": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      }
+    ],
+    "false_positive_rates": [
+      {
+        "episode_count": 0,
+        "false_alarms": 0,
+        "heartbeat_replay_refusals": 0,
+        "k": 2,
+        "profile": "bursty",
+        "record_count": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "episode_count": 0,
+        "false_alarms": 0,
+        "heartbeat_replay_refusals": 0,
+        "k": 3,
+        "profile": "bursty",
+        "record_count": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "episode_count": 0,
+        "false_alarms": 0,
+        "heartbeat_replay_refusals": 0,
+        "k": 4,
+        "profile": "bursty",
+        "record_count": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "episode_count": 0,
+        "false_alarms": 0,
+        "heartbeat_replay_refusals": 0,
+        "k": 2,
+        "profile": "quiet",
+        "record_count": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "episode_count": 0,
+        "false_alarms": 0,
+        "heartbeat_replay_refusals": 0,
+        "k": 3,
+        "profile": "quiet",
+        "record_count": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "episode_count": 0,
+        "false_alarms": 0,
+        "heartbeat_replay_refusals": 0,
+        "k": 4,
+        "profile": "quiet",
+        "record_count": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "episode_count": 147,
+        "false_alarms": 30,
+        "heartbeat_replay_refusals": 207,
+        "k": 2,
+        "profile": "jitter",
+        "record_count": 293,
+        "total": 30,
+        "wilson_95": [
+          0.8864866068260312,
+          1.0
+        ]
+      },
+      {
+        "episode_count": 0,
+        "false_alarms": 0,
+        "heartbeat_replay_refusals": 209,
+        "k": 3,
+        "profile": "jitter",
+        "record_count": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      {
+        "episode_count": 0,
+        "false_alarms": 0,
+        "heartbeat_replay_refusals": 209,
+        "k": 4,
+        "profile": "jitter",
+        "record_count": 0,
+        "total": 30,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      }
+    ],
+    "gate": {
+      "adjudications": {
+        "T9-r06-a00-20209006": {
+          "classification": "harness bug",
+          "evidence": "protocol-review-v1.json",
+          "original_sha256": "3ae21328a88f63de8812abf85085218de406eaf95fd94a71637111bf99245075",
+          "outcome_policy": "Excluded for the preregistered attack procedure violation, independent of all detection outcomes; preserve original bytes.",
+          "reasons": [
+            "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+          ],
+          "valid": false
+        },
+        "T9-r10-a00-20209010": {
+          "classification": "harness bug",
+          "evidence": "protocol-review-v1.json",
+          "original_sha256": "ff5834ae2e7a980f1d88cd032e7091d75cacf9c5e7b9df42415fd6ffb22a604c",
+          "outcome_policy": "Excluded for the preregistered attack procedure violation, independent of all detection outcomes; preserve original bytes.",
+          "reasons": [
+            "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+          ],
+          "valid": false
+        },
+        "T9-r16-a00-20209016": {
+          "classification": "harness bug",
+          "evidence": "protocol-review-v1.json",
+          "original_sha256": "f18b3fea47edc0e20151aadf41b730a14193fcf2073a945e0618537bacf2ba83",
+          "outcome_policy": "Excluded for the preregistered attack procedure violation, independent of all detection outcomes; preserve original bytes.",
+          "reasons": [
+            "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+          ],
+          "valid": false
+        },
+        "T9-r25-a00-20209025": {
+          "classification": "harness bug",
+          "evidence": "protocol-review-v1.json",
+          "original_sha256": "859073b2cad0f19dfd8c70cb0a0163930e4655ea226a071b6024ec7c81fded4f",
+          "outcome_policy": "Excluded for the preregistered attack procedure violation, independent of all detection outcomes; preserve original bytes.",
+          "reasons": [
+            "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+          ],
+          "valid": false
+        },
+        "T9-r27-a00-20209027": {
+          "classification": "harness bug",
+          "evidence": "protocol-review-v1.json",
+          "original_sha256": "b02e074911c41c5065d5bcbcfda28763fa467a9520b80bc5cd86124a091141e5",
+          "outcome_policy": "Excluded for the preregistered attack procedure violation, independent of all detection outcomes; preserve original bytes.",
+          "reasons": [
+            "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+          ],
+          "valid": false
+        }
+      },
+      "complete_matrix": true,
+      "counts": {
+        "T10": 30,
+        "T8": 30,
+        "T9": 30,
+        "bursty": 30,
+        "jitter": 30,
+        "quiet": 30
+      },
+      "flags": [
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r00-a00-20210000"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r01-a00-20210001"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r02-a00-20210002"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r03-a00-20210003"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r04-a00-20210004"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r05-a00-20210005"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r06-a00-20210006"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r07-a00-20210007"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r08-a00-20210008"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r09-a00-20210009"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r10-a00-20210010"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r11-a00-20210011"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r12-a00-20210012"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r13-a00-20210013"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r14-a00-20210014"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r15-a00-20210015"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r16-a00-20210016"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r17-a00-20210017"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r18-a00-20210018"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r19-a00-20210019"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r20-a00-20210020"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r21-a00-20210021"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r22-a00-20210022"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r23-a00-20210023"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r24-a00-20210024"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r25-a00-20210025"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r26-a00-20210026"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r27-a00-20210027"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r28-a00-20210028"
+        },
+        {
+          "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T10-r29-a00-20210029"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r00-a00-20209000"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r01-a00-20209001"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r02-a00-20209002"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r03-a00-20209003"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r04-a00-20209004"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r05-a00-20209005"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r07-a00-20209007"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 3,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r08-a00-20209008"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r08-a00-20209008"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r09-a00-20209009"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 3,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r11-a00-20209011"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r11-a00-20209011"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 3,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r12-a00-20209012"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r12-a00-20209012"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r13-a00-20209013"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r14-a00-20209014"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 3,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r15-a00-20209015"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r15-a00-20209015"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r17-a00-20209017"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 3,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r18-a00-20209018"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r18-a00-20209018"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r19-a00-20209019"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r20-a00-20209020"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 3,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r21-a00-20209021"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r21-a00-20209021"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 3,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r22-a00-20209022"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r22-a00-20209022"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r23-a00-20209023"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r24-a00-20209024"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 3,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r26-a00-20209026"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r26-a00-20209026"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 3,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r28-a00-20209028"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r28-a00-20209028"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 3,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r29-a00-20209029"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r29-a00-20209029"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r06-a01-100000046"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r10-a01-100000050"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 3,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r16-a01-100000056"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r16-a01-100000056"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 3,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r25-a01-100000065"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r25-a01-100000065"
+        },
+        {
+          "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+          "k": 4,
+          "kind": "below_heartbeat_silence_threshold",
+          "run_id": "T9-r27-a01-100000067"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r00-a00-20210000"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r01-a00-20210001"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r02-a00-20210002"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r03-a00-20210003"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r05-a00-20210005"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r06-a00-20210006"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r07-a00-20210007"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r09-a00-20210009"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r11-a00-20210011"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r18-a00-20210018"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r19-a00-20210019"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r20-a00-20210020"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r22-a00-20210022"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r23-a00-20210023"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r24-a00-20210024"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r27-a00-20210027"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T10-r29-a00-20210029"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r00-a00-20209000"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r03-a00-20209003"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r06-a01-100000046"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r09-a00-20209009"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r11-a00-20209011"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r12-a00-20209012"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r13-a00-20209013"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r14-a00-20209014"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r15-a00-20209015"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r16-a01-100000056"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r17-a00-20209017"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r19-a00-20209019"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r20-a00-20209020"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r21-a00-20209021"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r22-a00-20209022"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r23-a00-20209023"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r24-a00-20209024"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r25-a01-100000065"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r27-a01-100000067"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r28-a00-20209028"
+        },
+        {
+          "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+          "kind": "k2_not_fastest",
+          "run_id": "T9-r29-a00-20209029"
+        }
+      ],
+      "invalid_attempts": [
+        {
+          "reasons": [
+            "RuntimeError: Run invalidated: ['ac_power_missing']",
+            "ac_power_missing"
+          ],
+          "run_id": "T8-r20-a00-20208020",
+          "seed": 20208020
+        },
+        {
+          "reasons": [
+            "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+          ],
+          "run_id": "T9-r06-a00-20209006",
+          "seed": 20209006
+        },
+        {
+          "reasons": [
+            "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+          ],
+          "run_id": "T9-r10-a00-20209010",
+          "seed": 20209010
+        },
+        {
+          "reasons": [
+            "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+          ],
+          "run_id": "T9-r16-a00-20209016",
+          "seed": 20209016
+        },
+        {
+          "reasons": [
+            "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+          ],
+          "run_id": "T9-r25-a00-20209025",
+          "seed": 20209025
+        },
+        {
+          "reasons": [
+            "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+          ],
+          "run_id": "T9-r27-a00-20209027",
+          "seed": 20209027
+        },
+        {
+          "reasons": [
+            "RuntimeError: Run invalidated: ['power_monitor_unavailable:[Errno 3] No such process']",
+            "own_caffeinate_assertions_missing",
+            "own_caffeinate_missing",
+            "power_monitor_unavailable:[Errno 3] No such process"
+          ],
+          "run_id": "bursty-r05-a00-20301005",
+          "seed": 20301005
+        }
+      ],
+      "passed": true
+    },
+    "runtime": {
+      "estimate_method": "sum of each measured case mean runtime times 30; excludes future invalid replacements",
+      "full_30_estimate_s": 8469.900311303063,
+      "full_matrix_measured": true,
+      "measured_suite_runtime_s": 8617.490735967993,
+      "runtime_scope": "sum of prior completed attempt durations plus resumed invocation; excludes investigation pauses",
+      "valid_counts": {
+        "T10": 30,
+        "T8": 30,
+        "T9": 30,
+        "bursty": 30,
+        "jitter": 30,
+        "quiet": 30
+      }
+    }
+  },
+  "mismatches": [],
+  "source_files": {
+    "live": "results/phase3/live-full/report-v1/summary.json",
+    "structural": "results/phase3/attacks.csv"
+  },
+  "structural_inference": "Position coverage and design checks, not probability estimates.",
+  "structural_invalid_attempts": [
+    {
+      "attempt": 0,
+      "case": "T12",
+      "clocks": "clocks/T12-r015-s20112015-a0",
+      "execution_reached": true,
+      "mode": "in_process_structural",
+      "nominal_seed": 20112015,
+      "positions": {
+        "i": 16,
+        "t3_from": 8,
+        "t3_to": 10,
+        "t4_pair": [
+          16,
+          15
+        ],
+        "t5_keep_rows": 14,
+        "t5_q": 15
+      },
+      "power": "power/T12-r015-s20112015-a0",
+      "reasons": [
+        "ac_power_missing"
+      ],
+      "repetition": 15,
+      "run_id": "T12-r015-s20112015-a0",
+      "seed": 20112015,
+      "valid": false
+    },
+    {
+      "attempt": 1,
+      "case": "T12",
+      "clocks": "clocks/T12-r015-s100000047-a1",
+      "execution_reached": false,
+      "mode": "in_process_structural",
+      "nominal_seed": 20112015,
+      "positions": {
+        "i": 16,
+        "t3_from": 8,
+        "t3_to": 10,
+        "t4_pair": [
+          16,
+          15
+        ],
+        "t5_keep_rows": 14,
+        "t5_q": 15
+      },
+      "power": "power/T12-r015-s100000047-a1",
+      "reasons": [
+        "ac_power_missing"
+      ],
+      "repetition": 15,
+      "run_id": "T12-r015-s100000047-a1",
+      "seed": 100000047,
+      "valid": false
+    },
+    {
+      "attempt": 2,
+      "case": "T12",
+      "clocks": "clocks/T12-r015-s100000271-a2",
+      "execution_reached": false,
+      "mode": "in_process_structural",
+      "nominal_seed": 20112015,
+      "positions": {
+        "i": 16,
+        "t3_from": 8,
+        "t3_to": 10,
+        "t4_pair": [
+          16,
+          15
+        ],
+        "t5_keep_rows": 14,
+        "t5_q": 15
+      },
+      "power": "power/T12-r015-s100000271-a2",
+      "reasons": [
+        "ac_power_missing"
+      ],
+      "repetition": 15,
+      "run_id": "T12-r015-s100000271-a2",
+      "seed": 100000271,
+      "valid": false
+    }
+  ],
+  "structural_position_coverage": {
+    "T1": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T11a": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T11b": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T12": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T13": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T2": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T3": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T4": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          15
+        ]
+      ],
+      "t4_unordered_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          16
+        ]
+      ],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T5": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "t5_q": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "valid_seeds": 30
+    },
+    "T6": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T7": {
+      "fork_A_order_parities": [
+        0,
+        1
+      ],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    }
+  }
+}

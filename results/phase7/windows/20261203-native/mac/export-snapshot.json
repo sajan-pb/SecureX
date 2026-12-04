@@ -1,0 +1,9 @@
+{
+  "source": "read-only snapshot of the manual LAN lab log database",
+  "entry_count": 856,
+  "sha256": "85c7acc035d8c8479f83f340bc6d0ee2d0ce3662cf431bcbc912fd8eac820ded",
+  "source_id": "windows-check",
+  "run_count": 1,
+  "seed": null,
+  "seed_reason": "manual native Windows functionality and restart check, not a seeded experiment matrix"
+}

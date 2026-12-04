@@ -1,0 +1,21 @@
+[service]
+host = "127.0.0.1"
+port = 9100
+data_dir = "../var/witness"
+key_path = "../var/witness/keys/private.pem"
+source_registry_path = "../var/public_keys/sources.json"
+log_public_key_path = "../var/public_keys/log-server.pem"
+witness_public_key_path = "../var/public_keys/witness.pem"
+log_server_url = "http://127.0.0.1:9000"
+witness_url = "http://127.0.0.1:9100"
+heartbeat_interval_s = 2.0
+missed_heartbeats = 3
+initial_heartbeat_deadline_s = 6.0
+reorder_window_events = 50
+reorder_window_s = 2.0
+grace_period_s = 6.0
+checkpoint_stall_s = 6.0
+monitor_interval_s = 0.1
+evidence_retry_count = 3
+evidence_retry_delay_s = 0.1
+request_timeout_s = 1.0

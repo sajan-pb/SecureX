@@ -1,0 +1,6 @@
+{
+  "intermediate_index": "results/artifact-index-v2.csv",
+  "limitation": "Snapshot preceded completion of results/phase8/public-secret-scan.json; its own digest/row count verify, but that final file is missing.",
+  "final_index": "results/artifact-index-v3.csv",
+  "preservation": "Earlier inventories are unchanged. No experiment evidence is altered."
+}

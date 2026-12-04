@@ -1,0 +1,7 @@
+{
+  "verified": true,
+  "case_id": "case-outage",
+  "sha256": "bed94127591c17b6fe4c00eb6137fd4a9baca8722a20f48f5d372cedd3b98e2a",
+  "checkpoint_ref": "3798cc2a12a999c52071cab9d805709e7476c0ba6b99562f0ce1ec741aa5db8c",
+  "policy_version": "minimized-v1"
+}

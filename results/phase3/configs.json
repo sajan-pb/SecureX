@@ -1,0 +1,42 @@
+{
+  "cases": [
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "T7",
+    "T11a",
+    "T11b",
+    "T12",
+    "T13"
+  ],
+  "clock": "synthetic protocol clock; real host validity sampled separately",
+  "designs": [
+    "N1a",
+    "N1b",
+    "N2",
+    "H"
+  ],
+  "latency": "not measured",
+  "live_scenarios": "not implemented or run",
+  "missed_heartbeats": 3,
+  "structural": {
+    "checkpoint_interval_s": 1,
+    "checkpoint_stall_s": 6,
+    "delivery_retry_s": 0.1,
+    "evidence_retry_count": 2,
+    "evidence_retry_delay_s": 0.1,
+    "grace_period_s": 1,
+    "heartbeat_interval_s": 2,
+    "initial_heartbeat_deadline_s": 12,
+    "missed_heartbeats": 3,
+    "monitor_interval_s": 0.1,
+    "reorder_window_events": 50,
+    "reorder_window_s": 2,
+    "request_timeout_s": 0.5
+  },
+  "traffic_generator": "numpy.Generator(PCG64(run_seed))",
+  "witness_instances": 1
+}

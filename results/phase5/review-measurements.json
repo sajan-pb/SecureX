@@ -1,0 +1,1 @@
+{"alert_since_last_receipt_s":6.03703498840332,"identity_correct":{"minimized":0,"restricted":3},"reconciled_sequences":6,"recovery_skipped_heartbeat_counters":17,"routine_correct":{"minimized":12,"restricted":12},"run_count":1,"seed":20261114,"source_files":["scoring/scoring.json","recovery/witness-observations.json","recovery/summary.json","recovery/reconciliation.json"]}

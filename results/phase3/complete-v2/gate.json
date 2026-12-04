@@ -1,0 +1,743 @@
+{
+  "adjudications": {
+    "T9-r06-a00-20209006": {
+      "classification": "harness bug",
+      "evidence": "protocol-review-v1.json",
+      "original_sha256": "3ae21328a88f63de8812abf85085218de406eaf95fd94a71637111bf99245075",
+      "outcome_policy": "Excluded for the preregistered attack procedure violation, independent of all detection outcomes; preserve original bytes.",
+      "reasons": [
+        "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+      ],
+      "valid": false
+    },
+    "T9-r10-a00-20209010": {
+      "classification": "harness bug",
+      "evidence": "protocol-review-v1.json",
+      "original_sha256": "ff5834ae2e7a980f1d88cd032e7091d75cacf9c5e7b9df42415fd6ffb22a604c",
+      "outcome_policy": "Excluded for the preregistered attack procedure violation, independent of all detection outcomes; preserve original bytes.",
+      "reasons": [
+        "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+      ],
+      "valid": false
+    },
+    "T9-r16-a00-20209016": {
+      "classification": "harness bug",
+      "evidence": "protocol-review-v1.json",
+      "original_sha256": "f18b3fea47edc0e20151aadf41b730a14193fcf2073a945e0618537bacf2ba83",
+      "outcome_policy": "Excluded for the preregistered attack procedure violation, independent of all detection outcomes; preserve original bytes.",
+      "reasons": [
+        "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+      ],
+      "valid": false
+    },
+    "T9-r25-a00-20209025": {
+      "classification": "harness bug",
+      "evidence": "protocol-review-v1.json",
+      "original_sha256": "859073b2cad0f19dfd8c70cb0a0163930e4655ea226a071b6024ec7c81fded4f",
+      "outcome_policy": "Excluded for the preregistered attack procedure violation, independent of all detection outcomes; preserve original bytes.",
+      "reasons": [
+        "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+      ],
+      "valid": false
+    },
+    "T9-r27-a00-20209027": {
+      "classification": "harness bug",
+      "evidence": "protocol-review-v1.json",
+      "original_sha256": "b02e074911c41c5065d5bcbcfda28763fa467a9520b80bc5cd86124a091141e5",
+      "outcome_policy": "Excluded for the preregistered attack procedure violation, independent of all detection outcomes; preserve original bytes.",
+      "reasons": [
+        "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+      ],
+      "valid": false
+    }
+  },
+  "complete_matrix": true,
+  "counts": {
+    "T10": 30,
+    "T8": 30,
+    "T9": 30,
+    "bursty": 30,
+    "jitter": 30,
+    "quiet": 30
+  },
+  "flags": [
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r00-a00-20210000"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r01-a00-20210001"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r02-a00-20210002"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r03-a00-20210003"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r04-a00-20210004"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r05-a00-20210005"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r06-a00-20210006"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r07-a00-20210007"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r08-a00-20210008"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r09-a00-20210009"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r10-a00-20210010"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r11-a00-20210011"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r12-a00-20210012"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r13-a00-20210013"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r14-a00-20210014"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r15-a00-20210015"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r16-a00-20210016"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r17-a00-20210017"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r18-a00-20210018"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r19-a00-20210019"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r20-a00-20210020"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r21-a00-20210021"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r22-a00-20210022"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r23-a00-20210023"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r24-a00-20210024"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r25-a00-20210025"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r26-a00-20210026"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r27-a00-20210027"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r28-a00-20210028"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r29-a00-20210029"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r00-a00-20209000"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r01-a00-20209001"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r02-a00-20209002"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r03-a00-20209003"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r04-a00-20209004"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r05-a00-20209005"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r07-a00-20209007"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 3,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r08-a00-20209008"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r08-a00-20209008"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r09-a00-20209009"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 3,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r11-a00-20209011"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r11-a00-20209011"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 3,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r12-a00-20209012"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r12-a00-20209012"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r13-a00-20209013"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r14-a00-20209014"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 3,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r15-a00-20209015"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r15-a00-20209015"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r17-a00-20209017"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 3,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r18-a00-20209018"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r18-a00-20209018"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r19-a00-20209019"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r20-a00-20209020"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 3,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r21-a00-20209021"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r21-a00-20209021"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 3,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r22-a00-20209022"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r22-a00-20209022"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r23-a00-20209023"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r24-a00-20209024"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 3,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r26-a00-20209026"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r26-a00-20209026"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 3,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r28-a00-20209028"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r28-a00-20209028"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 3,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r29-a00-20209029"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r29-a00-20209029"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r06-a01-100000046"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r10-a01-100000050"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 3,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r16-a01-100000056"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r16-a01-100000056"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 3,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r25-a01-100000065"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r25-a01-100000065"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r27-a01-100000067"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r00-a00-20210000"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r01-a00-20210001"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r02-a00-20210002"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r03-a00-20210003"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r05-a00-20210005"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r06-a00-20210006"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r07-a00-20210007"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r09-a00-20210009"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r11-a00-20210011"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r18-a00-20210018"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r19-a00-20210019"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r20-a00-20210020"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r22-a00-20210022"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r23-a00-20210023"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r24-a00-20210024"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r27-a00-20210027"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r29-a00-20210029"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r00-a00-20209000"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r03-a00-20209003"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r06-a01-100000046"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r09-a00-20209009"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r11-a00-20209011"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r12-a00-20209012"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r13-a00-20209013"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r14-a00-20209014"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r15-a00-20209015"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r16-a01-100000056"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r17-a00-20209017"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r19-a00-20209019"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r20-a00-20209020"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r21-a00-20209021"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r22-a00-20209022"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r23-a00-20209023"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r24-a00-20209024"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r25-a01-100000065"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r27-a01-100000067"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r28-a00-20209028"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r29-a00-20209029"
+    }
+  ],
+  "invalid_attempts": [
+    {
+      "reasons": [
+        "RuntimeError: Run invalidated: ['ac_power_missing']",
+        "ac_power_missing"
+      ],
+      "run_id": "T8-r20-a00-20208020",
+      "seed": 20208020
+    },
+    {
+      "reasons": [
+        "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+      ],
+      "run_id": "T9-r06-a00-20209006",
+      "seed": 20209006
+    },
+    {
+      "reasons": [
+        "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+      ],
+      "run_id": "T9-r10-a00-20209010",
+      "seed": 20209010
+    },
+    {
+      "reasons": [
+        "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+      ],
+      "run_id": "T9-r16-a00-20209016",
+      "seed": 20209016
+    },
+    {
+      "reasons": [
+        "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+      ],
+      "run_id": "T9-r25-a00-20209025",
+      "seed": 20209025
+    },
+    {
+      "reasons": [
+        "T9_harness_filter_enabled_after_first_dropped_event_was_signed"
+      ],
+      "run_id": "T9-r27-a00-20209027",
+      "seed": 20209027
+    },
+    {
+      "reasons": [
+        "RuntimeError: Run invalidated: ['power_monitor_unavailable:[Errno 3] No such process']",
+        "own_caffeinate_assertions_missing",
+        "own_caffeinate_missing",
+        "power_monitor_unavailable:[Errno 3] No such process"
+      ],
+      "run_id": "bursty-r05-a00-20301005",
+      "seed": 20301005
+    }
+  ],
+  "passed": true
+}

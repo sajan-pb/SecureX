@@ -1,0 +1,22 @@
+{
+  "config": {
+    "bundle": "results/phase1/healthy-local",
+    "trusted_public_keys_sha256": {
+      "log": "8ba8d8e7f76bc5e3d533816f4f820816719c8c0b26d1518a14fba7e78920aec5",
+      "source": "eab67ab4da4fdca0304a10c29d4042a58b6f079943739498e67910213b068c7a",
+      "witness": "b4fedd29e1fd130f87bc02801c22c82c4cea0cf57a4bf4fbe060578877276891"
+    }
+  },
+  "exit_code": 0,
+  "experiment": "phase1_offline_saved_artifact_verification",
+  "result": {
+    "checkpoints": 2,
+    "entries": 9,
+    "events": 6,
+    "heartbeats": 3,
+    "scope": "consistency and signed saved entries; no coverage claim",
+    "verified": true
+  },
+  "run_count": 1,
+  "seed": 20261115
+}

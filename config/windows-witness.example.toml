@@ -1,0 +1,15 @@
+# Replace the example LAN addresses with your Mac and Windows LAN addresses.
+# These are documented private-network placeholders, not measured endpoints.
+[service]
+host = "0.0.0.0"
+port = 9100
+data_dir = "../var/witness"
+key_path = "../var/witness/keys/private.pem"
+source_registry_path = "../var/public_keys/sources.json"
+log_public_key_path = "../var/public_keys/log-server.pem"
+witness_public_key_path = "../var/public_keys/witness.pem"
+log_server_url = "http://192.168.1.10:9000"
+witness_url = "http://192.168.1.20:9100"
+heartbeat_interval_s = 30.0
+missed_heartbeats = 3
+initial_heartbeat_deadline_s = 90.0

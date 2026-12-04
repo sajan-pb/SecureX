@@ -1,0 +1,7 @@
+{
+  "first_recompute_output": "recomputed.json is an empty output created before the validation script failed; not a measured result.",
+  "observed_error": "KeyError: 'case' in the false_positive_rates lookup; saved rows use profile, while attack_rates uses case.",
+  "classification": "report-validation script schema bug, fixed without editing any experiment or expectation",
+  "accepted_recomputation": "results/phase8/recomputed-v2.json",
+  "full_pytest": "results/phase8/pytest.txt"
+}

@@ -1,0 +1,11 @@
+{
+  "input_suite": "results/phase3/live-full/suite-v2.json",
+  "input_suite_sha256": "3152af2136ec847d8d65b8887983e4c9527a90d4cd368d062d1a0c9490563cc9",
+  "measurement_provenance": [
+    "results/phase3/live-full/provenance-1794826553605931000.json",
+    "results/phase3/live-full/provenance-1794827689575871000.json",
+    "results/phase3/live-full/provenance-1794847204404287000.json",
+    "results/phase3/live-full/provenance-1794854887687875000.json"
+  ],
+  "reporter_sha256": "e310c321eba2e424da5d1be2bd407dc7c1d775131926d3ba4e0eff175bcad426"
+}

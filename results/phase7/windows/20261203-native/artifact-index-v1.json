@@ -1,0 +1,10 @@
+{
+  "indexed_files": 85,
+  "generated_at": "2026-12-03T18:09:49.471606+00:00",
+  "root": "results/phase7/windows/20261203-native",
+  "index_sha256": "e9b4d092170409311cc4453be3d90486d61f73631d46956e1407c975b65d58f5",
+  "self_excluded": [
+    "results/phase7/windows/20261203-native/artifact-index-v1.csv",
+    "results/phase7/windows/20261203-native/artifact-index-v1.json"
+  ]
+}

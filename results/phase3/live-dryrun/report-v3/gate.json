@@ -1,0 +1,140 @@
+{
+  "adjudications": {
+    "jitter-r00-a00-20303000": {
+      "cause_limit": "Raw timings show delayed event delivery and checkpoint responses around the warning episode. Root cause of the transient service delay is not measured; no claim that injected heartbeat jitter alone caused it.",
+      "classification": "harness classification bug: transport timeouts incorrectly treated as experiment-invalidity criteria",
+      "exposure_s": 60.616135247721104,
+      "maximum_clock_sampling_pause_s": 0.8730634590028785,
+      "original_reasons": [
+        "ReadTimeout: timed out",
+        "ReadTimeout: timed out",
+        "ReadTimeout: timed out"
+      ],
+      "original_sha256": "89e854e4dbf52bfe24139ddb391f1b163411867cb52e8c00ce6ae6187749ad85",
+      "outcomes_unchanged": true,
+      "power_validity": {
+        "affected_interval_wall_s": [
+          1794808656.4014442,
+          1794808721.6812348
+        ],
+        "reasons": [],
+        "valid": true
+      },
+      "reasons": [],
+      "replacement_for_this_run": false,
+      "valid": true,
+      "why": "Completed full healthy window with valid monitoring. Runtime delivery delays and resulting signed warnings are operational false alarms, not approved exclusions. Preserve original raw run and include its observations."
+    }
+  },
+  "complete_matrix": true,
+  "counts": {
+    "T10": 3,
+    "T8": 3,
+    "T9": 3,
+    "bursty": 3,
+    "jitter": 3,
+    "quiet": 3
+  },
+  "flags": [
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r00-a00-20210000"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r01-a00-20210001"
+    },
+    {
+      "classification": "expected behavior: fixed 6-second stall timer, independent of k",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T10-r02-a00-20210002"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r00-a00-20209000"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r01-a00-20209001"
+    },
+    {
+      "classification": "expected behavior: T9 coverage does not wait for silence; approved acceptance correction",
+      "k": 4,
+      "kind": "below_heartbeat_silence_threshold",
+      "run_id": "T9-r02-a00-20209002"
+    },
+    {
+      "classification": "operational false alarm retained; inspect delivery timings; underlying service-delay cause not measured",
+      "k": 2,
+      "kind": "jitter_coverage_or_stall_warning",
+      "run_id": "jitter-r00-a00-20303000",
+      "types": [
+        "log_stalled",
+        "unlogged_events",
+        "unlogged_events"
+      ]
+    },
+    {
+      "classification": "operational false alarm retained; inspect delivery timings; underlying service-delay cause not measured",
+      "k": 3,
+      "kind": "jitter_coverage_or_stall_warning",
+      "run_id": "jitter-r00-a00-20303000",
+      "types": [
+        "unlogged_events",
+        "unlogged_events"
+      ]
+    },
+    {
+      "classification": "operational false alarm retained; inspect delivery timings; underlying service-delay cause not measured",
+      "k": 4,
+      "kind": "jitter_coverage_or_stall_warning",
+      "run_id": "jitter-r00-a00-20303000",
+      "types": [
+        "log_stalled",
+        "unlogged_events",
+        "unlogged_events"
+      ]
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r00-a00-20210000"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r01-a00-20210001"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T10-r02-a00-20210002"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r00-a00-20209000"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r01-a00-20209001"
+    },
+    {
+      "classification": "expected behavior: shared coverage/stall condition; independent process scheduling, not a k-dependent timer",
+      "kind": "k2_not_fastest",
+      "run_id": "T9-r02-a00-20209002"
+    }
+  ],
+  "invalid_attempts": [],
+  "passed": true
+}

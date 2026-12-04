@@ -1,0 +1,5 @@
+{
+  "change": "Explicit UTF-8 decoding for the C2SP fixture",
+  "before_sha256": "f229b7b339fd5f70492e181de34272b067fdd5d5fb292bff3f53c5c8a1715407",
+  "after_sha256": "6c5294d1b6cd39058bee44de04bf16095328760d8ba363f7ce8257a08057e6b6"
+}

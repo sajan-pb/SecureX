@@ -1,0 +1,1144 @@
+{
+  "benign_n1a_hash_change_frequency": "not measured; healthy runs deferred to Stage B",
+  "cells": [
+    {
+      "attack": "T1",
+      "design": "N1a",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T1",
+      "design": "N1b",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T1",
+      "design": "N2",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T1",
+      "design": "H",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T2",
+      "design": "N1a",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T2",
+      "design": "N1b",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T2",
+      "design": "N2",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T2",
+      "design": "H",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T3",
+      "design": "N1a",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T3",
+      "design": "N1b",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T3",
+      "design": "N2",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T3",
+      "design": "H",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T4",
+      "design": "N1a",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T4",
+      "design": "N1b",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T4",
+      "design": "N2",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T4",
+      "design": "H",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T5",
+      "design": "N1a",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T5",
+      "design": "N1b",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T5",
+      "design": "N2",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T5",
+      "design": "H",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T6",
+      "design": "N1a",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T6",
+      "design": "N1b",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T6",
+      "design": "N2",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T6",
+      "design": "H",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T7",
+      "design": "N1a",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T7",
+      "design": "N1b",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T7",
+      "design": "N2",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T7",
+      "design": "H",
+      "design_property": true,
+      "differs": false,
+      "expected": "D",
+      "matches_expected": 30,
+      "observed_counts": {
+        "D": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11a",
+      "design": "N1a",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11a",
+      "design": "N1b",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11a",
+      "design": "N2",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11a",
+      "design": "H",
+      "design_property": true,
+      "differs": false,
+      "expected": "P",
+      "matches_expected": 30,
+      "observed_counts": {
+        "P": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11b",
+      "design": "N1a",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11b",
+      "design": "N1b",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11b",
+      "design": "N2",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T11b",
+      "design": "H",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T12",
+      "design": "N1a",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T12",
+      "design": "N1b",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T12",
+      "design": "N2",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T12",
+      "design": "H",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T13",
+      "design": "N1a",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T13",
+      "design": "N1b",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T13",
+      "design": "N2",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    },
+    {
+      "attack": "T13",
+      "design": "H",
+      "design_property": true,
+      "differs": false,
+      "expected": "ND",
+      "matches_expected": 30,
+      "observed_counts": {
+        "ND": 30
+      },
+      "valid_n": 30
+    }
+  ],
+  "claim": "Structural repetitions demonstrate behavior across varied attack positions; they are not a probability estimate.",
+  "invalid_attempts": [
+    {
+      "attempt": 0,
+      "case": "T12",
+      "clocks": "clocks/T12-r015-s20112015-a0",
+      "execution_reached": true,
+      "mode": "in_process_structural",
+      "nominal_seed": 20112015,
+      "positions": {
+        "i": 16,
+        "t3_from": 8,
+        "t3_to": 10,
+        "t4_pair": [
+          16,
+          15
+        ],
+        "t5_keep_rows": 14,
+        "t5_q": 15
+      },
+      "power": "power/T12-r015-s20112015-a0",
+      "reasons": [
+        "ac_power_missing"
+      ],
+      "repetition": 15,
+      "run_id": "T12-r015-s20112015-a0",
+      "seed": 20112015,
+      "valid": false
+    },
+    {
+      "attempt": 1,
+      "case": "T12",
+      "clocks": "clocks/T12-r015-s100000047-a1",
+      "execution_reached": false,
+      "mode": "in_process_structural",
+      "nominal_seed": 20112015,
+      "positions": {
+        "i": 16,
+        "t3_from": 8,
+        "t3_to": 10,
+        "t4_pair": [
+          16,
+          15
+        ],
+        "t5_keep_rows": 14,
+        "t5_q": 15
+      },
+      "power": "power/T12-r015-s100000047-a1",
+      "reasons": [
+        "ac_power_missing"
+      ],
+      "repetition": 15,
+      "run_id": "T12-r015-s100000047-a1",
+      "seed": 100000047,
+      "valid": false
+    },
+    {
+      "attempt": 2,
+      "case": "T12",
+      "clocks": "clocks/T12-r015-s100000271-a2",
+      "execution_reached": false,
+      "mode": "in_process_structural",
+      "nominal_seed": 20112015,
+      "positions": {
+        "i": 16,
+        "t3_from": 8,
+        "t3_to": 10,
+        "t4_pair": [
+          16,
+          15
+        ],
+        "t5_keep_rows": 14,
+        "t5_q": 15
+      },
+      "power": "power/T12-r015-s100000271-a2",
+      "reasons": [
+        "ac_power_missing"
+      ],
+      "repetition": 15,
+      "run_id": "T12-r015-s100000271-a2",
+      "seed": 100000271,
+      "valid": false
+    }
+  ],
+  "mismatches": [],
+  "n1a_structural_hash_changes": 330,
+  "not_measured": [
+    "live attacks T8-T10",
+    "healthy false-positive rates",
+    "latencies"
+  ],
+  "position_coverage": {
+    "T1": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T11a": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T11b": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T12": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T13": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T2": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T3": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T4": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          15
+        ]
+      ],
+      "t4_unordered_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          16
+        ]
+      ],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T5": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "t5_q": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "valid_seeds": 30
+    },
+    "T6": {
+      "fork_A_order_parities": [],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    },
+    "T7": {
+      "fork_A_order_parities": [
+        0,
+        1
+      ],
+      "i": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "t3_from": [],
+      "t4_pairs": [],
+      "t4_unordered_pairs": [],
+      "t5_keep_rows": [],
+      "t5_q": [],
+      "valid_seeds": 30
+    }
+  },
+  "runtime": {
+    "attempt_count": 333,
+    "decision_rule": "entire initial suite <=30s and proportional extra <=70s; runtime only",
+    "extend_to_100": false,
+    "final_session_elapsed_s": 715.4531013749947,
+    "guarded_elapsed_s": 1512.7403924207902,
+    "initial_30_guarded_elapsed_lower_bound_s": 1512.7403924207902,
+    "initial_30_suite_elapsed_s": null,
+    "matrix_elapsed_s": null,
+    "paired_valid_runs": 330,
+    "proportional_extra_70_s": null,
+    "repetitions_per_case": 30,
+    "runtime_note": "Interrupted: exact whole-suite monotonic time not measured across processes; guarded time is a measured lower bound excluding power/review pauses and inter-attempt overhead."
+  },
+  "statistical_intervals": "not applicable to structural design properties"
+}

@@ -1,0 +1,82 @@
+{
+  "clock_offset": "not measured; clock_delta_ms includes one-way network delay",
+  "config": {
+    "automatic_checkpoints": false,
+    "checkpoint_interval_s": 5.0,
+    "checkpoint_stall_s": 6.0,
+    "data_dir": "/Users/sajan/securetrace/var/phase2-live/log_server",
+    "delivery_retry_s": 0.1,
+    "evidence_retry_count": 2,
+    "evidence_retry_delay_s": 0.1,
+    "grace_period_s": 0.3,
+    "heartbeat_interval_s": 2.0,
+    "host": "127.0.0.1",
+    "initial_heartbeat_deadline_s": 6.0,
+    "key_path": "/Users/sajan/securetrace/var/phase2-live/log_server/keys/private.pem",
+    "log_name": "securetrace.example/log",
+    "log_public_key_path": "/Users/sajan/securetrace/var/phase2-live/public_keys/log-server.pem",
+    "log_server_url": "http://127.0.0.1:9200",
+    "missed_heartbeats": 3,
+    "monitor_interval_s": 0.1,
+    "port": 9200,
+    "reorder_window_events": 50,
+    "reorder_window_s": 0.3,
+    "request_timeout_s": 0.3,
+    "source_registry_path": "/Users/sajan/securetrace/var/phase2-live/public_keys/sources.json",
+    "witness_name": "securetrace.example/witness",
+    "witness_public_key_path": "/Users/sajan/securetrace/var/phase2-live/public_keys/witness.pem",
+    "witness_url": "http://127.0.0.1:9300"
+  },
+  "elapsed_s": 24.229110956192017,
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.8"
+  },
+  "experiment": "phase2_live_observations",
+  "fault_schedule": "deterministic actions in timings.json; seed labels this run, no random sampling",
+  "not_measured": [
+    "statistical detection rates",
+    "Phase 3 latency comparisons",
+    "Windows execution"
+  ],
+  "processes": [
+    {
+      "pid": 24721,
+      "role": "log",
+      "started_at": 1794716520.347497
+    },
+    {
+      "pid": 24728,
+      "role": "witness",
+      "started_at": 1794716520.5790029
+    },
+    {
+      "pid": 24730,
+      "role": "live-source",
+      "started_at": 1794716520.580579
+    },
+    {
+      "pid": 24742,
+      "role": "never-started",
+      "started_at": 1794716526.796221
+    },
+    {
+      "pid": 24750,
+      "role": "log",
+      "started_at": 1794716539.0069818
+    },
+    {
+      "pid": 24758,
+      "role": "witness",
+      "started_at": 1794716544.169472
+    }
+  ],
+  "raw_records": "witness-records.jsonl",
+  "record_chain": {
+    "last_hash": "3f80a6284427f033f7b04eeb3667620168efbaf1126432a9ff27d35a93b7bee4",
+    "last_seq": 7,
+    "verified": true
+  },
+  "run_count": 1,
+  "seed": 20261115
+}

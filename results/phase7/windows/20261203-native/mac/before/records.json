@@ -1,0 +1,63 @@
+{
+  "records": [
+    {
+      "body": {
+        "authority": "securetrace.example/witness",
+        "classification": "definite reporting gap",
+        "deadline": 1796319526.1892695,
+        "detected_at": 1796319526.294551,
+        "gap_start": 1796319406.1892695,
+        "last_event_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "last_event_seq": 0,
+        "last_hb_counter": 0,
+        "last_receive_time": null,
+        "never_received": true,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "reason": "silent_source",
+        "rec_seq": 1,
+        "source_id": "windows-check",
+        "threshold_s": 120.0,
+        "witness": "securetrace.example/witness"
+      },
+      "record_hash": "6164abb99ac8175d34d61e6623b69d6f57e754e0764daa4dfd99fcbf38f9c213",
+      "signature": "xje5dxY7DWXsBuiTLIo4M8SJFj9RkDkxDiUsNa15hoRP5YZPvEF/p/HJhrBf6J8XQaI1FgRZMIjspKkqLaAkBA=="
+    },
+    {
+      "body": {
+        "authority": "securetrace.example/witness",
+        "classification": "definite reporting gap",
+        "counters_skipped": true,
+        "detected_at": 1796320090.2116597,
+        "gap_start": 1796319406.1892695,
+        "last_event_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "last_event_seq": 0,
+        "last_hb_counter": 0,
+        "missed_from": 1,
+        "missed_to": 695,
+        "only_time_elapsed": false,
+        "prev_hash": "6164abb99ac8175d34d61e6623b69d6f57e754e0764daa4dfd99fcbf38f9c213",
+        "reason": "source_resumed",
+        "rec_seq": 2,
+        "resumed_at": 1796320090.2106612,
+        "resumed_counter": 696,
+        "silence_duration_s": 684.0213916301727,
+        "skipped_count": 695,
+        "source_id": "windows-check",
+        "threshold_s": 6.0,
+        "witness": "securetrace.example/witness"
+      },
+      "record_hash": "270601648db22d833e2514a9f28db5bf657cd33bda90419d772fbb37aeaac25b",
+      "signature": "9fgYmlgaBH8wy0AzrWmdtsxQ9vHTfVKXikbP9uI88CFE16l/cnIcq7UIFXgE5vWk48bUFe558f43aA/MYDn4AA=="
+    }
+  ],
+  "head": {
+    "body": {
+      "kind": "record_chain_head",
+      "authority": "securetrace.example/witness",
+      "last_seq": 2,
+      "last_hash": "270601648db22d833e2514a9f28db5bf657cd33bda90419d772fbb37aeaac25b",
+      "signed_at": 1796320195.757735
+    },
+    "signature": "xnJ3EIckL5g6njZO7Ik+nI3rGZDZr9G7uoWjMnAqWm42/Q0VYcvIIngZvBIsYGc83CPGGlJi/fdBUpoeshkYAw=="
+  }
+}
